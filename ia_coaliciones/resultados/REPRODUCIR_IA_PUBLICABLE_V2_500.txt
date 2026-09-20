@@ -1,0 +1,29 @@
+REPRODUCCIÓN DE LA IA CANDIDATA V2
+
+1. Activar el entorno:
+   conda activate laboratorio
+
+2. Acceder al proyecto:
+   cd /mnt/datos/web/potts_geopolitico/reproduccion_v14_ia
+
+3. Generar el dataset:
+   python migraciones/005_generar_dataset_publicable_v2.py --pares 500 --semilla-maestra 20260714
+
+4. Entrenar la IA:
+   python migraciones/006_entrenar_ia_publicable_v2.py
+
+5. Semilla de la IA:
+   2026
+
+6. Validación:
+   5 particiones y 10 repeticiones.
+
+7. Algoritmos:
+   RandomForestRegressor
+   RandomForestClassifier
+
+8. Número de árboles:
+   500
+
+Advertencia metodológica:
+Este modelo candidato utiliza 500 pares contrafactuales, pero todavía requiere una evaluación independiente.

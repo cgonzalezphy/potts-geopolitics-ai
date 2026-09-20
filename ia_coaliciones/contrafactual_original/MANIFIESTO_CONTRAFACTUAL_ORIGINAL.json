@@ -1,0 +1,25 @@
+{
+  "version": "contrafactual-original-verificado-v1",
+  "procedencia": "/mnt/datos/web/potts_geopolitico",
+  "destino": "ia_coaliciones/contrafactual_original",
+  "pares": 200,
+  "columnas_csv": 62,
+  "resultados_tabla5": {
+    "media_delta_rojo": -18.2328,
+    "media_delta_verde": 1.9184000000000003,
+    "media_delta_azul": 16.3144,
+    "media_delta_coalicion": -1.9183999999999994,
+    "efecto_estandarizado_azul": 3.282405767588331,
+    "porcentaje_mejora_azul": 98.0,
+    "porcentaje_mejora_coalicion": 42.0,
+    "porcentaje_cambio_ganador": 7.5,
+    "extinciones_azul_sin": 0,
+    "extinciones_azul_con": 0
+  },
+  "archivos_originales": {
+    "contrafactual_redistribucion.csv": "782627c08ab2680149b31f39059056e770af537ced1303267c280f225f7e0dcb",
+    "contrafactual_redistribucion_resumen.json": "c03687eb71d81609bb727afb1b71bb276d5b8dc0b79224298c5ed808afba89e3",
+    "experimentos.py": "584387727b7bfb5bc749cf47d815e13c9186da2faf32ca3fcb38dbe51aa3f190"
+  },
+  "nota": "Las migraciones 007 y 008 se conservan como intentos de reconstrucción. La Tabla 5 se sustenta en estos artefactos originales recuperados."
+}

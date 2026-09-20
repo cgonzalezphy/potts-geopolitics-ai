@@ -1,0 +1,34 @@
+{
+  "actores": [
+    "Rojo",
+    "Verde",
+    "Azul",
+    "Amarillo",
+    "Negro"
+  ],
+  "proporciones_iniciales": [
+    20,
+    20,
+    20,
+    20,
+    20
+  ],
+  "tamano": 50,
+  "temperatura": 1.0,
+  "semilla": 2026,
+  "cohesion_interna": 1.0,
+  "cooperacion_aliados": 0.55,
+  "hostilidad": -0.65,
+  "peso_presion_coalicion": 1.0,
+  "redistribucion_activa_hasta_barrido_32": false,
+  "redistribucion_activa_desde_barrido_32": true,
+  "umbral_diferencia_coalicion": 0.2,
+  "tasa_transferencia_coalicion": 0.002,
+  "barrido_activacion_coalicion": 32,
+  "barrido_activacion_redistribucion": 32,
+  "barrido_final": 184,
+  "coalicion_activada": [
+    "Amarillo",
+    "Azul"
+  ]
+}

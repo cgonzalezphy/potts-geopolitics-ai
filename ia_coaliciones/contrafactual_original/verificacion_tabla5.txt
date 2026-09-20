@@ -1,0 +1,11 @@
+VERIFICACIÓN TABLA 5: OK
+media_delta_rojo=-18.2328
+media_delta_verde=1.9184000000000003
+media_delta_azul=16.3144
+media_delta_coalicion=-1.9183999999999994
+efecto_estandarizado_azul=3.282405767588331
+porcentaje_mejora_azul=98.0
+porcentaje_mejora_coalicion=42.0
+porcentaje_cambio_ganador=7.5
+extinciones_azul_sin=0
+extinciones_azul_con=0

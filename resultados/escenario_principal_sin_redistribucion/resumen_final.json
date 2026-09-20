@@ -1,0 +1,27 @@
+{
+  "actores": [
+    "Rojo",
+    "Verde",
+    "Azul",
+    "Amarillo",
+    "Negro"
+  ],
+  "tamano": 50,
+  "temperatura": 1.0,
+  "semilla": 2026,
+  "intentos": 460000,
+  "barridos": 184.0,
+  "actor_dominante": "Amarillo",
+  "porcentaje_dominante": 55.559999999999995,
+  "energia_por_celda": -3.7122200000000194,
+  "entropia_normalizada": 0.7816731355045134,
+  "densidad_fronteras": 0.089,
+  "densidad_fronteras_hostiles": 0.0472,
+  "fragmentacion": 0.23160000000000003,
+  "redistribucion_activa": false,
+  "umbral_diferencia_coalicion": 0.2,
+  "tasa_transferencia_coalicion": 0.002,
+  "transferencias_ultimo_barrido": 0,
+  "transferencias_acumuladas": 0,
+  "ultimo_evento_redistribucion": []
+}

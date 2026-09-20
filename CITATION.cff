@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying data, please cite the associated article and this repository release."
+title: "Potts-inspired geopolitical dynamics and machine learning: reproducibility package"
+type: software
+authors:
+  - family-names: "González García"
+    given-names: "Carmelo"
+    orcid: "https://orcid.org/0009-0006-0996-1715"
+    affiliation: "Universidad Europea Miguel de Cervantes (UEMC)"
+version: 1.0.0
+date-released: 2026-09-20
+url: "https://alejandria.ddns.net/"

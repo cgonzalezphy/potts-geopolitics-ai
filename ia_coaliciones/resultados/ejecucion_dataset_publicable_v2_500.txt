@@ -1,0 +1,84 @@
+DATASET PUBLICABLE V2
+
+Fecha de inicio: 2026-07-14T18:25:09+02:00
+Directorio: /mnt/datos/web/potts_geopolitico/reproduccion_v14_ia
+Semilla maestra: 20260714
+Pares: 500
+Simulaciones totales: 1000
+
+Python 3.12.12
+Linux alejandria 4.18.0-553.123.2.el8_10.x86_64 #1 SMP Thu May 7 15:28:41 EDT 2026 x86_64 x86_64 x86_64 GNU/Linux
+
+
+Generando 500 pares contrafactuales...
+  10 / 500
+  20 / 500
+  30 / 500
+  40 / 500
+  50 / 500
+  60 / 500
+  70 / 500
+  80 / 500
+  90 / 500
+  100 / 500
+  110 / 500
+  120 / 500
+  130 / 500
+  140 / 500
+  150 / 500
+  160 / 500
+  170 / 500
+  180 / 500
+  190 / 500
+  200 / 500
+  210 / 500
+  220 / 500
+  230 / 500
+  240 / 500
+  250 / 500
+  260 / 500
+  270 / 500
+  280 / 500
+  290 / 500
+  300 / 500
+  310 / 500
+  320 / 500
+  330 / 500
+  340 / 500
+  350 / 500
+  360 / 500
+  370 / 500
+  380 / 500
+  390 / 500
+  400 / 500
+  410 / 500
+  420 / 500
+  430 / 500
+  440 / 500
+  450 / 500
+  460 / 500
+  470 / 500
+  480 / 500
+  490 / 500
+  500 / 500
+
+=== DATASET PAREADO V1: OK ===
+CSV: /mnt/datos/web/potts_geopolitico/reproduccion_v14_ia/ia_coaliciones/datos/dataset_pareado_coaliciones_v2_500.csv
+Manifiesto: /mnt/datos/web/potts_geopolitico/reproduccion_v14_ia/ia_coaliciones/datos/dataset_pareado_coaliciones_v2_500.json
+SHA-256: /mnt/datos/web/potts_geopolitico/reproduccion_v14_ia/ia_coaliciones/datos/dataset_pareado_coaliciones_v2_500.sha256
+
+Supervivencia de Azul sin coalición: 7.8 %
+Supervivencia de Azul con coalición: 71.4 %
+Efecto medio sobre Azul: +11.90 puntos
+Efecto medio sobre Rojo+Azul: +2.15 puntos
+
+Distribución de clases:
+  efecto_moderado: 6
+  no_salva_azul: 143
+  protege_azul_con_coste: 4
+  protege_azul_sin_coste_relevante: 29
+  rescata_azul_con_coste: 76
+  rescata_azul_sin_coste_relevante: 242
+
+Fecha de finalización: 2026-07-14T18:31:40+02:00
+Duración total en segundos: 391

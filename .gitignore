@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local runtime output
+logs/
+datos/simulaciones/
+*.log
+
+# Backups and temporary versions
+*.bak
+*.bak_*
+*.version_geografica
+*~

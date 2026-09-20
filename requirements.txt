@@ -1,0 +1,11 @@
+# Portable minimal environment for the public repository.
+# The complete environment captured during the historical training run is preserved at:
+# ia_coaliciones/resultados/requirements_ia_publicable_v2_500.txt
+numpy==2.5.1
+pandas==2.3.3
+scipy==1.18.0
+scikit-learn==1.9.0
+joblib==1.5.3
+matplotlib==3.11.0
+gradio==5.49.1
+Pillow==11.3.0

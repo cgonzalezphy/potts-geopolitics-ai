@@ -1,0 +1,33 @@
+{
+  "porcentajes": [
+    6.64,
+    9.48,
+    26.119999999999997,
+    46.12,
+    11.64
+  ],
+  "entropia": 1.3613586395159516,
+  "entropia_normalizada": 0.845859681195806,
+  "densidad_fronteras": 0.0866,
+  "fragmentacion": 0.3392,
+  "indice_dominio": 0.3265,
+  "componentes": [
+    2,
+    2,
+    2,
+    3,
+    3
+  ],
+  "mayores_componentes": [
+    126,
+    141,
+    379,
+    879,
+    127
+  ],
+  "actor_dominante": 3,
+  "porcentaje_dominante": 46.12,
+  "densidad_fronteras_hostiles": 0.0514,
+  "energia_total": -9239.750000000055,
+  "energia_por_celda": -3.6959000000000217
+}

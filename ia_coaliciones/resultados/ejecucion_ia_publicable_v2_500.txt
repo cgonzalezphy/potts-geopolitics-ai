@@ -1,0 +1,53 @@
+ENTRENAMIENTO DE IA CANDIDATA V2
+
+Fecha de inicio: 2026-07-14T18:37:12+02:00
+Directorio: /mnt/datos/web/potts_geopolitico/reproduccion_v14_ia
+Dataset: dataset_pareado_coaliciones_v2_500.csv
+Pares: 500
+Semilla IA: 2026
+Árboles: 500
+Validación: 5 particiones x 10 repeticiones
+
+Python 3.12.12
+numpy: 2.5.1
+pandas: 2.3.3
+scikit-learn: 1.9.0
+joblib: 1.5.3
+
+
+Validando modelos de regresión...
+Validando clasificador de supervivencia...
+Entrenando modelos finales sobre las 500 observaciones...
+
+=== IA PILOTO V1 ENTRENADA: OK ===
+
+Muestras: 500
+Árboles por modelo: 500
+Folds evaluados: 50
+
+Regresión:
+  delta_azul: MAE=3.444, RMSE=4.721, R²=0.840
+  delta_coalicion: MAE=4.351, RMSE=8.468, R²=0.242
+  delta_desigualdad: MAE=7.515, RMSE=10.729, R²=0.777
+
+Clasificación de supervivencia de Azul:
+  Balanced accuracy: 0.948
+  F1: 0.973
+  ROC AUC: 0.988
+
+Cinco variables más importantes:
+  activacion_azul: regresión=0.183, supervivencia=0.309
+  azul_vivo_activacion: regresión=0.100, supervivencia=0.239
+  activacion_verde: regresión=0.121, supervivencia=0.114
+  activacion_rojo: regresión=0.104, supervivencia=0.065
+  redistribucion_activa: regresión=0.098, supervivencia=0.001
+
+Modelo: /mnt/datos/web/potts_geopolitico/reproduccion_v14_ia/ia_coaliciones/modelos/modelo_rf_coaliciones_publicable_v2_500.joblib
+Métricas: /mnt/datos/web/potts_geopolitico/reproduccion_v14_ia/ia_coaliciones/resultados/metricas_rf_coaliciones_publicable_v2_500.json
+Importancias: /mnt/datos/web/potts_geopolitico/reproduccion_v14_ia/ia_coaliciones/resultados/importancias_rf_coaliciones_publicable_v2_500.csv
+Manifiesto: /mnt/datos/web/potts_geopolitico/reproduccion_v14_ia/ia_coaliciones/resultados/manifiesto_rf_coaliciones_publicable_v2_500.json
+Reproducción: /mnt/datos/web/potts_geopolitico/reproduccion_v14_ia/ia_coaliciones/resultados/REPRODUCIR_IA_PUBLICABLE_V2_500.txt
+Hashes: /mnt/datos/web/potts_geopolitico/reproduccion_v14_ia/ia_coaliciones/resultados/SHA256_IA_PUBLICABLE_V2_500.txt
+
+Fecha de finalización: 2026-07-14T18:38:36+02:00
+Duración total en segundos: 82

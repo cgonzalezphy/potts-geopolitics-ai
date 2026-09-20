@@ -1,0 +1,57 @@
+{
+  "version": "2.0-candidato-publicacion",
+  "descripcion": "IA supervisada para predecir los efectos de coaliciones en el modelo de Potts.",
+  "dataset": {
+    "ruta": "ia_coaliciones/datos/dataset_pareado_coaliciones_v2_500.csv",
+    "sha256": "3321296b4c644644af64118a8b85a5e2db17a88febcdd653d7f7c59647c9e291",
+    "filas": 500
+  },
+  "modelo": {
+    "algoritmo_regresion": "RandomForestRegressor",
+    "algoritmo_clasificacion": "RandomForestClassifier",
+    "numero_arboles": 500,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "class_weight": "balanced_subsample",
+    "semilla": 2026,
+    "variables_entrada": [
+      "barrido_activacion",
+      "inicial_rojo",
+      "inicial_verde",
+      "inicial_azul",
+      "temperatura",
+      "cohesion_interna",
+      "cooperacion_aliados",
+      "hostilidad",
+      "peso_presion_coalicion",
+      "redistribucion_activa",
+      "umbral_redistribucion",
+      "tasa_transferencia",
+      "activacion_rojo",
+      "activacion_verde",
+      "activacion_azul",
+      "azul_vivo_activacion"
+    ],
+    "objetivos_regresion": [
+      "delta_azul",
+      "delta_coalicion",
+      "delta_desigualdad"
+    ],
+    "objetivo_clasificacion": "coalicion_supervive_azul"
+  },
+  "validacion": {
+    "particiones": 5,
+    "repeticiones": 10
+  },
+  "entorno": {
+    "python": "3.12.12 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 20:16:04) [GCC 11.2.0]",
+    "plataforma": "Linux-4.18.0-553.123.2.el8_10.x86_64-x86_64-with-glibc2.28",
+    "versiones": {
+      "numpy": "2.5.1",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.0",
+      "joblib": "1.5.3"
+    }
+  },
+  "limitacion": "Los resultados corresponden a un modelo candidato. La evaluación final utilizará un conjunto independiente de simulaciones."
+}

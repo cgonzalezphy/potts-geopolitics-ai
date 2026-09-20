@@ -1,0 +1,53 @@
+{
+  "version": "2.0-candidato-publicacion",
+  "dataset": "dataset_pareado_coaliciones_v2_500.csv",
+  "muestras": 500,
+  "semilla_ia": 2026,
+  "validacion": {
+    "regresion": "RepeatedKFold",
+    "clasificacion": "RepeatedStratifiedKFold",
+    "particiones": 5,
+    "repeticiones": 10,
+    "folds_totales": 50
+  },
+  "regresion": {
+    "delta_azul": {
+      "mae_media": 3.444166930553713,
+      "mae_desviacion": 0.3495617889940794,
+      "rmse_media": 4.721354892133339,
+      "rmse_desviacion": 0.43036360973060045,
+      "r2_media": 0.8398094390312116,
+      "r2_desviacion": 0.024754749760536716
+    },
+    "delta_coalicion": {
+      "mae_media": 4.350682984460517,
+      "mae_desviacion": 0.7571302372773544,
+      "rmse_media": 8.468088027886104,
+      "rmse_desviacion": 1.518343808190331,
+      "r2_media": 0.2418489961419489,
+      "r2_desviacion": 0.1283172258747892
+    },
+    "delta_desigualdad": {
+      "mae_media": 7.514794550926407,
+      "mae_desviacion": 0.8908113869283827,
+      "rmse_media": 10.729048236925719,
+      "rmse_desviacion": 1.1445134834800041,
+      "r2_media": 0.7773354144548879,
+      "r2_desviacion": 0.046978106241735
+    }
+  },
+  "supervivencia_azul": {
+    "accuracy_media": 0.9615999999999998,
+    "accuracy_desviacion": 0.018223107107545114,
+    "balanced_accuracy_media": 0.9480349819221844,
+    "balanced_accuracy_desviacion": 0.02781171025513151,
+    "f1_media": 0.9733422013075977,
+    "f1_desviacion": 0.012499102638582085,
+    "roc_auc_media": 0.9876285972540224,
+    "roc_auc_desviacion": 0.013239633092536939
+  },
+  "distribucion_supervivencia": {
+    "0": 143,
+    "1": 357
+  }
+}

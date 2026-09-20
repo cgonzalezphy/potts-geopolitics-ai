@@ -1,0 +1,7442 @@
+[
+  {
+    "intentos": 0,
+    "barridos": 0.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      19.36,
+      20.64,
+      19.56,
+      21.12,
+      19.32
+    ],
+    "entropia": 1.6087594809748333,
+    "entropia_normalizada": 0.9995784668336531,
+    "densidad_fronteras": 0.7968,
+    "fragmentacion": 0.9768000000000001,
+    "indice_dominio": 0.014000000000000012,
+    "componentes": [
+      291,
+      299,
+      294,
+      319,
+      308
+    ],
+    "mayores_componentes": [
+      11,
+      9,
+      9,
+      15,
+      14
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 21.12,
+    "densidad_fronteras_hostiles": 0.7968,
+    "energia_total": 557.5999999999644,
+    "energia_por_celda": 0.22303999999998578
+  },
+  {
+    "intentos": 2500,
+    "barridos": 1.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.5044,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      19.0,
+      21.08,
+      19.56,
+      22.040000000000003,
+      18.32
+    ],
+    "entropia": 1.607115433048885,
+    "entropia_normalizada": 0.9985569624231713,
+    "densidad_fronteras": 0.5646,
+    "fragmentacion": 0.9376,
+    "indice_dominio": 0.025500000000000023,
+    "componentes": [
+      123,
+      135,
+      130,
+      126,
+      128
+    ],
+    "mayores_componentes": [
+      24,
+      23,
+      39,
+      49,
+      21
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 22.040000000000003,
+    "densidad_fronteras_hostiles": 0.5646,
+    "energia_total": -2519.049999999863,
+    "energia_por_celda": -1.0076199999999451
+  },
+  {
+    "intentos": 5000,
+    "barridos": 2.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.3116,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      19.2,
+      19.2,
+      19.919999999999998,
+      24.2,
+      17.48
+    ],
+    "entropia": 1.603323002268465,
+    "entropia_normalizada": 0.9962005926923971,
+    "densidad_fronteras": 0.4568,
+    "fragmentacion": 0.8956,
+    "indice_dominio": 0.05249999999999999,
+    "componentes": [
+      66,
+      76,
+      81,
+      72,
+      81
+    ],
+    "mayores_componentes": [
+      47,
+      46,
+      57,
+      81,
+      30
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 24.2,
+    "densidad_fronteras_hostiles": 0.4568,
+    "energia_total": -3947.399999999849,
+    "energia_por_celda": -1.5789599999999397
+  },
+  {
+    "intentos": 7500,
+    "barridos": 3.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.2408,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.8,
+      20.48,
+      19.400000000000002,
+      24.6,
+      16.72
+    ],
+    "entropia": 1.601146922803415,
+    "entropia_normalizada": 0.9948485185003837,
+    "densidad_fronteras": 0.3932,
+    "fragmentacion": 0.8495999999999999,
+    "indice_dominio": 0.057499999999999996,
+    "componentes": [
+      50,
+      48,
+      60,
+      52,
+      58
+    ],
+    "mayores_componentes": [
+      57,
+      103,
+      55,
+      123,
+      38
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 24.6,
+    "densidad_fronteras_hostiles": 0.3932,
+    "energia_total": -4790.099999999989,
+    "energia_por_celda": -1.9160399999999957
+  },
+  {
+    "intentos": 10000,
+    "barridos": 4.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.1848,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.56,
+      21.8,
+      18.44,
+      25.119999999999997,
+      16.08
+    ],
+    "entropia": 1.5973179499311798,
+    "entropia_normalizada": 0.9924694438913829,
+    "densidad_fronteras": 0.3418,
+    "fragmentacion": 0.832,
+    "indice_dominio": 0.06399999999999995,
+    "componentes": [
+      36,
+      38,
+      44,
+      39,
+      43
+    ],
+    "mayores_componentes": [
+      49,
+      127,
+      75,
+      127,
+      42
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 25.119999999999997,
+    "densidad_fronteras_hostiles": 0.3418,
+    "energia_total": -5471.150000000087,
+    "energia_por_celda": -2.1884600000000347
+  },
+  {
+    "intentos": 12500,
+    "barridos": 5.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.15,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      19.16,
+      22.16,
+      17.599999999999998,
+      25.28,
+      15.8
+    ],
+    "entropia": 1.595448940177894,
+    "entropia_normalizada": 0.9913081628386338,
+    "densidad_fronteras": 0.3104,
+    "fragmentacion": 0.81,
+    "indice_dominio": 0.06600000000000006,
+    "componentes": [
+      30,
+      33,
+      34,
+      31,
+      28
+    ],
+    "mayores_componentes": [
+      74,
+      140,
+      77,
+      132,
+      52
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 25.28,
+    "densidad_fronteras_hostiles": 0.3104,
+    "energia_total": -5887.200000000111,
+    "energia_por_celda": -2.3548800000000445
+  },
+  {
+    "intentos": 15000,
+    "barridos": 6.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.136,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.6,
+      22.2,
+      17.080000000000002,
+      25.96,
+      16.16
+    ],
+    "entropia": 1.5934664451709828,
+    "entropia_normalizada": 0.99007636943325,
+    "densidad_fronteras": 0.2874,
+    "fragmentacion": 0.7891999999999999,
+    "indice_dominio": 0.07450000000000001,
+    "componentes": [
+      29,
+      28,
+      26,
+      26,
+      23
+    ],
+    "mayores_componentes": [
+      74,
+      149,
+      94,
+      144,
+      66
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 25.96,
+    "densidad_fronteras_hostiles": 0.2874,
+    "energia_total": -6191.950000000126,
+    "energia_por_celda": -2.4767800000000504
+  },
+  {
+    "intentos": 17500,
+    "barridos": 7.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.1236,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      17.919999999999998,
+      21.68,
+      16.8,
+      26.76,
+      16.84
+    ],
+    "entropia": 1.591963419318379,
+    "entropia_normalizada": 0.9891424869634808,
+    "densidad_fronteras": 0.263,
+    "fragmentacion": 0.7832000000000001,
+    "indice_dominio": 0.08450000000000002,
+    "componentes": [
+      24,
+      22,
+      26,
+      23,
+      21
+    ],
+    "mayores_componentes": [
+      88,
+      152,
+      88,
+      141,
+      73
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 26.76,
+    "densidad_fronteras_hostiles": 0.263,
+    "energia_total": -6515.250000000131,
+    "energia_por_celda": -2.6061000000000525
+  },
+  {
+    "intentos": 20000,
+    "barridos": 8.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.1116,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      17.919999999999998,
+      21.8,
+      16.400000000000002,
+      27.12,
+      16.76
+    ],
+    "entropia": 1.5899060755120242,
+    "entropia_normalizada": 0.9878641873841929,
+    "densidad_fronteras": 0.2414,
+    "fragmentacion": 0.7684,
+    "indice_dominio": 0.08899999999999997,
+    "componentes": [
+      19,
+      18,
+      21,
+      20,
+      20
+    ],
+    "mayores_componentes": [
+      88,
+      178,
+      91,
+      145,
+      77
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 27.12,
+    "densidad_fronteras_hostiles": 0.2414,
+    "energia_total": -6801.450000000129,
+    "energia_por_celda": -2.7205800000000515
+  },
+  {
+    "intentos": 22500,
+    "barridos": 9.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.1084,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      17.52,
+      21.84,
+      15.879999999999999,
+      28.000000000000004,
+      16.76
+    ],
+    "entropia": 1.5854505320914223,
+    "entropia_normalizada": 0.9850958026045257,
+    "densidad_fronteras": 0.2338,
+    "fragmentacion": 0.7624,
+    "indice_dominio": 0.10000000000000003,
+    "componentes": [
+      18,
+      16,
+      21,
+      18,
+      19
+    ],
+    "mayores_componentes": [
+      92,
+      178,
+      93,
+      148,
+      83
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 28.000000000000004,
+    "densidad_fronteras_hostiles": 0.2338,
+    "energia_total": -6902.150000000125,
+    "energia_por_celda": -2.7608600000000503
+  },
+  {
+    "intentos": 25000,
+    "barridos": 10.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0868,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      17.72,
+      21.48,
+      15.4,
+      28.28,
+      17.119999999999997
+    ],
+    "entropia": 1.5844522200243167,
+    "entropia_normalizada": 0.9844755164416406,
+    "densidad_fronteras": 0.2248,
+    "fragmentacion": 0.7544,
+    "indice_dominio": 0.10349999999999998,
+    "componentes": [
+      18,
+      15,
+      21,
+      18,
+      17
+    ],
+    "mayores_componentes": [
+      96,
+      184,
+      96,
+      153,
+      85
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 28.28,
+    "densidad_fronteras_hostiles": 0.2248,
+    "energia_total": -7021.400000000119,
+    "energia_por_celda": -2.8085600000000475
+  },
+  {
+    "intentos": 27500,
+    "barridos": 11.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.09,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      17.88,
+      21.4,
+      14.96,
+      28.96,
+      16.8
+    ],
+    "entropia": 1.5805164042809174,
+    "entropia_normalizada": 0.9820300566242769,
+    "densidad_fronteras": 0.21,
+    "fragmentacion": 0.7524000000000001,
+    "indice_dominio": 0.11200000000000004,
+    "componentes": [
+      14,
+      15,
+      18,
+      18,
+      14
+    ],
+    "mayores_componentes": [
+      99,
+      183,
+      96,
+      155,
+      86
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 28.96,
+    "densidad_fronteras_hostiles": 0.21,
+    "energia_total": -7217.500000000121,
+    "energia_por_celda": -2.8870000000000484
+  },
+  {
+    "intentos": 30000,
+    "barridos": 12.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0788,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      17.72,
+      21.16,
+      14.64,
+      29.439999999999998,
+      17.04
+    ],
+    "entropia": 1.5781001638550363,
+    "entropia_normalizada": 0.9805287620373817,
+    "densidad_fronteras": 0.1994,
+    "fragmentacion": 0.74,
+    "indice_dominio": 0.118,
+    "componentes": [
+      13,
+      15,
+      14,
+      12,
+      14
+    ],
+    "mayores_componentes": [
+      104,
+      186,
+      101,
+      166,
+      93
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 29.439999999999998,
+    "densidad_fronteras_hostiles": 0.1994,
+    "energia_total": -7357.950000000117,
+    "energia_por_celda": -2.943180000000047
+  },
+  {
+    "intentos": 32500,
+    "barridos": 13.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0784,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      17.919999999999998,
+      21.32,
+      14.44,
+      28.84,
+      17.48
+    ],
+    "entropia": 1.5805036690964123,
+    "entropia_normalizada": 0.9820221438092457,
+    "densidad_fronteras": 0.192,
+    "fragmentacion": 0.7312,
+    "indice_dominio": 0.11049999999999999,
+    "componentes": [
+      13,
+      14,
+      13,
+      12,
+      13
+    ],
+    "mayores_componentes": [
+      116,
+      192,
+      99,
+      163,
+      102
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 28.84,
+    "densidad_fronteras_hostiles": 0.192,
+    "energia_total": -7456.000000000122,
+    "energia_por_celda": -2.9824000000000486
+  },
+  {
+    "intentos": 35000,
+    "barridos": 14.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.072,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.56,
+      20.96,
+      14.16,
+      29.24,
+      17.080000000000002
+    ],
+    "entropia": 1.5782771329393819,
+    "entropia_normalizada": 0.9806387191118227,
+    "densidad_fronteras": 0.186,
+    "fragmentacion": 0.7255999999999999,
+    "indice_dominio": 0.11549999999999999,
+    "componentes": [
+      13,
+      14,
+      12,
+      12,
+      12
+    ],
+    "mayores_componentes": [
+      122,
+      190,
+      101,
+      166,
+      107
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 29.24,
+    "densidad_fronteras_hostiles": 0.186,
+    "energia_total": -7535.500000000118,
+    "energia_por_celda": -3.0142000000000473
+  },
+  {
+    "intentos": 37500,
+    "barridos": 15.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0684,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.4,
+      20.560000000000002,
+      14.32,
+      29.24,
+      17.48
+    ],
+    "entropia": 1.5794280916276877,
+    "entropia_normalizada": 0.9813538499531019,
+    "densidad_fronteras": 0.181,
+    "fragmentacion": 0.7192000000000001,
+    "indice_dominio": 0.11549999999999999,
+    "componentes": [
+      12,
+      14,
+      11,
+      11,
+      12
+    ],
+    "mayores_componentes": [
+      123,
+      190,
+      105,
+      168,
+      116
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 29.24,
+    "densidad_fronteras_hostiles": 0.181,
+    "energia_total": -7601.750000000116,
+    "energia_por_celda": -3.0407000000000464
+  },
+  {
+    "intentos": 40000,
+    "barridos": 16.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0684,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.08,
+      20.64,
+      14.2,
+      29.28,
+      17.8
+    ],
+    "entropia": 1.5789533535282583,
+    "entropia_normalizada": 0.98105887858716,
+    "densidad_fronteras": 0.1772,
+    "fragmentacion": 0.7104,
+    "indice_dominio": 0.11599999999999999,
+    "componentes": [
+      12,
+      16,
+      11,
+      11,
+      10
+    ],
+    "mayores_componentes": [
+      119,
+      191,
+      107,
+      166,
+      141
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 29.28,
+    "densidad_fronteras_hostiles": 0.1772,
+    "energia_total": -7652.100000000113,
+    "energia_por_celda": -3.060840000000045
+  },
+  {
+    "intentos": 42500,
+    "barridos": 17.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.06,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      17.8,
+      20.24,
+      14.680000000000001,
+      29.599999999999998,
+      17.68
+    ],
+    "entropia": 1.5789186052064987,
+    "entropia_normalizada": 0.9810372882409335,
+    "densidad_fronteras": 0.1746,
+    "fragmentacion": 0.7071999999999999,
+    "indice_dominio": 0.12,
+    "componentes": [
+      12,
+      15,
+      11,
+      10,
+      10
+    ],
+    "mayores_componentes": [
+      124,
+      189,
+      111,
+      161,
+      147
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 29.599999999999998,
+    "densidad_fronteras_hostiles": 0.1746,
+    "energia_total": -7686.550000000109,
+    "energia_por_celda": -3.074620000000044
+  },
+  {
+    "intentos": 45000,
+    "barridos": 18.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0652,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.08,
+      19.24,
+      14.680000000000001,
+      30.240000000000002,
+      17.76
+    ],
+    "entropia": 1.5766101362352116,
+    "entropia_normalizada": 0.9796029558237259,
+    "densidad_fronteras": 0.1712,
+    "fragmentacion": 0.7008,
+    "indice_dominio": 0.128,
+    "componentes": [
+      12,
+      15,
+      10,
+      10,
+      9
+    ],
+    "mayores_componentes": [
+      129,
+      181,
+      126,
+      163,
+      149
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 30.240000000000002,
+    "densidad_fronteras_hostiles": 0.1712,
+    "energia_total": -7731.600000000104,
+    "energia_por_celda": -3.0926400000000416
+  },
+  {
+    "intentos": 47500,
+    "barridos": 19.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0584,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.279999999999998,
+      19.040000000000003,
+      14.56,
+      30.4,
+      17.72
+    ],
+    "entropia": 1.575623357458027,
+    "entropia_normalizada": 0.9789898356967791,
+    "densidad_fronteras": 0.167,
+    "fragmentacion": 0.6983999999999999,
+    "indice_dominio": 0.13,
+    "componentes": [
+      10,
+      13,
+      9,
+      10,
+      7
+    ],
+    "mayores_componentes": [
+      129,
+      179,
+      127,
+      164,
+      155
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 30.4,
+    "densidad_fronteras_hostiles": 0.167,
+    "energia_total": -7787.250000000107,
+    "energia_por_celda": -3.114900000000043
+  },
+  {
+    "intentos": 50000,
+    "barridos": 20.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0608,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.4,
+      18.84,
+      14.680000000000001,
+      30.36,
+      17.72
+    ],
+    "entropia": 1.5761616497149789,
+    "entropia_normalizada": 0.9793242954810263,
+    "densidad_fronteras": 0.1634,
+    "fragmentacion": 0.6928,
+    "indice_dominio": 0.12949999999999995,
+    "componentes": [
+      10,
+      12,
+      9,
+      10,
+      7
+    ],
+    "mayores_componentes": [
+      128,
+      183,
+      128,
+      172,
+      157
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 30.36,
+    "densidad_fronteras_hostiles": 0.1634,
+    "energia_total": -7834.950000000108,
+    "energia_por_celda": -3.1339800000000433
+  },
+  {
+    "intentos": 52500,
+    "barridos": 21.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0644,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.44,
+      18.84,
+      14.760000000000002,
+      30.599999999999998,
+      17.36
+    ],
+    "entropia": 1.574956025883885,
+    "entropia_normalizada": 0.97857519927683,
+    "densidad_fronteras": 0.161,
+    "fragmentacion": 0.686,
+    "indice_dominio": 0.1325,
+    "componentes": [
+      9,
+      13,
+      9,
+      10,
+      8
+    ],
+    "mayores_componentes": [
+      153,
+      181,
+      130,
+      168,
+      153
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 30.599999999999998,
+    "densidad_fronteras_hostiles": 0.161,
+    "energia_total": -7866.750000000107,
+    "energia_por_celda": -3.146700000000043
+  },
+  {
+    "intentos": 55000,
+    "barridos": 22.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0608,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.56,
+      18.44,
+      14.48,
+      31.0,
+      17.52
+    ],
+    "entropia": 1.5723824647646545,
+    "entropia_normalizada": 0.9769761558472277,
+    "densidad_fronteras": 0.157,
+    "fragmentacion": 0.6807999999999998,
+    "indice_dominio": 0.1375,
+    "componentes": [
+      7,
+      11,
+      9,
+      9,
+      8
+    ],
+    "mayores_componentes": [
+      165,
+      185,
+      127,
+      164,
+      157
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 31.0,
+    "densidad_fronteras_hostiles": 0.157,
+    "energia_total": -7919.75000000011,
+    "energia_por_celda": -3.167900000000044
+  },
+  {
+    "intentos": 57500,
+    "barridos": 23.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0612,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.759999999999998,
+      18.08,
+      13.719999999999999,
+      31.480000000000004,
+      17.96
+    ],
+    "entropia": 1.5679230127906283,
+    "entropia_normalizada": 0.9742053425467745,
+    "densidad_fronteras": 0.1538,
+    "fragmentacion": 0.6788,
+    "indice_dominio": 0.14350000000000002,
+    "componentes": [
+      7,
+      11,
+      8,
+      8,
+      7
+    ],
+    "mayores_componentes": [
+      177,
+      182,
+      115,
+      167,
+      162
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 31.480000000000004,
+    "densidad_fronteras_hostiles": 0.1538,
+    "energia_total": -7962.150000000109,
+    "energia_por_celda": -3.1848600000000435
+  },
+  {
+    "intentos": 60000,
+    "barridos": 24.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0528,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.759999999999998,
+      18.08,
+      13.8,
+      31.36,
+      18.0
+    ],
+    "entropia": 1.5688068301523013,
+    "entropia_normalizada": 0.9747544891493523,
+    "densidad_fronteras": 0.152,
+    "fragmentacion": 0.6803999999999999,
+    "indice_dominio": 0.14200000000000002,
+    "componentes": [
+      7,
+      11,
+      9,
+      8,
+      7
+    ],
+    "mayores_componentes": [
+      180,
+      184,
+      103,
+      170,
+      162
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 31.36,
+    "densidad_fronteras_hostiles": 0.152,
+    "energia_total": -7986.000000000113,
+    "energia_por_celda": -3.194400000000045
+  },
+  {
+    "intentos": 62500,
+    "barridos": 25.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0572,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.8,
+      17.919999999999998,
+      13.639999999999999,
+      31.680000000000003,
+      17.96
+    ],
+    "entropia": 1.5665621875363644,
+    "entropia_normalizada": 0.9733598142764693,
+    "densidad_fronteras": 0.149,
+    "fragmentacion": 0.6728,
+    "indice_dominio": 0.14600000000000002,
+    "componentes": [
+      7,
+      12,
+      8,
+      8,
+      7
+    ],
+    "mayores_componentes": [
+      181,
+      191,
+      107,
+      180,
+      159
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 31.680000000000003,
+    "densidad_fronteras_hostiles": 0.149,
+    "energia_total": -8025.750000000111,
+    "energia_por_celda": -3.2103000000000446
+  },
+  {
+    "intentos": 65000,
+    "barridos": 26.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0604,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.56,
+      17.16,
+      13.84,
+      32.12,
+      18.32
+    ],
+    "entropia": 1.564448335557644,
+    "entropia_normalizada": 0.9720464041956024,
+    "densidad_fronteras": 0.1462,
+    "fragmentacion": 0.6676,
+    "indice_dominio": 0.15149999999999997,
+    "componentes": [
+      6,
+      10,
+      7,
+      8,
+      7
+    ],
+    "mayores_componentes": [
+      181,
+      192,
+      115,
+      178,
+      165
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 32.12,
+    "densidad_fronteras_hostiles": 0.1462,
+    "energia_total": -8062.850000000111,
+    "energia_por_celda": -3.2251400000000445
+  },
+  {
+    "intentos": 67500,
+    "barridos": 27.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0496,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.52,
+      16.919999999999998,
+      14.399999999999999,
+      31.879999999999995,
+      18.279999999999998
+    ],
+    "entropia": 1.5670760117622877,
+    "entropia_normalizada": 0.9736790712182586,
+    "densidad_fronteras": 0.1424,
+    "fragmentacion": 0.6604,
+    "indice_dominio": 0.14849999999999997,
+    "componentes": [
+      6,
+      9,
+      7,
+      8,
+      7
+    ],
+    "mayores_componentes": [
+      184,
+      192,
+      124,
+      181,
+      168
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 31.879999999999995,
+    "densidad_fronteras_hostiles": 0.1424,
+    "energia_total": -8113.200000000109,
+    "energia_por_celda": -3.2452800000000437
+  },
+  {
+    "intentos": 70000,
+    "barridos": 28.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0532,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.6,
+      16.76,
+      14.52,
+      31.72,
+      18.4
+    ],
+    "entropia": 1.5680957957353656,
+    "entropia_normalizada": 0.9743126986264359,
+    "densidad_fronteras": 0.1402,
+    "fragmentacion": 0.6576000000000001,
+    "indice_dominio": 0.14649999999999996,
+    "componentes": [
+      6,
+      8,
+      7,
+      7,
+      7
+    ],
+    "mayores_componentes": [
+      178,
+      197,
+      125,
+      185,
+      171
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 31.72,
+    "densidad_fronteras_hostiles": 0.1402,
+    "energia_total": -8142.3500000001095,
+    "energia_por_celda": -3.2569400000000437
+  },
+  {
+    "intentos": 72500,
+    "barridos": 29.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0464,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.279999999999998,
+      16.6,
+      14.84,
+      32.12,
+      18.16
+    ],
+    "entropia": 1.5664492812675834,
+    "entropia_normalizada": 0.973289661667345,
+    "densidad_fronteras": 0.1374,
+    "fragmentacion": 0.6591999999999999,
+    "indice_dominio": 0.15149999999999997,
+    "componentes": [
+      6,
+      7,
+      6,
+      7,
+      7
+    ],
+    "mayores_componentes": [
+      178,
+      192,
+      134,
+      184,
+      164
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 32.12,
+    "densidad_fronteras_hostiles": 0.1374,
+    "energia_total": -8179.450000000109,
+    "energia_por_celda": -3.2717800000000437
+  },
+  {
+    "intentos": 75000,
+    "barridos": 30.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0436,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.240000000000002,
+      16.6,
+      14.280000000000001,
+      32.12,
+      18.759999999999998
+    ],
+    "entropia": 1.5651158049242178,
+    "entropia_normalizada": 0.972461126230803,
+    "densidad_fronteras": 0.1372,
+    "fragmentacion": 0.6559999999999999,
+    "indice_dominio": 0.15149999999999997,
+    "componentes": [
+      6,
+      7,
+      7,
+      7,
+      7
+    ],
+    "mayores_componentes": [
+      178,
+      196,
+      131,
+      187,
+      168
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 32.12,
+    "densidad_fronteras_hostiles": 0.1372,
+    "energia_total": -8182.1000000001095,
+    "energia_por_celda": -3.272840000000044
+  },
+  {
+    "intentos": 77500,
+    "barridos": 31.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0476,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.32,
+      17.4,
+      14.48,
+      31.44,
+      18.360000000000003
+    ],
+    "entropia": 1.569998450937912,
+    "entropia_normalizada": 0.9754948847721995,
+    "densidad_fronteras": 0.136,
+    "fragmentacion": 0.6520000000000001,
+    "indice_dominio": 0.14300000000000002,
+    "componentes": [
+      6,
+      7,
+      6,
+      7,
+      7
+    ],
+    "mayores_componentes": [
+      178,
+      202,
+      137,
+      185,
+      168
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 31.44,
+    "densidad_fronteras_hostiles": 0.136,
+    "energia_total": -8198.000000000107,
+    "energia_por_celda": -3.279200000000043
+  },
+  {
+    "intentos": 80000,
+    "barridos": 32.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0504,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.44,
+      17.68,
+      13.96,
+      31.680000000000003,
+      18.240000000000002
+    ],
+    "entropia": 1.5674920468546802,
+    "entropia_normalizada": 0.9739375683551648,
+    "densidad_fronteras": 0.133,
+    "fragmentacion": 0.6544,
+    "indice_dominio": 0.14600000000000002,
+    "componentes": [
+      6,
+      7,
+      6,
+      7,
+      7
+    ],
+    "mayores_componentes": [
+      177,
+      199,
+      135,
+      187,
+      166
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 31.680000000000003,
+    "densidad_fronteras_hostiles": 0.133,
+    "energia_total": -8237.750000000107,
+    "energia_por_celda": -3.2951000000000428
+  },
+  {
+    "intentos": 80000,
+    "barridos": 32.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.44,
+      17.68,
+      13.96,
+      31.680000000000003,
+      18.240000000000002
+    ],
+    "entropia": 1.5674920468546802,
+    "entropia_normalizada": 0.9739375683551648,
+    "densidad_fronteras": 0.133,
+    "fragmentacion": 0.6544,
+    "indice_dominio": 0.14600000000000002,
+    "componentes": [
+      6,
+      7,
+      6,
+      7,
+      7
+    ],
+    "mayores_componentes": [
+      177,
+      199,
+      135,
+      187,
+      166
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 31.680000000000003,
+    "densidad_fronteras_hostiles": 0.1186,
+    "energia_total": -8396.150000000114,
+    "energia_por_celda": -3.3584600000000457
+  },
+  {
+    "intentos": 82500,
+    "barridos": 33.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.04,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      18.279999999999998,
+      17.36,
+      13.919999999999998,
+      32.16,
+      18.279999999999998
+    ],
+    "entropia": 1.564579521872978,
+    "entropia_normalizada": 0.9721279148362556,
+    "densidad_fronteras": 0.1328,
+    "fragmentacion": 0.6516,
+    "indice_dominio": 0.15200000000000002,
+    "componentes": [
+      6,
+      7,
+      6,
+      7,
+      7
+    ],
+    "mayores_componentes": [
+      176,
+      194,
+      134,
+      196,
+      171
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 32.16,
+    "densidad_fronteras_hostiles": 0.1172,
+    "energia_total": -8412.000000000115,
+    "energia_por_celda": -3.364800000000046
+  },
+  {
+    "intentos": 85000,
+    "barridos": 34.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.04,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      17.919999999999998,
+      17.28,
+      14.04,
+      32.4,
+      18.360000000000003
+    ],
+    "entropia": 1.56345602137328,
+    "entropia_normalizada": 0.971429844726798,
+    "densidad_fronteras": 0.1336,
+    "fragmentacion": 0.6476,
+    "indice_dominio": 0.15500000000000003,
+    "componentes": [
+      6,
+      7,
+      6,
+      7,
+      7
+    ],
+    "mayores_componentes": [
+      178,
+      194,
+      139,
+      198,
+      172
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 32.4,
+    "densidad_fronteras_hostiles": 0.1168,
+    "energia_total": -8414.600000000115,
+    "energia_por_celda": -3.365840000000046
+  },
+  {
+    "intentos": 87500,
+    "barridos": 35.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0452,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      17.64,
+      17.0,
+      14.12,
+      32.800000000000004,
+      18.44
+    ],
+    "entropia": 1.561087623738032,
+    "entropia_normalizada": 0.9699582765370901,
+    "densidad_fronteras": 0.1326,
+    "fragmentacion": 0.6488,
+    "indice_dominio": 0.16000000000000003,
+    "componentes": [
+      5,
+      7,
+      6,
+      7,
+      7
+    ],
+    "mayores_componentes": [
+      173,
+      194,
+      140,
+      201,
+      170
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 32.800000000000004,
+    "densidad_fronteras_hostiles": 0.1154,
+    "energia_total": -8432.250000000115,
+    "energia_por_celda": -3.3729000000000458
+  },
+  {
+    "intentos": 90000,
+    "barridos": 36.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0432,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      17.2,
+      16.919999999999998,
+      14.24,
+      33.239999999999995,
+      18.4
+    ],
+    "entropia": 1.5585216283192154,
+    "entropia_normalizada": 0.9683639339414594,
+    "densidad_fronteras": 0.132,
+    "fragmentacion": 0.6452,
+    "indice_dominio": 0.16549999999999998,
+    "componentes": [
+      5,
+      7,
+      6,
+      7,
+      7
+    ],
+    "mayores_componentes": [
+      174,
+      192,
+      141,
+      207,
+      173
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 33.239999999999995,
+    "densidad_fronteras_hostiles": 0.1136,
+    "energia_total": -8453.400000000114,
+    "energia_por_celda": -3.3813600000000457
+  },
+  {
+    "intentos": 92500,
+    "barridos": 37.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0484,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      17.24,
+      16.84,
+      14.04,
+      33.44,
+      18.44
+    ],
+    "entropia": 1.5567632138115792,
+    "entropia_normalizada": 0.9672713695784286,
+    "densidad_fronteras": 0.131,
+    "fragmentacion": 0.6468,
+    "indice_dominio": 0.16799999999999998,
+    "componentes": [
+      4,
+      7,
+      6,
+      7,
+      6
+    ],
+    "mayores_componentes": [
+      176,
+      187,
+      143,
+      205,
+      172
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 33.44,
+    "densidad_fronteras_hostiles": 0.1124,
+    "energia_total": -8468.850000000113,
+    "energia_por_celda": -3.3875400000000453
+  },
+  {
+    "intentos": 95000,
+    "barridos": 38.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0412,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      17.4,
+      17.04,
+      14.16,
+      33.4,
+      18.0
+    ],
+    "entropia": 1.5575401329450465,
+    "entropia_normalizada": 0.9677540965773795,
+    "densidad_fronteras": 0.1292,
+    "fragmentacion": 0.6476000000000001,
+    "indice_dominio": 0.16750000000000004,
+    "componentes": [
+      4,
+      6,
+      6,
+      7,
+      6
+    ],
+    "mayores_componentes": [
+      173,
+      191,
+      148,
+      203,
+      166
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 33.4,
+    "densidad_fronteras_hostiles": 0.1108,
+    "energia_total": -8490.500000000113,
+    "energia_por_celda": -3.396200000000045
+  },
+  {
+    "intentos": 97500,
+    "barridos": 39.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.05,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      17.2,
+      16.84,
+      14.000000000000002,
+      33.96,
+      18.0
+    ],
+    "entropia": 1.5534378795733068,
+    "entropia_normalizada": 0.9652052232471028,
+    "densidad_fronteras": 0.1286,
+    "fragmentacion": 0.6444000000000001,
+    "indice_dominio": 0.1745,
+    "componentes": [
+      4,
+      6,
+      6,
+      6,
+      6
+    ],
+    "mayores_componentes": [
+      175,
+      192,
+      147,
+      205,
+      170
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 33.96,
+    "densidad_fronteras_hostiles": 0.1102,
+    "energia_total": -8498.450000000114,
+    "energia_por_celda": -3.3993800000000456
+  },
+  {
+    "intentos": 100000,
+    "barridos": 40.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0424,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      16.84,
+      16.8,
+      13.719999999999999,
+      34.4,
+      18.240000000000002
+    ],
+    "entropia": 1.549639802461824,
+    "entropia_normalizada": 0.9628453452535873,
+    "densidad_fronteras": 0.1266,
+    "fragmentacion": 0.65,
+    "indice_dominio": 0.17999999999999994,
+    "componentes": [
+      4,
+      6,
+      6,
+      6,
+      6
+    ],
+    "mayores_componentes": [
+      168,
+      184,
+      141,
+      211,
+      171
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 34.4,
+    "densidad_fronteras_hostiles": 0.1074,
+    "energia_total": -8533.750000000111,
+    "energia_por_celda": -3.4135000000000444
+  },
+  {
+    "intentos": 102500,
+    "barridos": 41.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0376,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      16.8,
+      16.36,
+      13.76,
+      35.04,
+      18.04
+    ],
+    "entropia": 1.5451701414681098,
+    "entropia_normalizada": 0.9600681887325542,
+    "densidad_fronteras": 0.1272,
+    "fragmentacion": 0.5796,
+    "indice_dominio": 0.188,
+    "componentes": [
+      4,
+      6,
+      6,
+      5,
+      6
+    ],
+    "mayores_componentes": [
+      171,
+      174,
+      142,
+      402,
+      162
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 35.04,
+    "densidad_fronteras_hostiles": 0.107,
+    "energia_total": -8536.80000000011,
+    "energia_por_celda": -3.414720000000044
+  },
+  {
+    "intentos": 105000,
+    "barridos": 42.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0412,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      16.56,
+      16.6,
+      13.84,
+      34.8,
+      18.2
+    ],
+    "entropia": 1.5469914768617392,
+    "entropia_normalizada": 0.961199848040166,
+    "densidad_fronteras": 0.1278,
+    "fragmentacion": 0.5764,
+    "indice_dominio": 0.18499999999999994,
+    "componentes": [
+      4,
+      6,
+      6,
+      5,
+      6
+    ],
+    "mayores_componentes": [
+      171,
+      176,
+      144,
+      404,
+      164
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 34.8,
+    "densidad_fronteras_hostiles": 0.1068,
+    "energia_total": -8537.650000000109,
+    "energia_por_celda": -3.4150600000000435
+  },
+  {
+    "intentos": 107500,
+    "barridos": 43.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0464,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      16.36,
+      16.24,
+      13.919999999999998,
+      35.6,
+      17.88
+    ],
+    "entropia": 1.5413315555763332,
+    "entropia_normalizada": 0.9576831412186857,
+    "densidad_fronteras": 0.1266,
+    "fragmentacion": 0.5775999999999999,
+    "indice_dominio": 0.19499999999999995,
+    "componentes": [
+      4,
+      7,
+      6,
+      5,
+      5
+    ],
+    "mayores_componentes": [
+      167,
+      173,
+      145,
+      413,
+      158
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 35.6,
+    "densidad_fronteras_hostiles": 0.1044,
+    "energia_total": -8566.75000000011,
+    "energia_por_celda": -3.426700000000044
+  },
+  {
+    "intentos": 110000,
+    "barridos": 44.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0416,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      16.24,
+      16.439999999999998,
+      14.12,
+      35.76,
+      17.44
+    ],
+    "entropia": 1.540727051192688,
+    "entropia_normalizada": 0.9573075415270326,
+    "densidad_fronteras": 0.1238,
+    "fragmentacion": 0.5776,
+    "indice_dominio": 0.19699999999999995,
+    "componentes": [
+      4,
+      6,
+      6,
+      5,
+      5
+    ],
+    "mayores_componentes": [
+      168,
+      176,
+      145,
+      414,
+      153
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 35.76,
+    "densidad_fronteras_hostiles": 0.1028,
+    "energia_total": -8590.650000000109,
+    "energia_por_celda": -3.4362600000000434
+  },
+  {
+    "intentos": 112500,
+    "barridos": 45.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0412,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      16.48,
+      16.400000000000002,
+      13.919999999999998,
+      35.6,
+      17.599999999999998
+    ],
+    "entropia": 1.5415578108412653,
+    "entropia_normalizada": 0.957823721518916,
+    "densidad_fronteras": 0.1228,
+    "fragmentacion": 0.5748,
+    "indice_dominio": 0.19499999999999995,
+    "componentes": [
+      4,
+      6,
+      6,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      169,
+      179,
+      147,
+      411,
+      157
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 35.6,
+    "densidad_fronteras_hostiles": 0.1012,
+    "energia_total": -8610.50000000011,
+    "energia_por_celda": -3.4442000000000434
+  },
+  {
+    "intentos": 115000,
+    "barridos": 46.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0388,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      16.48,
+      16.2,
+      13.84,
+      36.0,
+      17.48
+    ],
+    "entropia": 1.5383700942447809,
+    "entropia_normalizada": 0.9558430818360448,
+    "densidad_fronteras": 0.1212,
+    "fragmentacion": 0.5712,
+    "indice_dominio": 0.19999999999999996,
+    "componentes": [
+      4,
+      6,
+      6,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      170,
+      179,
+      151,
+      416,
+      156
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 36.0,
+    "densidad_fronteras_hostiles": 0.0998,
+    "energia_total": -8629.500000000107,
+    "energia_por_celda": -3.451800000000043
+  },
+  {
+    "intentos": 117500,
+    "barridos": 47.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0392,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      16.36,
+      16.28,
+      13.88,
+      36.32,
+      17.16
+    ],
+    "entropia": 1.5360911796849739,
+    "entropia_normalizada": 0.9544271126071602,
+    "densidad_fronteras": 0.1186,
+    "fragmentacion": 0.5728,
+    "indice_dominio": 0.20400000000000001,
+    "componentes": [
+      4,
+      4,
+      6,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      165,
+      182,
+      154,
+      415,
+      152
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 36.32,
+    "densidad_fronteras_hostiles": 0.0972,
+    "energia_total": -8663.950000000103,
+    "energia_por_celda": -3.465580000000041
+  },
+  {
+    "intentos": 120000,
+    "barridos": 48.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0388,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      16.72,
+      16.2,
+      14.32,
+      36.4,
+      16.36
+    ],
+    "entropia": 1.5362538530637448,
+    "entropia_normalizada": 0.9545281872603134,
+    "densidad_fronteras": 0.1186,
+    "fragmentacion": 0.5708,
+    "indice_dominio": 0.20499999999999996,
+    "componentes": [
+      4,
+      4,
+      6,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      173,
+      182,
+      156,
+      416,
+      146
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 36.4,
+    "densidad_fronteras_hostiles": 0.0966,
+    "energia_total": -8670.550000000103,
+    "energia_por_celda": -3.4682200000000414
+  },
+  {
+    "intentos": 122500,
+    "barridos": 49.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0416,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      16.36,
+      15.959999999999999,
+      14.360000000000001,
+      37.16,
+      16.16
+    ],
+    "entropia": 1.5301354225834065,
+    "entropia_normalizada": 0.9507265926582049,
+    "densidad_fronteras": 0.1182,
+    "fragmentacion": 0.5648,
+    "indice_dominio": 0.21449999999999997,
+    "componentes": [
+      4,
+      4,
+      6,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      174,
+      181,
+      153,
+      431,
+      149
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 37.16,
+    "densidad_fronteras_hostiles": 0.094,
+    "energia_total": -8700.050000000101,
+    "energia_por_celda": -3.4800200000000405
+  },
+  {
+    "intentos": 125000,
+    "barridos": 50.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0388,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      15.76,
+      16.56,
+      14.32,
+      37.24,
+      16.12
+    ],
+    "entropia": 1.5293458499891004,
+    "entropia_normalizada": 0.9502360036219917,
+    "densidad_fronteras": 0.1148,
+    "fragmentacion": 0.5640000000000001,
+    "indice_dominio": 0.21550000000000002,
+    "componentes": [
+      5,
+      4,
+      6,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      170,
+      184,
+      154,
+      432,
+      150
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 37.24,
+    "densidad_fronteras_hostiles": 0.091,
+    "energia_total": -8740.700000000095,
+    "energia_por_celda": -3.4962800000000382
+  },
+  {
+    "intentos": 127500,
+    "barridos": 51.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.034,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      15.72,
+      16.28,
+      14.360000000000001,
+      37.480000000000004,
+      16.16
+    ],
+    "entropia": 1.5274169198319905,
+    "entropia_normalizada": 0.9490374919290537,
+    "densidad_fronteras": 0.113,
+    "fragmentacion": 0.5611999999999999,
+    "indice_dominio": 0.21850000000000003,
+    "componentes": [
+      4,
+      4,
+      5,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      172,
+      181,
+      156,
+      435,
+      153
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 37.480000000000004,
+    "densidad_fronteras_hostiles": 0.0892,
+    "energia_total": -8764.550000000094,
+    "energia_por_celda": -3.5058200000000377
+  },
+  {
+    "intentos": 130000,
+    "barridos": 52.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0388,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      15.76,
+      16.24,
+      14.52,
+      37.68,
+      15.8
+    ],
+    "entropia": 1.5258817245816092,
+    "entropia_normalizada": 0.9480836214886218,
+    "densidad_fronteras": 0.1104,
+    "fragmentacion": 0.5616,
+    "indice_dominio": 0.22100000000000003,
+    "componentes": [
+      3,
+      4,
+      4,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      175,
+      181,
+      156,
+      437,
+      147
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 37.68,
+    "densidad_fronteras_hostiles": 0.0874,
+    "energia_total": -8790.20000000009,
+    "energia_por_celda": -3.516080000000036
+  },
+  {
+    "intentos": 132500,
+    "barridos": 53.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0292,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      15.68,
+      16.400000000000002,
+      14.48,
+      37.6,
+      15.840000000000002
+    ],
+    "entropia": 1.5264854541522537,
+    "entropia_normalizada": 0.9484587397618899,
+    "densidad_fronteras": 0.1094,
+    "fragmentacion": 0.5616,
+    "indice_dominio": 0.21999999999999997,
+    "componentes": [
+      3,
+      4,
+      4,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      172,
+      184,
+      156,
+      440,
+      144
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 37.6,
+    "densidad_fronteras_hostiles": 0.0856,
+    "energia_total": -8812.250000000087,
+    "energia_por_celda": -3.524900000000035
+  },
+  {
+    "intentos": 135000,
+    "barridos": 54.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.028,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      15.68,
+      16.400000000000002,
+      14.48,
+      37.92,
+      15.52
+    ],
+    "entropia": 1.5236730423496097,
+    "entropia_normalizada": 0.9467112900585394,
+    "densidad_fronteras": 0.1106,
+    "fragmentacion": 0.5616,
+    "indice_dominio": 0.22399999999999998,
+    "componentes": [
+      3,
+      4,
+      4,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      168,
+      185,
+      157,
+      445,
+      141
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 37.92,
+    "densidad_fronteras_hostiles": 0.0862,
+    "energia_total": -8802.95000000009,
+    "energia_por_celda": -3.5211800000000357
+  },
+  {
+    "intentos": 137500,
+    "barridos": 55.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.036,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      15.559999999999999,
+      16.28,
+      14.799999999999999,
+      38.080000000000005,
+      15.28
+    ],
+    "entropia": 1.5224779993211068,
+    "entropia_normalizada": 0.9459687680766287,
+    "densidad_fronteras": 0.1102,
+    "fragmentacion": 0.5596,
+    "indice_dominio": 0.22600000000000003,
+    "componentes": [
+      3,
+      4,
+      4,
+      5,
+      5
+    ],
+    "mayores_componentes": [
+      168,
+      182,
+      161,
+      452,
+      138
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 38.080000000000005,
+    "densidad_fronteras_hostiles": 0.085,
+    "energia_total": -8817.050000000088,
+    "energia_por_celda": -3.5268200000000354
+  },
+  {
+    "intentos": 140000,
+    "barridos": 56.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0212,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      15.64,
+      16.12,
+      14.879999999999999,
+      38.12,
+      15.24
+    ],
+    "entropia": 1.5222123431306405,
+    "entropia_normalizada": 0.9458037066049099,
+    "densidad_fronteras": 0.1088,
+    "fragmentacion": 0.5568,
+    "indice_dominio": 0.22649999999999998,
+    "componentes": [
+      3,
+      4,
+      4,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      169,
+      182,
+      163,
+      454,
+      140
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 38.12,
+    "densidad_fronteras_hostiles": 0.0832,
+    "energia_total": -8840.00000000009,
+    "energia_por_celda": -3.5360000000000356
+  },
+  {
+    "intentos": 142500,
+    "barridos": 57.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0284,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      15.559999999999999,
+      16.24,
+      14.92,
+      38.04,
+      15.24
+    ],
+    "entropia": 1.5229008374975075,
+    "entropia_normalizada": 0.9462314922072919,
+    "densidad_fronteras": 0.1084,
+    "fragmentacion": 0.556,
+    "indice_dominio": 0.22550000000000003,
+    "componentes": [
+      3,
+      4,
+      4,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      170,
+      181,
+      164,
+      454,
+      141
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 38.04,
+    "densidad_fronteras_hostiles": 0.0824,
+    "energia_total": -8849.70000000009,
+    "energia_por_celda": -3.539880000000036
+  },
+  {
+    "intentos": 145000,
+    "barridos": 58.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0288,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      15.4,
+      16.28,
+      15.040000000000001,
+      38.24,
+      15.040000000000001
+    ],
+    "entropia": 1.5210727105033826,
+    "entropia_normalizada": 0.9450956130410306,
+    "densidad_fronteras": 0.1082,
+    "fragmentacion": 0.5552,
+    "indice_dominio": 0.22800000000000004,
+    "componentes": [
+      3,
+      4,
+      4,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      166,
+      182,
+      168,
+      456,
+      140
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 38.24,
+    "densidad_fronteras_hostiles": 0.0818,
+    "energia_total": -8856.75000000009,
+    "energia_por_celda": -3.5427000000000355
+  },
+  {
+    "intentos": 147500,
+    "barridos": 59.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.024,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      15.76,
+      16.12,
+      15.040000000000001,
+      38.279999999999994,
+      14.799999999999999
+    ],
+    "entropia": 1.5206719435166374,
+    "entropia_normalizada": 0.9448466025115476,
+    "densidad_fronteras": 0.108,
+    "fragmentacion": 0.5536,
+    "indice_dominio": 0.22849999999999998,
+    "componentes": [
+      3,
+      4,
+      4,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      166,
+      181,
+      168,
+      462,
+      139
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 38.279999999999994,
+    "densidad_fronteras_hostiles": 0.0814,
+    "energia_total": -8861.600000000086,
+    "energia_por_celda": -3.5446400000000344
+  },
+  {
+    "intentos": 150000,
+    "barridos": 60.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0288,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      15.68,
+      16.2,
+      15.079999999999998,
+      38.519999999999996,
+      14.52
+    ],
+    "entropia": 1.518328009478834,
+    "entropia_normalizada": 0.943390234409557,
+    "densidad_fronteras": 0.107,
+    "fragmentacion": 0.55,
+    "indice_dominio": 0.23149999999999998,
+    "componentes": [
+      3,
+      4,
+      4,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      164,
+      181,
+      168,
+      472,
+      140
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 38.519999999999996,
+    "densidad_fronteras_hostiles": 0.0806,
+    "energia_total": -8872.650000000085,
+    "energia_por_celda": -3.549060000000034
+  },
+  {
+    "intentos": 152500,
+    "barridos": 61.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0308,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      15.28,
+      15.72,
+      15.36,
+      39.160000000000004,
+      14.48
+    ],
+    "entropia": 1.5126083017105652,
+    "entropia_normalizada": 0.9398363801576596,
+    "densidad_fronteras": 0.1076,
+    "fragmentacion": 0.5456000000000001,
+    "indice_dominio": 0.2395,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      162,
+      181,
+      170,
+      483,
+      140
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 39.160000000000004,
+    "densidad_fronteras_hostiles": 0.0798,
+    "energia_total": -8880.100000000086,
+    "energia_por_celda": -3.5520400000000345
+  },
+  {
+    "intentos": 155000,
+    "barridos": 62.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0284,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      14.96,
+      15.6,
+      15.52,
+      39.68,
+      14.24
+    ],
+    "entropia": 1.5075101585062833,
+    "entropia_normalizada": 0.9366687256834516,
+    "densidad_fronteras": 0.1076,
+    "fragmentacion": 0.5436,
+    "indice_dominio": 0.246,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      160,
+      178,
+      174,
+      487,
+      142
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 39.68,
+    "densidad_fronteras_hostiles": 0.078,
+    "energia_total": -8899.900000000085,
+    "energia_por_celda": -3.559960000000034
+  },
+  {
+    "intentos": 157500,
+    "barridos": 63.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0328,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      14.879999999999999,
+      15.6,
+      15.76,
+      39.76,
+      14.000000000000002
+    ],
+    "entropia": 1.5064814557374593,
+    "entropia_normalizada": 0.936029556715903,
+    "densidad_fronteras": 0.1062,
+    "fragmentacion": 0.5388,
+    "indice_dominio": 0.247,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      160,
+      180,
+      177,
+      492,
+      144
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 39.76,
+    "densidad_fronteras_hostiles": 0.0754,
+    "energia_total": -8931.65000000008,
+    "energia_por_celda": -3.572660000000032
+  },
+  {
+    "intentos": 160000,
+    "barridos": 64.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0296,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      14.680000000000001,
+      15.28,
+      16.0,
+      40.12,
+      13.919999999999998
+    ],
+    "entropia": 1.502824493714584,
+    "entropia_normalizada": 0.9337573584567329,
+    "densidad_fronteras": 0.1052,
+    "fragmentacion": 0.5376,
+    "indice_dominio": 0.25150000000000006,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      159,
+      175,
+      179,
+      498,
+      145
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 40.12,
+    "densidad_fronteras_hostiles": 0.0744,
+    "energia_total": -8944.900000000078,
+    "energia_por_celda": -3.577960000000031
+  },
+  {
+    "intentos": 162500,
+    "barridos": 65.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.016,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      15.040000000000001,
+      15.160000000000002,
+      15.879999999999999,
+      39.839999999999996,
+      14.08
+    ],
+    "entropia": 1.5058040566809143,
+    "entropia_normalizada": 0.935608665017434,
+    "densidad_fronteras": 0.1042,
+    "fragmentacion": 0.5392,
+    "indice_dominio": 0.248,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      4
+    ],
+    "mayores_componentes": [
+      161,
+      172,
+      178,
+      495,
+      146
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 39.839999999999996,
+    "densidad_fronteras_hostiles": 0.074,
+    "energia_total": -8951.55000000008,
+    "energia_por_celda": -3.5806200000000317
+  },
+  {
+    "intentos": 165000,
+    "barridos": 66.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0196,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      14.96,
+      15.0,
+      15.8,
+      40.12,
+      14.12
+    ],
+    "entropia": 1.5031359830438293,
+    "entropia_normalizada": 0.9339508976587355,
+    "densidad_fronteras": 0.104,
+    "fragmentacion": 0.5356,
+    "indice_dominio": 0.25150000000000006,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      3
+    ],
+    "mayores_componentes": [
+      163,
+      172,
+      179,
+      498,
+      149
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 40.12,
+    "densidad_fronteras_hostiles": 0.0734,
+    "energia_total": -8958.600000000079,
+    "energia_por_celda": -3.5834400000000315
+  },
+  {
+    "intentos": 167500,
+    "barridos": 67.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0256,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      14.96,
+      15.0,
+      16.08,
+      39.879999999999995,
+      14.08
+    ],
+    "entropia": 1.5052950672325847,
+    "entropia_normalizada": 0.9352924120918645,
+    "densidad_fronteras": 0.1046,
+    "fragmentacion": 0.5364,
+    "indice_dominio": 0.2485,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      3
+    ],
+    "mayores_componentes": [
+      162,
+      172,
+      180,
+      497,
+      148
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 39.879999999999995,
+    "densidad_fronteras_hostiles": 0.0738,
+    "energia_total": -8952.850000000079,
+    "energia_por_celda": -3.5811400000000315
+  },
+  {
+    "intentos": 170000,
+    "barridos": 68.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.022,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      14.52,
+      14.96,
+      15.840000000000002,
+      40.08,
+      14.6
+    ],
+    "entropia": 1.5036399120588284,
+    "entropia_normalizada": 0.9342640063602926,
+    "densidad_fronteras": 0.1038,
+    "fragmentacion": 0.534,
+    "indice_dominio": 0.251,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      3
+    ],
+    "mayores_componentes": [
+      154,
+      176,
+      181,
+      501,
+      153
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 40.08,
+    "densidad_fronteras_hostiles": 0.0734,
+    "energia_total": -8959.050000000074,
+    "energia_por_celda": -3.5836200000000296
+  },
+  {
+    "intentos": 172500,
+    "barridos": 69.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.026,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      14.52,
+      14.84,
+      15.76,
+      40.32,
+      14.56
+    ],
+    "entropia": 1.5012961323086829,
+    "entropia_normalizada": 0.9328077341226139,
+    "densidad_fronteras": 0.1038,
+    "fragmentacion": 0.5324,
+    "indice_dominio": 0.254,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      3
+    ],
+    "mayores_componentes": [
+      154,
+      178,
+      180,
+      503,
+      154
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 40.32,
+    "densidad_fronteras_hostiles": 0.0728,
+    "energia_total": -8965.650000000072,
+    "energia_por_celda": -3.586260000000029
+  },
+  {
+    "intentos": 175000,
+    "barridos": 70.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0232,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      14.360000000000001,
+      14.719999999999999,
+      15.840000000000002,
+      40.28,
+      14.799999999999999
+    ],
+    "entropia": 1.5016230478866979,
+    "entropia_normalizada": 0.9330108581918863,
+    "densidad_fronteras": 0.1036,
+    "fragmentacion": 0.5336,
+    "indice_dominio": 0.25349999999999995,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      3
+    ],
+    "mayores_componentes": [
+      151,
+      178,
+      180,
+      501,
+      156
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 40.28,
+    "densidad_fronteras_hostiles": 0.0728,
+    "energia_total": -8966.100000000073,
+    "energia_por_celda": -3.5864400000000294
+  },
+  {
+    "intentos": 177500,
+    "barridos": 71.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.02,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      14.280000000000001,
+      14.84,
+      15.76,
+      40.239999999999995,
+      14.879999999999999
+    ],
+    "entropia": 1.5020487364005604,
+    "entropia_normalizada": 0.9332753533367898,
+    "densidad_fronteras": 0.1022,
+    "fragmentacion": 0.5332,
+    "indice_dominio": 0.253,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      3
+    ],
+    "mayores_componentes": [
+      150,
+      180,
+      180,
+      501,
+      156
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 40.239999999999995,
+    "densidad_fronteras_hostiles": 0.0724,
+    "energia_total": -8973.650000000074,
+    "energia_por_celda": -3.5894600000000296
+  },
+  {
+    "intentos": 180000,
+    "barridos": 72.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0248,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      14.360000000000001,
+      15.120000000000001,
+      15.920000000000002,
+      39.92,
+      14.680000000000001
+    ],
+    "entropia": 1.5051179270524635,
+    "entropia_normalizada": 0.935182348709641,
+    "densidad_fronteras": 0.103,
+    "fragmentacion": 0.5296000000000001,
+    "indice_dominio": 0.249,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      3
+    ],
+    "mayores_componentes": [
+      150,
+      189,
+      180,
+      501,
+      156
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 39.92,
+    "densidad_fronteras_hostiles": 0.073,
+    "energia_total": -8965.250000000073,
+    "energia_por_celda": -3.586100000000029
+  },
+  {
+    "intentos": 182500,
+    "barridos": 73.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.026,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      14.12,
+      15.24,
+      16.16,
+      39.839999999999996,
+      14.64
+    ],
+    "entropia": 1.5055910247378155,
+    "entropia_normalizada": 0.9354763008290096,
+    "densidad_fronteras": 0.103,
+    "fragmentacion": 0.5268,
+    "indice_dominio": 0.248,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      3
+    ],
+    "mayores_componentes": [
+      150,
+      190,
+      181,
+      502,
+      160
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 39.839999999999996,
+    "densidad_fronteras_hostiles": 0.0728,
+    "energia_total": -8967.450000000073,
+    "energia_por_celda": -3.5869800000000294
+  },
+  {
+    "intentos": 185000,
+    "barridos": 74.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0228,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      13.919999999999998,
+      15.24,
+      16.24,
+      40.08,
+      14.52
+    ],
+    "entropia": 1.5030086409645584,
+    "entropia_normalizada": 0.933871775576245,
+    "densidad_fronteras": 0.1026,
+    "fragmentacion": 0.5268,
+    "indice_dominio": 0.251,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      3
+    ],
+    "mayores_componentes": [
+      152,
+      190,
+      182,
+      505,
+      154
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 40.08,
+    "densidad_fronteras_hostiles": 0.0722,
+    "energia_total": -8974.95000000007,
+    "energia_por_celda": -3.589980000000028
+  },
+  {
+    "intentos": 187500,
+    "barridos": 75.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0228,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      13.96,
+      15.4,
+      16.2,
+      40.2,
+      14.24
+    ],
+    "entropia": 1.5017360422536692,
+    "entropia_normalizada": 0.933081065539494,
+    "densidad_fronteras": 0.1026,
+    "fragmentacion": 0.5304,
+    "indice_dominio": 0.25250000000000006,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      3
+    ],
+    "mayores_componentes": [
+      155,
+      187,
+      181,
+      502,
+      149
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 40.2,
+    "densidad_fronteras_hostiles": 0.0724,
+    "energia_total": -8972.750000000071,
+    "energia_por_celda": -3.589100000000028
+  },
+  {
+    "intentos": 190000,
+    "barridos": 76.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.028,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      14.08,
+      15.440000000000001,
+      16.16,
+      40.04,
+      14.280000000000001
+    ],
+    "entropia": 1.5034307239322415,
+    "entropia_normalizada": 0.9341340304693492,
+    "densidad_fronteras": 0.102,
+    "fragmentacion": 0.5312,
+    "indice_dominio": 0.25049999999999994,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      3
+    ],
+    "mayores_componentes": [
+      157,
+      188,
+      181,
+      499,
+      147
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 40.04,
+    "densidad_fronteras_hostiles": 0.072,
+    "energia_total": -8978.500000000071,
+    "energia_por_celda": -3.5914000000000286
+  },
+  {
+    "intentos": 192500,
+    "barridos": 77.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0236,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      13.919999999999998,
+      15.559999999999999,
+      16.24,
+      40.12,
+      14.16
+    ],
+    "entropia": 1.5023690676552626,
+    "entropia_normalizada": 0.9334743863359676,
+    "densidad_fronteras": 0.1026,
+    "fragmentacion": 0.532,
+    "indice_dominio": 0.25150000000000006,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      3
+    ],
+    "mayores_componentes": [
+      153,
+      188,
+      181,
+      498,
+      150
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 40.12,
+    "densidad_fronteras_hostiles": 0.072,
+    "energia_total": -8977.15000000007,
+    "energia_por_celda": -3.590860000000028
+  },
+  {
+    "intentos": 195000,
+    "barridos": 78.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0256,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      13.719999999999999,
+      15.52,
+      16.24,
+      40.239999999999995,
+      14.280000000000001
+    ],
+    "entropia": 1.501101032132682,
+    "entropia_normalizada": 0.9326865115675258,
+    "densidad_fronteras": 0.1024,
+    "fragmentacion": 0.5307999999999999,
+    "indice_dominio": 0.253,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      3
+    ],
+    "mayores_componentes": [
+      149,
+      188,
+      182,
+      504,
+      150
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 40.239999999999995,
+    "densidad_fronteras_hostiles": 0.0714,
+    "energia_total": -8984.20000000007,
+    "energia_por_celda": -3.593680000000028
+  },
+  {
+    "intentos": 197500,
+    "barridos": 79.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0276,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      13.68,
+      15.479999999999999,
+      16.400000000000002,
+      40.48,
+      13.96
+    ],
+    "entropia": 1.4983739225968968,
+    "entropia_normalizada": 0.9309920631425718,
+    "densidad_fronteras": 0.1014,
+    "fragmentacion": 0.5311999999999999,
+    "indice_dominio": 0.256,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      3
+    ],
+    "mayores_componentes": [
+      151,
+      188,
+      181,
+      506,
+      146
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 40.48,
+    "densidad_fronteras_hostiles": 0.0704,
+    "energia_total": -8997.45000000007,
+    "energia_por_celda": -3.598980000000028
+  },
+  {
+    "intentos": 200000,
+    "barridos": 80.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0252,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.959999999999999,
+      15.68,
+      16.400000000000002,
+      41.08,
+      13.88
+    ],
+    "entropia": 1.491381367244656,
+    "entropia_normalizada": 0.9266473442203829,
+    "densidad_fronteras": 0.1012,
+    "fragmentacion": 0.5296000000000001,
+    "indice_dominio": 0.26349999999999996,
+    "componentes": [
+      3,
+      3,
+      4,
+      5,
+      3
+    ],
+    "mayores_componentes": [
+      146,
+      192,
+      181,
+      513,
+      144
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 41.08,
+    "densidad_fronteras_hostiles": 0.0702,
+    "energia_total": -9000.10000000007,
+    "energia_por_celda": -3.600040000000028
+  },
+  {
+    "intentos": 202500,
+    "barridos": 81.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0236,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.64,
+      15.6,
+      16.400000000000002,
+      41.48,
+      13.88
+    ],
+    "entropia": 1.4868578761348483,
+    "entropia_normalizada": 0.9238367411676894,
+    "densidad_fronteras": 0.1012,
+    "fragmentacion": 0.5272,
+    "indice_dominio": 0.26849999999999996,
+    "componentes": [
+      3,
+      3,
+      5,
+      5,
+      3
+    ],
+    "mayores_componentes": [
+      148,
+      188,
+      183,
+      519,
+      144
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 41.48,
+    "densidad_fronteras_hostiles": 0.0704,
+    "energia_total": -8997.900000000069,
+    "energia_por_celda": -3.5991600000000274
+  },
+  {
+    "intentos": 205000,
+    "barridos": 82.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0228,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.959999999999999,
+      15.32,
+      16.439999999999998,
+      41.32,
+      13.96
+    ],
+    "entropia": 1.489098001824257,
+    "entropia_normalizada": 0.9252286095163235,
+    "densidad_fronteras": 0.1012,
+    "fragmentacion": 0.5287999999999999,
+    "indice_dominio": 0.26649999999999996,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      147,
+      185,
+      184,
+      517,
+      145
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 41.32,
+    "densidad_fronteras_hostiles": 0.07,
+    "energia_total": -9002.300000000067,
+    "energia_por_celda": -3.6009200000000265
+  },
+  {
+    "intentos": 207500,
+    "barridos": 83.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.02,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.8,
+      15.28,
+      16.439999999999998,
+      41.64,
+      13.84
+    ],
+    "entropia": 1.4855158080971615,
+    "entropia_normalizada": 0.9230028674113188,
+    "densidad_fronteras": 0.1008,
+    "fragmentacion": 0.5288,
+    "indice_dominio": 0.27049999999999996,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      145,
+      186,
+      181,
+      521,
+      145
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 41.64,
+    "densidad_fronteras_hostiles": 0.0696,
+    "energia_total": -9007.60000000007,
+    "energia_por_celda": -3.603040000000028
+  },
+  {
+    "intentos": 210000,
+    "barridos": 84.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0192,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.6,
+      15.36,
+      16.48,
+      41.64,
+      13.919999999999998
+    ],
+    "entropia": 1.4851909337581055,
+    "entropia_normalizada": 0.9228010116351213,
+    "densidad_fronteras": 0.1008,
+    "fragmentacion": 0.5284,
+    "indice_dominio": 0.27049999999999996,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      144,
+      188,
+      182,
+      522,
+      143
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 41.64,
+    "densidad_fronteras_hostiles": 0.0698,
+    "energia_total": -9005.400000000069,
+    "energia_por_celda": -3.6021600000000276
+  },
+  {
+    "intentos": 212500,
+    "barridos": 85.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0228,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.72,
+      15.24,
+      16.439999999999998,
+      41.64,
+      13.96
+    ],
+    "entropia": 1.4854846900234318,
+    "entropia_normalizada": 0.9229835326650142,
+    "densidad_fronteras": 0.1014,
+    "fragmentacion": 0.5276,
+    "indice_dominio": 0.27049999999999996,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      143,
+      190,
+      182,
+      521,
+      145
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 41.64,
+    "densidad_fronteras_hostiles": 0.07,
+    "energia_total": -9001.850000000068,
+    "energia_por_celda": -3.600740000000027
+  },
+  {
+    "intentos": 215000,
+    "barridos": 86.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0264,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.64,
+      15.040000000000001,
+      16.439999999999998,
+      41.959999999999994,
+      13.919999999999998
+    ],
+    "entropia": 1.4820600197621923,
+    "entropia_normalizada": 0.9208556653923587,
+    "densidad_fronteras": 0.1018,
+    "fragmentacion": 0.5312,
+    "indice_dominio": 0.27449999999999997,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      141,
+      183,
+      182,
+      520,
+      146
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 41.959999999999994,
+    "densidad_fronteras_hostiles": 0.07,
+    "energia_total": -9000.950000000068,
+    "energia_por_celda": -3.600380000000027
+  },
+  {
+    "intentos": 217500,
+    "barridos": 87.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0292,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      13.08,
+      14.799999999999999,
+      16.56,
+      41.8,
+      13.76
+    ],
+    "entropia": 1.4841243136296707,
+    "entropia_normalizada": 0.9221382832874203,
+    "densidad_fronteras": 0.1018,
+    "fragmentacion": 0.5344,
+    "indice_dominio": 0.27249999999999996,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      143,
+      179,
+      183,
+      515,
+      144
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 41.8,
+    "densidad_fronteras_hostiles": 0.0698,
+    "energia_total": -9003.150000000069,
+    "energia_por_celda": -3.6012600000000274
+  },
+  {
+    "intentos": 220000,
+    "barridos": 88.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0156,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.8,
+      14.799999999999999,
+      16.6,
+      42.16,
+      13.639999999999999
+    ],
+    "entropia": 1.4798568717113465,
+    "entropia_normalizada": 0.9194867725423613,
+    "densidad_fronteras": 0.1018,
+    "fragmentacion": 0.5364,
+    "indice_dominio": 0.2769999999999999,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      141,
+      178,
+      183,
+      515,
+      142
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 42.16,
+    "densidad_fronteras_hostiles": 0.0698,
+    "energia_total": -9003.150000000069,
+    "energia_por_celda": -3.6012600000000274
+  },
+  {
+    "intentos": 222500,
+    "barridos": 89.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0188,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.6,
+      14.879999999999999,
+      16.6,
+      42.24,
+      13.68
+    ],
+    "entropia": 1.478742470353912,
+    "entropia_normalizada": 0.9187943560478667,
+    "densidad_fronteras": 0.102,
+    "fragmentacion": 0.5348,
+    "indice_dominio": 0.278,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      140,
+      181,
+      183,
+      515,
+      144
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 42.24,
+    "densidad_fronteras_hostiles": 0.0698,
+    "energia_total": -9002.70000000007,
+    "energia_por_celda": -3.601080000000028
+  },
+  {
+    "intentos": 225000,
+    "barridos": 90.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0208,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.920000000000002,
+      14.680000000000001,
+      16.68,
+      42.199999999999996,
+      13.52
+    ],
+    "entropia": 1.4794046931620792,
+    "entropia_normalizada": 0.9192058182130431,
+    "densidad_fronteras": 0.102,
+    "fragmentacion": 0.5344,
+    "indice_dominio": 0.27749999999999997,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      145,
+      179,
+      185,
+      514,
+      141
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 42.199999999999996,
+    "densidad_fronteras_hostiles": 0.07,
+    "energia_total": -9000.500000000071,
+    "energia_por_celda": -3.6002000000000285
+  },
+  {
+    "intentos": 227500,
+    "barridos": 91.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.02,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.559999999999999,
+      14.96,
+      16.520000000000003,
+      42.24,
+      13.719999999999999
+    ],
+    "entropia": 1.4787917855186261,
+    "entropia_normalizada": 0.9188249972825071,
+    "densidad_fronteras": 0.1008,
+    "fragmentacion": 0.5312,
+    "indice_dominio": 0.278,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      145,
+      183,
+      186,
+      517,
+      141
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 42.24,
+    "densidad_fronteras_hostiles": 0.0692,
+    "energia_total": -9012.00000000007,
+    "energia_por_celda": -3.6048000000000275
+  },
+  {
+    "intentos": 230000,
+    "barridos": 92.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0228,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.04,
+      15.040000000000001,
+      16.520000000000003,
+      42.8,
+      13.600000000000001
+    ],
+    "entropia": 1.4718124205113892,
+    "entropia_normalizada": 0.9144884739824679,
+    "densidad_fronteras": 0.1006,
+    "fragmentacion": 0.5267999999999999,
+    "indice_dominio": 0.28500000000000003,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      141,
+      189,
+      186,
+      525,
+      142
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 42.8,
+    "densidad_fronteras_hostiles": 0.069,
+    "energia_total": -9014.65000000007,
+    "energia_por_celda": -3.6058600000000283
+  },
+  {
+    "intentos": 232500,
+    "barridos": 93.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0216,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.04,
+      14.799999999999999,
+      16.439999999999998,
+      42.8,
+      13.919999999999998
+    ],
+    "entropia": 1.4721510195471281,
+    "entropia_normalizada": 0.9146988573921807,
+    "densidad_fronteras": 0.1006,
+    "fragmentacion": 0.5287999999999999,
+    "indice_dominio": 0.28500000000000003,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      142,
+      186,
+      184,
+      526,
+      140
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 42.8,
+    "densidad_fronteras_hostiles": 0.0688,
+    "energia_total": -9016.85000000007,
+    "energia_por_celda": -3.606740000000028
+  },
+  {
+    "intentos": 235000,
+    "barridos": 94.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0208,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      11.92,
+      15.079999999999998,
+      16.36,
+      42.84,
+      13.8
+    ],
+    "entropia": 1.4714494505389424,
+    "entropia_normalizada": 0.9142629480583906,
+    "densidad_fronteras": 0.1008,
+    "fragmentacion": 0.5291999999999999,
+    "indice_dominio": 0.2855,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      142,
+      190,
+      184,
+      523,
+      138
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 42.84,
+    "densidad_fronteras_hostiles": 0.069,
+    "energia_total": -9014.20000000007,
+    "energia_por_celda": -3.605680000000028
+  },
+  {
+    "intentos": 237500,
+    "barridos": 95.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0236,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.08,
+      14.6,
+      16.88,
+      42.8,
+      13.639999999999999
+    ],
+    "entropia": 1.4714985856724663,
+    "entropia_normalizada": 0.9142934774333632,
+    "densidad_fronteras": 0.1016,
+    "fragmentacion": 0.5287999999999999,
+    "indice_dominio": 0.28500000000000003,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      151,
+      183,
+      188,
+      520,
+      136
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 42.8,
+    "densidad_fronteras_hostiles": 0.0686,
+    "energia_total": -9016.80000000007,
+    "energia_por_celda": -3.606720000000028
+  },
+  {
+    "intentos": 240000,
+    "barridos": 96.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0252,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      11.84,
+      14.719999999999999,
+      17.04,
+      42.88,
+      13.52
+    ],
+    "entropia": 1.4698271340009874,
+    "entropia_normalizada": 0.9132549461184454,
+    "densidad_fronteras": 0.101,
+    "fragmentacion": 0.5296,
+    "indice_dominio": 0.28600000000000003,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      146,
+      186,
+      189,
+      519,
+      136
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 42.88,
+    "densidad_fronteras_hostiles": 0.0674,
+    "energia_total": -9031.350000000068,
+    "energia_por_celda": -3.612540000000027
+  },
+  {
+    "intentos": 242500,
+    "barridos": 97.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0208,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.2,
+      14.760000000000002,
+      17.0,
+      42.96,
+      13.08
+    ],
+    "entropia": 1.4693116302097338,
+    "entropia_normalizada": 0.9129346456040416,
+    "densidad_fronteras": 0.1018,
+    "fragmentacion": 0.53,
+    "indice_dominio": 0.2869999999999999,
+    "componentes": [
+      3,
+      3,
+      5,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      148,
+      185,
+      189,
+      516,
+      137
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 42.96,
+    "densidad_fronteras_hostiles": 0.0678,
+    "energia_total": -9025.150000000067,
+    "energia_por_celda": -3.610060000000027
+  },
+  {
+    "intentos": 245000,
+    "barridos": 98.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.024,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.2,
+      14.52,
+      16.96,
+      43.36,
+      12.959999999999999
+    ],
+    "entropia": 1.4649055732058829,
+    "entropia_normalizada": 0.910197008463888,
+    "densidad_fronteras": 0.101,
+    "fragmentacion": 0.5304,
+    "indice_dominio": 0.29200000000000004,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      146,
+      188,
+      188,
+      519,
+      133
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 43.36,
+    "densidad_fronteras_hostiles": 0.0672,
+    "energia_total": -9033.550000000068,
+    "energia_por_celda": -3.613420000000027
+  },
+  {
+    "intentos": 247500,
+    "barridos": 99.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0164,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.280000000000001,
+      14.719999999999999,
+      16.8,
+      43.32,
+      12.879999999999999
+    ],
+    "entropia": 1.465613493392563,
+    "entropia_normalizada": 0.9106368640067523,
+    "densidad_fronteras": 0.1016,
+    "fragmentacion": 0.5284,
+    "indice_dominio": 0.2915,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      148,
+      191,
+      188,
+      519,
+      133
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 43.32,
+    "densidad_fronteras_hostiles": 0.0678,
+    "energia_total": -9025.600000000068,
+    "energia_por_celda": -3.610240000000027
+  },
+  {
+    "intentos": 250000,
+    "barridos": 100.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.026,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.76,
+      14.6,
+      16.919999999999998,
+      42.8,
+      12.920000000000002
+    ],
+    "entropia": 1.4718573987117574,
+    "entropia_normalizada": 0.9145164205096503,
+    "densidad_fronteras": 0.1006,
+    "fragmentacion": 0.5292,
+    "indice_dominio": 0.28500000000000003,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      154,
+      190,
+      188,
+      513,
+      132
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 42.8,
+    "densidad_fronteras_hostiles": 0.0676,
+    "energia_total": -9030.050000000067,
+    "energia_por_celda": -3.6120200000000264
+  },
+  {
+    "intentos": 252500,
+    "barridos": 101.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0228,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.72,
+      14.6,
+      16.88,
+      43.0,
+      12.8
+    ],
+    "entropia": 1.4695534224311702,
+    "entropia_normalizada": 0.9130848795581248,
+    "densidad_fronteras": 0.1,
+    "fragmentacion": 0.5287999999999999,
+    "indice_dominio": 0.2875,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      153,
+      193,
+      189,
+      512,
+      131
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 43.0,
+    "densidad_fronteras_hostiles": 0.067,
+    "energia_total": -9038.000000000065,
+    "energia_por_celda": -3.6152000000000264
+  },
+  {
+    "intentos": 255000,
+    "barridos": 102.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0176,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.76,
+      14.360000000000001,
+      16.96,
+      43.2,
+      12.72
+    ],
+    "entropia": 1.46719735096596,
+    "entropia_normalizada": 0.9116209700484705,
+    "densidad_fronteras": 0.1002,
+    "fragmentacion": 0.5271999999999999,
+    "indice_dominio": 0.29000000000000004,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      153,
+      192,
+      190,
+      516,
+      131
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 43.2,
+    "densidad_fronteras_hostiles": 0.067,
+    "energia_total": -9037.550000000065,
+    "energia_por_celda": -3.615020000000026
+  },
+  {
+    "intentos": 257500,
+    "barridos": 103.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0212,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.879999999999999,
+      14.04,
+      17.2,
+      43.24,
+      12.64
+    ],
+    "entropia": 1.4663409923767166,
+    "entropia_normalizada": 0.9110888845404634,
+    "densidad_fronteras": 0.1002,
+    "fragmentacion": 0.5276,
+    "indice_dominio": 0.2905,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      154,
+      189,
+      189,
+      515,
+      134
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 43.24,
+    "densidad_fronteras_hostiles": 0.0658,
+    "energia_total": -9050.750000000065,
+    "energia_por_celda": -3.620300000000026
+  },
+  {
+    "intentos": 260000,
+    "barridos": 104.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.02,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.76,
+      14.000000000000002,
+      17.36,
+      43.2,
+      12.68
+    ],
+    "entropia": 1.4663902581747017,
+    "entropia_normalizada": 0.9111194951018307,
+    "densidad_fronteras": 0.1006,
+    "fragmentacion": 0.5267999999999999,
+    "indice_dominio": 0.29000000000000004,
+    "componentes": [
+      3,
+      3,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      153,
+      188,
+      190,
+      516,
+      136
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 43.2,
+    "densidad_fronteras_hostiles": 0.0658,
+    "energia_total": -9049.850000000064,
+    "energia_por_celda": -3.6199400000000255
+  },
+  {
+    "intentos": 262500,
+    "barridos": 105.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0272,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.68,
+      13.96,
+      17.16,
+      43.480000000000004,
+      12.72
+    ],
+    "entropia": 1.4636065718912061,
+    "entropia_normalizada": 0.9093898935670404,
+    "densidad_fronteras": 0.1,
+    "fragmentacion": 0.5244,
+    "indice_dominio": 0.2935,
+    "componentes": [
+      3,
+      2,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      155,
+      186,
+      188,
+      522,
+      138
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 43.480000000000004,
+    "densidad_fronteras_hostiles": 0.065,
+    "energia_total": -9060.000000000065,
+    "energia_por_celda": -3.6240000000000263
+  },
+  {
+    "intentos": 265000,
+    "barridos": 106.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0188,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.280000000000001,
+      13.88,
+      17.28,
+      43.88,
+      12.68
+    ],
+    "entropia": 1.458303380250968,
+    "entropia_normalizada": 0.9060948353362959,
+    "densidad_fronteras": 0.1,
+    "fragmentacion": 0.5212,
+    "indice_dominio": 0.2985,
+    "componentes": [
+      3,
+      2,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      153,
+      185,
+      188,
+      531,
+      140
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 43.88,
+    "densidad_fronteras_hostiles": 0.0648,
+    "energia_total": -9062.200000000066,
+    "energia_por_celda": -3.6248800000000263
+  },
+  {
+    "intentos": 267500,
+    "barridos": 107.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.022,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.36,
+      13.919999999999998,
+      17.28,
+      43.68,
+      12.76
+    ],
+    "entropia": 1.4607654604092368,
+    "entropia_normalizada": 0.9076246117503144,
+    "densidad_fronteras": 0.0996,
+    "fragmentacion": 0.5224,
+    "indice_dominio": 0.29600000000000004,
+    "componentes": [
+      3,
+      2,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      152,
+      185,
+      187,
+      527,
+      143
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 43.68,
+    "densidad_fronteras_hostiles": 0.065,
+    "energia_total": -9060.900000000065,
+    "energia_por_celda": -3.624360000000026
+  },
+  {
+    "intentos": 270000,
+    "barridos": 108.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0236,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.120000000000001,
+      14.16,
+      17.32,
+      43.64,
+      12.76
+    ],
+    "entropia": 1.4608064589058847,
+    "entropia_normalizada": 0.9076500855485462,
+    "densidad_fronteras": 0.0994,
+    "fragmentacion": 0.5219999999999999,
+    "indice_dominio": 0.2955,
+    "componentes": [
+      3,
+      2,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      150,
+      184,
+      187,
+      530,
+      144
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 43.64,
+    "densidad_fronteras_hostiles": 0.0648,
+    "energia_total": -9063.550000000065,
+    "energia_por_celda": -3.625420000000026
+  },
+  {
+    "intentos": 272500,
+    "barridos": 109.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0228,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      11.959999999999999,
+      14.32,
+      17.32,
+      43.64,
+      12.76
+    ],
+    "entropia": 1.460537942803256,
+    "entropia_normalizada": 0.9074832471134913,
+    "densidad_fronteras": 0.0992,
+    "fragmentacion": 0.5204,
+    "indice_dominio": 0.2955,
+    "componentes": [
+      3,
+      2,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      149,
+      187,
+      187,
+      531,
+      145
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 43.64,
+    "densidad_fronteras_hostiles": 0.0648,
+    "energia_total": -9064.000000000064,
+    "energia_por_celda": -3.6256000000000252
+  },
+  {
+    "intentos": 275000,
+    "barridos": 110.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0232,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.120000000000001,
+      14.360000000000001,
+      17.52,
+      43.36,
+      12.64
+    ],
+    "entropia": 1.4633899752312778,
+    "entropia_normalizada": 0.909255314495518,
+    "densidad_fronteras": 0.0992,
+    "fragmentacion": 0.5187999999999999,
+    "indice_dominio": 0.29200000000000004,
+    "componentes": [
+      3,
+      2,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      150,
+      189,
+      187,
+      531,
+      146
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 43.36,
+    "densidad_fronteras_hostiles": 0.0648,
+    "energia_total": -9064.000000000064,
+    "energia_por_celda": -3.6256000000000252
+  },
+  {
+    "intentos": 277500,
+    "barridos": 111.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0176,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.24,
+      14.12,
+      17.599999999999998,
+      43.68,
+      12.36
+    ],
+    "entropia": 1.4594699139032532,
+    "entropia_normalizada": 0.9068196434468002,
+    "densidad_fronteras": 0.0982,
+    "fragmentacion": 0.5204,
+    "indice_dominio": 0.29600000000000004,
+    "componentes": [
+      3,
+      2,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      153,
+      186,
+      187,
+      531,
+      142
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 43.68,
+    "densidad_fronteras_hostiles": 0.064,
+    "energia_total": -9075.050000000061,
+    "energia_por_celda": -3.6300200000000244
+  },
+  {
+    "intentos": 280000,
+    "barridos": 112.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0136,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.08,
+      14.360000000000001,
+      17.32,
+      43.76,
+      12.479999999999999
+    ],
+    "entropia": 1.4590547576889452,
+    "entropia_normalizada": 0.9065616923875511,
+    "densidad_fronteras": 0.0974,
+    "fragmentacion": 0.5196,
+    "indice_dominio": 0.29699999999999993,
+    "componentes": [
+      3,
+      2,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      150,
+      191,
+      184,
+      532,
+      144
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 43.76,
+    "densidad_fronteras_hostiles": 0.064,
+    "energia_total": -9076.850000000062,
+    "energia_por_celda": -3.6307400000000247
+  },
+  {
+    "intentos": 282500,
+    "barridos": 113.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0128,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.16,
+      14.32,
+      17.44,
+      43.84,
+      12.24
+    ],
+    "entropia": 1.4577086852381822,
+    "entropia_normalizada": 0.9057253305494437,
+    "densidad_fronteras": 0.0974,
+    "fragmentacion": 0.5192,
+    "indice_dominio": 0.29800000000000004,
+    "componentes": [
+      3,
+      2,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      152,
+      189,
+      184,
+      533,
+      144
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 43.84,
+    "densidad_fronteras_hostiles": 0.0638,
+    "energia_total": -9079.050000000063,
+    "energia_por_celda": -3.631620000000025
+  },
+  {
+    "intentos": 285000,
+    "barridos": 114.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0212,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      11.88,
+      14.44,
+      17.52,
+      44.0,
+      12.16
+    ],
+    "entropia": 1.4551325321282702,
+    "entropia_normalizada": 0.904124676625481,
+    "densidad_fronteras": 0.098,
+    "fragmentacion": 0.5156000000000001,
+    "indice_dominio": 0.30000000000000004,
+    "componentes": [
+      3,
+      2,
+      4,
+      4,
+      3
+    ],
+    "mayores_componentes": [
+      154,
+      192,
+      185,
+      536,
+      144
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 44.0,
+    "densidad_fronteras_hostiles": 0.0636,
+    "energia_total": -9079.900000000063,
+    "energia_por_celda": -3.631960000000025
+  },
+  {
+    "intentos": 287500,
+    "barridos": 115.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0132,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.04,
+      14.32,
+      17.52,
+      44.080000000000005,
+      12.04
+    ],
+    "entropia": 1.4543248012888006,
+    "entropia_normalizada": 0.9036228052371974,
+    "densidad_fronteras": 0.0974,
+    "fragmentacion": 0.5075999999999999,
+    "indice_dominio": 0.30100000000000005,
+    "componentes": [
+      3,
+      2,
+      4,
+      3,
+      3
+    ],
+    "mayores_componentes": [
+      154,
+      189,
+      185,
+      561,
+      142
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 44.080000000000005,
+    "densidad_fronteras_hostiles": 0.0632,
+    "energia_total": -9085.650000000063,
+    "energia_por_celda": -3.634260000000025
+  },
+  {
+    "intentos": 290000,
+    "barridos": 116.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0164,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.2,
+      14.04,
+      17.52,
+      44.440000000000005,
+      11.799999999999999
+    ],
+    "entropia": 1.4500615262736767,
+    "entropia_normalizada": 0.9009738835346658,
+    "densidad_fronteras": 0.0978,
+    "fragmentacion": 0.3544,
+    "indice_dominio": 0.3055,
+    "componentes": [
+      3,
+      2,
+      5,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      155,
+      190,
+      184,
+      949,
+      136
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 44.440000000000005,
+    "densidad_fronteras_hostiles": 0.0636,
+    "energia_total": -9080.350000000064,
+    "energia_por_celda": -3.6321400000000255
+  },
+  {
+    "intentos": 292500,
+    "barridos": 117.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0216,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.280000000000001,
+      14.16,
+      17.2,
+      44.4,
+      11.959999999999999
+    ],
+    "entropia": 1.4515733666090145,
+    "entropia_normalizada": 0.9019132427504875,
+    "densidad_fronteras": 0.098,
+    "fragmentacion": 0.3536,
+    "indice_dominio": 0.30500000000000005,
+    "componentes": [
+      3,
+      2,
+      5,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      159,
+      189,
+      184,
+      947,
+      137
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 44.4,
+    "densidad_fronteras_hostiles": 0.064,
+    "energia_total": -9075.500000000064,
+    "energia_por_celda": -3.6302000000000256
+  },
+  {
+    "intentos": 295000,
+    "barridos": 118.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0176,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.36,
+      14.280000000000001,
+      17.080000000000002,
+      44.28,
+      12.0
+    ],
+    "entropia": 1.4533454775720207,
+    "entropia_normalizada": 0.9030143171997194,
+    "densidad_fronteras": 0.0976,
+    "fragmentacion": 0.3548,
+    "indice_dominio": 0.3035,
+    "componentes": [
+      3,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      160,
+      186,
+      184,
+      944,
+      139
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 44.28,
+    "densidad_fronteras_hostiles": 0.0638,
+    "energia_total": -9078.600000000064,
+    "energia_por_celda": -3.6314400000000258
+  },
+  {
+    "intentos": 297500,
+    "barridos": 119.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0176,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.32,
+      14.399999999999999,
+      17.119999999999997,
+      44.36,
+      11.799999999999999
+    ],
+    "entropia": 1.4519392291448001,
+    "entropia_normalizada": 0.9021405659252176,
+    "densidad_fronteras": 0.0972,
+    "fragmentacion": 0.354,
+    "indice_dominio": 0.3045,
+    "componentes": [
+      3,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      158,
+      191,
+      184,
+      941,
+      141
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 44.36,
+    "densidad_fronteras_hostiles": 0.0632,
+    "energia_total": -9086.100000000064,
+    "energia_por_celda": -3.6344400000000254
+  },
+  {
+    "intentos": 300000,
+    "barridos": 120.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0184,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.44,
+      14.12,
+      17.2,
+      44.440000000000005,
+      11.799999999999999
+    ],
+    "entropia": 1.451052118083995,
+    "entropia_normalizada": 0.9015893728323052,
+    "densidad_fronteras": 0.0972,
+    "fragmentacion": 0.3516,
+    "indice_dominio": 0.3055,
+    "componentes": [
+      3,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      161,
+      191,
+      184,
+      942,
+      143
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 44.440000000000005,
+    "densidad_fronteras_hostiles": 0.0632,
+    "energia_total": -9086.100000000064,
+    "energia_por_celda": -3.6344400000000254
+  },
+  {
+    "intentos": 302500,
+    "barridos": 121.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0192,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      12.36,
+      14.24,
+      17.04,
+      44.64,
+      11.72
+    ],
+    "entropia": 1.448807456368324,
+    "entropia_normalizada": 0.9001946860920903,
+    "densidad_fronteras": 0.0968,
+    "fragmentacion": 0.34959999999999997,
+    "indice_dominio": 0.30800000000000005,
+    "componentes": [
+      3,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      164,
+      189,
+      184,
+      949,
+      140
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 44.64,
+    "densidad_fronteras_hostiles": 0.0628,
+    "energia_total": -9091.400000000065,
+    "energia_por_celda": -3.636560000000026
+  },
+  {
+    "intentos": 305000,
+    "barridos": 122.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0196,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      11.92,
+      14.44,
+      17.04,
+      44.800000000000004,
+      11.799999999999999
+    ],
+    "entropia": 1.4464133174276457,
+    "entropia_normalizada": 0.8987071239300573,
+    "densidad_fronteras": 0.0962,
+    "fragmentacion": 0.49920000000000003,
+    "indice_dominio": 0.31000000000000005,
+    "componentes": [
+      3,
+      2,
+      4,
+      3,
+      3
+    ],
+    "mayores_componentes": [
+      164,
+      189,
+      184,
+      575,
+      140
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 44.800000000000004,
+    "densidad_fronteras_hostiles": 0.0624,
+    "energia_total": -9097.150000000061,
+    "energia_por_celda": -3.6388600000000246
+  },
+  {
+    "intentos": 307500,
+    "barridos": 123.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0184,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      11.72,
+      14.2,
+      17.0,
+      45.4,
+      11.68
+    ],
+    "entropia": 1.438976931970258,
+    "entropia_normalizada": 0.8940866378585314,
+    "densidad_fronteras": 0.0964,
+    "fragmentacion": 0.5004000000000001,
+    "indice_dominio": 0.3175,
+    "componentes": [
+      3,
+      2,
+      4,
+      3,
+      3
+    ],
+    "mayores_componentes": [
+      159,
+      186,
+      184,
+      581,
+      139
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 45.4,
+    "densidad_fronteras_hostiles": 0.0624,
+    "energia_total": -9096.700000000064,
+    "energia_por_celda": -3.6386800000000257
+  },
+  {
+    "intentos": 310000,
+    "barridos": 124.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0228,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      11.64,
+      14.16,
+      17.04,
+      45.839999999999996,
+      11.32
+    ],
+    "entropia": 1.4328530061295572,
+    "entropia_normalizada": 0.8902816287970515,
+    "densidad_fronteras": 0.0958,
+    "fragmentacion": 0.5015999999999999,
+    "indice_dominio": 0.32299999999999995,
+    "componentes": [
+      3,
+      2,
+      4,
+      3,
+      3
+    ],
+    "mayores_componentes": [
+      158,
+      185,
+      184,
+      584,
+      135
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 45.839999999999996,
+    "densidad_fronteras_hostiles": 0.0616,
+    "energia_total": -9106.850000000064,
+    "energia_por_celda": -3.6427400000000256
+  },
+  {
+    "intentos": 312500,
+    "barridos": 125.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0144,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      11.360000000000001,
+      14.04,
+      17.119999999999997,
+      46.08,
+      11.4
+    ],
+    "entropia": 1.4294658631416524,
+    "entropia_normalizada": 0.8881770785303177,
+    "densidad_fronteras": 0.096,
+    "fragmentacion": 0.5024,
+    "indice_dominio": 0.32599999999999996,
+    "componentes": [
+      3,
+      2,
+      4,
+      3,
+      3
+    ],
+    "mayores_componentes": [
+      157,
+      181,
+      184,
+      588,
+      134
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 46.08,
+    "densidad_fronteras_hostiles": 0.0618,
+    "energia_total": -9104.200000000064,
+    "energia_por_celda": -3.641680000000026
+  },
+  {
+    "intentos": 315000,
+    "barridos": 126.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.02,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      11.16,
+      14.12,
+      17.080000000000002,
+      46.08,
+      11.559999999999999
+    ],
+    "entropia": 1.4294232209101105,
+    "entropia_normalizada": 0.8881505834221731,
+    "densidad_fronteras": 0.0954,
+    "fragmentacion": 0.5024000000000001,
+    "indice_dominio": 0.32599999999999996,
+    "componentes": [
+      3,
+      2,
+      4,
+      3,
+      3
+    ],
+    "mayores_componentes": [
+      150,
+      182,
+      184,
+      588,
+      140
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 46.08,
+    "densidad_fronteras_hostiles": 0.0614,
+    "energia_total": -9109.950000000063,
+    "energia_por_celda": -3.643980000000025
+  },
+  {
+    "intentos": 317500,
+    "barridos": 127.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0176,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      11.08,
+      13.8,
+      17.04,
+      46.56,
+      11.52
+    ],
+    "entropia": 1.4234882619719778,
+    "entropia_normalizada": 0.8844629860987344,
+    "densidad_fronteras": 0.0956,
+    "fragmentacion": 0.49920000000000003,
+    "indice_dominio": 0.3320000000000001,
+    "componentes": [
+      3,
+      2,
+      4,
+      3,
+      3
+    ],
+    "mayores_componentes": [
+      156,
+      177,
+      184,
+      597,
+      138
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 46.56,
+    "densidad_fronteras_hostiles": 0.0614,
+    "energia_total": -9109.500000000064,
+    "energia_por_celda": -3.6438000000000255
+  },
+  {
+    "intentos": 320000,
+    "barridos": 128.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0196,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      11.12,
+      13.76,
+      17.119999999999997,
+      46.6,
+      11.4
+    ],
+    "entropia": 1.4226946067691768,
+    "entropia_normalizada": 0.8839698603952392,
+    "densidad_fronteras": 0.0956,
+    "fragmentacion": 0.33959999999999996,
+    "indice_dominio": 0.3325,
+    "componentes": [
+      3,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      158,
+      176,
+      184,
+      995,
+      138
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 46.6,
+    "densidad_fronteras_hostiles": 0.0614,
+    "energia_total": -9109.500000000062,
+    "energia_por_celda": -3.6438000000000246
+  },
+  {
+    "intentos": 322500,
+    "barridos": 129.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0264,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      11.0,
+      13.76,
+      16.84,
+      46.88,
+      11.52
+    ],
+    "entropia": 1.4198167659544099,
+    "entropia_normalizada": 0.882181757360923,
+    "densidad_fronteras": 0.0954,
+    "fragmentacion": 0.33480000000000004,
+    "indice_dominio": 0.33599999999999997,
+    "componentes": [
+      3,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      155,
+      181,
+      184,
+      1002,
+      141
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 46.88,
+    "densidad_fronteras_hostiles": 0.0608,
+    "energia_total": -9116.550000000063,
+    "energia_por_celda": -3.6466200000000253
+  },
+  {
+    "intentos": 325000,
+    "barridos": 130.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0176,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      10.56,
+      14.04,
+      16.96,
+      47.04,
+      11.4
+    ],
+    "entropia": 1.416284049204555,
+    "entropia_normalizada": 0.8799867570303342,
+    "densidad_fronteras": 0.0956,
+    "fragmentacion": 0.33359999999999995,
+    "indice_dominio": 0.33799999999999997,
+    "componentes": [
+      3,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      151,
+      183,
+      184,
+      1007,
+      141
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 47.04,
+    "densidad_fronteras_hostiles": 0.0606,
+    "energia_total": -9118.300000000063,
+    "energia_por_celda": -3.647320000000025
+  },
+  {
+    "intentos": 327500,
+    "barridos": 131.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0212,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      10.280000000000001,
+      13.719999999999999,
+      17.04,
+      47.56,
+      11.4
+    ],
+    "entropia": 1.4089433691568338,
+    "entropia_normalizada": 0.8754257360732604,
+    "densidad_fronteras": 0.0946,
+    "fragmentacion": 0.33159999999999995,
+    "indice_dominio": 0.34450000000000003,
+    "componentes": [
+      3,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      154,
+      175,
+      184,
+      1018,
+      140
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 47.56,
+    "densidad_fronteras_hostiles": 0.0598,
+    "energia_total": -9129.350000000062,
+    "energia_por_celda": -3.651740000000025
+  },
+  {
+    "intentos": 330000,
+    "barridos": 132.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0136,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      10.4,
+      13.48,
+      16.919999999999998,
+      47.760000000000005,
+      11.44
+    ],
+    "entropia": 1.4071003995750209,
+    "entropia_normalizada": 0.8742806346887493,
+    "densidad_fronteras": 0.0946,
+    "fragmentacion": 0.32880000000000004,
+    "indice_dominio": 0.347,
+    "componentes": [
+      3,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      158,
+      173,
+      184,
+      1023,
+      140
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 47.760000000000005,
+    "densidad_fronteras_hostiles": 0.06,
+    "energia_total": -9127.150000000063,
+    "energia_por_celda": -3.6508600000000255
+  },
+  {
+    "intentos": 332500,
+    "barridos": 133.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0164,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      10.52,
+      13.36,
+      16.96,
+      47.8,
+      11.360000000000001
+    ],
+    "entropia": 1.4066678025802888,
+    "entropia_normalizada": 0.8740118470633367,
+    "densidad_fronteras": 0.0942,
+    "fragmentacion": 0.3268,
+    "indice_dominio": 0.3474999999999999,
+    "componentes": [
+      3,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      160,
+      170,
+      184,
+      1026,
+      143
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 47.8,
+    "densidad_fronteras_hostiles": 0.0594,
+    "energia_total": -9134.650000000061,
+    "energia_por_celda": -3.6538600000000248
+  },
+  {
+    "intentos": 335000,
+    "barridos": 134.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.014,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      10.32,
+      13.320000000000002,
+      16.88,
+      48.24,
+      11.24
+    ],
+    "entropia": 1.4005289845812823,
+    "entropia_normalizada": 0.8701975849836506,
+    "densidad_fronteras": 0.0944,
+    "fragmentacion": 0.3248,
+    "indice_dominio": 0.353,
+    "componentes": [
+      3,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      158,
+      169,
+      184,
+      1037,
+      140
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 48.24,
+    "densidad_fronteras_hostiles": 0.0594,
+    "energia_total": -9134.20000000006,
+    "energia_por_celda": -3.6536800000000245
+  },
+  {
+    "intentos": 337500,
+    "barridos": 135.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0216,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      10.040000000000001,
+      13.36,
+      17.080000000000002,
+      48.559999999999995,
+      10.96
+    ],
+    "entropia": 1.3946506973677906,
+    "entropia_normalizada": 0.8665451997825332,
+    "densidad_fronteras": 0.094,
+    "fragmentacion": 0.3247999999999999,
+    "indice_dominio": 0.357,
+    "componentes": [
+      3,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      156,
+      171,
+      185,
+      1040,
+      136
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 48.559999999999995,
+    "densidad_fronteras_hostiles": 0.0588,
+    "energia_total": -9141.70000000006,
+    "energia_por_celda": -3.656680000000024
+  },
+  {
+    "intentos": 340000,
+    "barridos": 136.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.02,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      10.040000000000001,
+      13.28,
+      17.16,
+      48.480000000000004,
+      11.04
+    ],
+    "entropia": 1.3956371786502653,
+    "entropia_normalizada": 0.8671581350656239,
+    "densidad_fronteras": 0.0944,
+    "fragmentacion": 0.3216,
+    "indice_dominio": 0.356,
+    "componentes": [
+      4,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      159,
+      173,
+      185,
+      1038,
+      141
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 48.480000000000004,
+    "densidad_fronteras_hostiles": 0.0588,
+    "energia_total": -9140.800000000061,
+    "energia_por_celda": -3.6563200000000244
+  },
+  {
+    "intentos": 342500,
+    "barridos": 137.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.018,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      10.16,
+      13.120000000000001,
+      17.24,
+      48.68,
+      10.8
+    ],
+    "entropia": 1.3926855131351703,
+    "entropia_normalizada": 0.8653241621659605,
+    "densidad_fronteras": 0.0944,
+    "fragmentacion": 0.3216,
+    "indice_dominio": 0.35850000000000004,
+    "componentes": [
+      3,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      162,
+      170,
+      185,
+      1044,
+      135
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 48.68,
+    "densidad_fronteras_hostiles": 0.0584,
+    "energia_total": -9145.200000000063,
+    "energia_por_celda": -3.658080000000025
+  },
+  {
+    "intentos": 345000,
+    "barridos": 138.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0268,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      9.959999999999999,
+      12.72,
+      17.32,
+      49.480000000000004,
+      10.52
+    ],
+    "entropia": 1.3807365123438338,
+    "entropia_normalizada": 0.8578998305412227,
+    "densidad_fronteras": 0.0936,
+    "fragmentacion": 0.3164,
+    "indice_dominio": 0.36850000000000005,
+    "componentes": [
+      3,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      161,
+      169,
+      184,
+      1060,
+      135
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 49.480000000000004,
+    "densidad_fronteras_hostiles": 0.0578,
+    "energia_total": -9153.600000000064,
+    "energia_por_celda": -3.6614400000000256
+  },
+  {
+    "intentos": 347500,
+    "barridos": 139.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.018,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      9.959999999999999,
+      12.8,
+      17.36,
+      49.559999999999995,
+      10.32
+    ],
+    "entropia": 1.3791237772876601,
+    "entropia_normalizada": 0.856897781910633,
+    "densidad_fronteras": 0.0936,
+    "fragmentacion": 0.3156,
+    "indice_dominio": 0.36949999999999994,
+    "componentes": [
+      3,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      163,
+      170,
+      184,
+      1058,
+      136
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 49.559999999999995,
+    "densidad_fronteras_hostiles": 0.0568,
+    "energia_total": -9164.600000000062,
+    "energia_por_celda": -3.665840000000025
+  },
+  {
+    "intentos": 350000,
+    "barridos": 140.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0212,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      9.879999999999999,
+      12.479999999999999,
+      17.32,
+      49.96,
+      10.36
+    ],
+    "entropia": 1.3736552680179825,
+    "entropia_normalizada": 0.8535000060614193,
+    "densidad_fronteras": 0.0924,
+    "fragmentacion": 0.3116,
+    "indice_dominio": 0.37449999999999994,
+    "componentes": [
+      2,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      162,
+      168,
+      184,
+      1070,
+      137
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 49.96,
+    "densidad_fronteras_hostiles": 0.0558,
+    "energia_total": -9178.300000000063,
+    "energia_por_celda": -3.671320000000025
+  },
+  {
+    "intentos": 352500,
+    "barridos": 141.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0196,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      9.719999999999999,
+      12.32,
+      17.44,
+      50.239999999999995,
+      10.280000000000001
+    ],
+    "entropia": 1.368816993387007,
+    "entropia_normalizada": 0.8504938170102005,
+    "densidad_fronteras": 0.0928,
+    "fragmentacion": 0.31,
+    "indice_dominio": 0.3779999999999999,
+    "componentes": [
+      2,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      160,
+      167,
+      184,
+      1077,
+      137
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 50.239999999999995,
+    "densidad_fronteras_hostiles": 0.0558,
+    "energia_total": -9177.400000000063,
+    "energia_por_celda": -3.6709600000000253
+  },
+  {
+    "intentos": 355000,
+    "barridos": 142.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.022,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      9.719999999999999,
+      12.2,
+      17.64,
+      50.36000000000001,
+      10.08
+    ],
+    "entropia": 1.3660348538227782,
+    "entropia_normalizada": 0.8487651765061248,
+    "densidad_fronteras": 0.092,
+    "fragmentacion": 0.3076,
+    "indice_dominio": 0.37950000000000006,
+    "componentes": [
+      2,
+      2,
+      4,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      159,
+      170,
+      184,
+      1083,
+      135
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 50.36000000000001,
+    "densidad_fronteras_hostiles": 0.0556,
+    "energia_total": -9181.400000000063,
+    "energia_por_celda": -3.672560000000025
+  },
+  {
+    "intentos": 357500,
+    "barridos": 143.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0224,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      9.520000000000001,
+      12.16,
+      17.8,
+      50.6,
+      9.92
+    ],
+    "entropia": 1.3612352553988343,
+    "entropia_normalizada": 0.8457830183334712,
+    "densidad_fronteras": 0.0936,
+    "fragmentacion": 0.2768,
+    "indice_dominio": 0.38250000000000006,
+    "componentes": [
+      3,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      156,
+      172,
+      257,
+      1088,
+      135
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 50.6,
+    "densidad_fronteras_hostiles": 0.056,
+    "energia_total": -9173.400000000063,
+    "energia_por_celda": -3.6693600000000255
+  },
+  {
+    "intentos": 360000,
+    "barridos": 144.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0244,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      9.08,
+      12.04,
+      17.84,
+      50.92,
+      10.12
+    ],
+    "entropia": 1.35571074610818,
+    "entropia_normalizada": 0.8423504477148887,
+    "densidad_fronteras": 0.0922,
+    "fragmentacion": 0.2764,
+    "indice_dominio": 0.38649999999999995,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      149,
+      169,
+      258,
+      1093,
+      140
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 50.92,
+    "densidad_fronteras_hostiles": 0.0546,
+    "energia_total": -9191.950000000063,
+    "energia_por_celda": -3.6767800000000253
+  },
+  {
+    "intentos": 362500,
+    "barridos": 145.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.018,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      9.0,
+      12.16,
+      17.96,
+      50.92,
+      9.959999999999999
+    ],
+    "entropia": 1.3547089770550726,
+    "entropia_normalizada": 0.8417280136058323,
+    "densidad_fronteras": 0.093,
+    "fragmentacion": 0.274,
+    "indice_dominio": 0.38649999999999995,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      148,
+      171,
+      261,
+      1092,
+      143
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 50.92,
+    "densidad_fronteras_hostiles": 0.055,
+    "energia_total": -9185.750000000062,
+    "energia_por_celda": -3.6743000000000245
+  },
+  {
+    "intentos": 365000,
+    "barridos": 146.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0156,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      8.64,
+      12.16,
+      18.16,
+      51.080000000000005,
+      9.959999999999999
+    ],
+    "entropia": 1.3504676966277689,
+    "entropia_normalizada": 0.8390927579090846,
+    "densidad_fronteras": 0.093,
+    "fragmentacion": 0.2716,
+    "indice_dominio": 0.38850000000000007,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      143,
+      174,
+      265,
+      1096,
+      143
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 51.080000000000005,
+    "densidad_fronteras_hostiles": 0.0548,
+    "energia_total": -9187.95000000006,
+    "energia_por_celda": -3.675180000000024
+  },
+  {
+    "intentos": 367500,
+    "barridos": 147.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0196,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      8.6,
+      12.24,
+      18.12,
+      51.12,
+      9.92
+    ],
+    "entropia": 1.34983254342121,
+    "entropia_normalizada": 0.8386981150330519,
+    "densidad_fronteras": 0.0926,
+    "fragmentacion": 0.2684,
+    "indice_dominio": 0.389,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      143,
+      178,
+      263,
+      1099,
+      146
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 51.12,
+    "densidad_fronteras_hostiles": 0.0536,
+    "energia_total": -9202.050000000057,
+    "energia_por_celda": -3.680820000000023
+  },
+  {
+    "intentos": 370000,
+    "barridos": 148.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.014,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      8.68,
+      12.280000000000001,
+      18.08,
+      51.12,
+      9.84
+    ],
+    "entropia": 1.350095660135821,
+    "entropia_normalizada": 0.8388615986397062,
+    "densidad_fronteras": 0.0922,
+    "fragmentacion": 0.2668,
+    "indice_dominio": 0.389,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      148,
+      178,
+      262,
+      1100,
+      145
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 51.12,
+    "densidad_fronteras_hostiles": 0.0532,
+    "energia_total": -9207.350000000057,
+    "energia_por_celda": -3.6829400000000225
+  },
+  {
+    "intentos": 372500,
+    "barridos": 149.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0164,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      8.52,
+      12.36,
+      18.0,
+      51.080000000000005,
+      10.040000000000001
+    ],
+    "entropia": 1.3508239648654499,
+    "entropia_normalizada": 0.8393141198112297,
+    "densidad_fronteras": 0.0922,
+    "fragmentacion": 0.26560000000000006,
+    "indice_dominio": 0.38850000000000007,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      143,
+      185,
+      260,
+      1098,
+      150
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 51.080000000000005,
+    "densidad_fronteras_hostiles": 0.0532,
+    "energia_total": -9207.350000000057,
+    "energia_por_celda": -3.6829400000000225
+  },
+  {
+    "intentos": 375000,
+    "barridos": 150.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0236,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      8.559999999999999,
+      12.559999999999999,
+      17.96,
+      51.2,
+      9.719999999999999
+    ],
+    "entropia": 1.3486847592693394,
+    "entropia_normalizada": 0.8379849566421609,
+    "densidad_fronteras": 0.0918,
+    "fragmentacion": 0.2672,
+    "indice_dominio": 0.39,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      141,
+      185,
+      259,
+      1100,
+      147
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 51.2,
+    "densidad_fronteras_hostiles": 0.0528,
+    "energia_total": -9212.650000000058,
+    "energia_por_celda": -3.685060000000023
+  },
+  {
+    "intentos": 377500,
+    "barridos": 151.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0196,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      8.52,
+      12.879999999999999,
+      18.0,
+      51.04,
+      9.56
+    ],
+    "entropia": 1.3501690180325143,
+    "entropia_normalizada": 0.8389071784636477,
+    "densidad_fronteras": 0.092,
+    "fragmentacion": 0.26639999999999997,
+    "indice_dominio": 0.3879999999999999,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      139,
+      189,
+      260,
+      1097,
+      149
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 51.04,
+    "densidad_fronteras_hostiles": 0.0532,
+    "energia_total": -9207.800000000056,
+    "energia_por_celda": -3.6831200000000224
+  },
+  {
+    "intentos": 380000,
+    "barridos": 152.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0156,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      8.76,
+      12.520000000000001,
+      18.0,
+      51.239999999999995,
+      9.48
+    ],
+    "entropia": 1.3480769564996564,
+    "entropia_normalizada": 0.8376073075480347,
+    "densidad_fronteras": 0.0922,
+    "fragmentacion": 0.26200000000000007,
+    "indice_dominio": 0.39049999999999996,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      147,
+      185,
+      260,
+      1104,
+      149
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 51.239999999999995,
+    "densidad_fronteras_hostiles": 0.0532,
+    "energia_total": -9207.350000000057,
+    "energia_por_celda": -3.6829400000000225
+  },
+  {
+    "intentos": 382500,
+    "barridos": 153.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.018,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      8.6,
+      12.16,
+      17.84,
+      51.76,
+      9.64
+    ],
+    "entropia": 1.341089823825944,
+    "entropia_normalizada": 0.8332659579254543,
+    "densidad_fronteras": 0.092,
+    "fragmentacion": 0.26039999999999996,
+    "indice_dominio": 0.3969999999999999,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      144,
+      184,
+      256,
+      1115,
+      150
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 51.76,
+    "densidad_fronteras_hostiles": 0.053,
+    "energia_total": -9210.00000000006,
+    "energia_por_celda": -3.684000000000024
+  },
+  {
+    "intentos": 385000,
+    "barridos": 154.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0172,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      8.36,
+      12.16,
+      17.84,
+      52.080000000000005,
+      9.56
+    ],
+    "entropia": 1.335390608998163,
+    "entropia_normalizada": 0.8297248366533939,
+    "densidad_fronteras": 0.0914,
+    "fragmentacion": 0.2564,
+    "indice_dominio": 0.401,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      141,
+      186,
+      256,
+      1125,
+      151
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 52.080000000000005,
+    "densidad_fronteras_hostiles": 0.0524,
+    "energia_total": -9217.950000000057,
+    "energia_por_celda": -3.6871800000000228
+  },
+  {
+    "intentos": 387500,
+    "barridos": 155.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0132,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      8.28,
+      12.0,
+      17.84,
+      52.2,
+      9.68
+    ],
+    "entropia": 1.3336106819697824,
+    "entropia_normalizada": 0.8286189058096941,
+    "densidad_fronteras": 0.0906,
+    "fragmentacion": 0.2556,
+    "indice_dominio": 0.4025000000000001,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      140,
+      184,
+      256,
+      1130,
+      151
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 52.2,
+    "densidad_fronteras_hostiles": 0.052,
+    "energia_total": -9224.150000000056,
+    "energia_por_celda": -3.6896600000000226
+  },
+  {
+    "intentos": 390000,
+    "barridos": 156.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0156,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      8.12,
+      12.32,
+      17.919999999999998,
+      52.04,
+      9.6
+    ],
+    "entropia": 1.3348147439882503,
+    "entropia_normalizada": 0.8293670316051446,
+    "densidad_fronteras": 0.0906,
+    "fragmentacion": 0.25960000000000005,
+    "indice_dominio": 0.40049999999999997,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      135,
+      187,
+      258,
+      1122,
+      149
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 52.04,
+    "densidad_fronteras_hostiles": 0.0516,
+    "energia_total": -9228.550000000057,
+    "energia_por_celda": -3.691420000000023
+  },
+  {
+    "intentos": 392500,
+    "barridos": 157.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0164,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      8.0,
+      12.32,
+      17.919999999999998,
+      52.28,
+      9.48
+    ],
+    "entropia": 1.3305352573589857,
+    "entropia_normalizada": 0.8267080370604016,
+    "densidad_fronteras": 0.0906,
+    "fragmentacion": 0.2588,
+    "indice_dominio": 0.4035000000000001,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      132,
+      188,
+      258,
+      1128,
+      147
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 52.28,
+    "densidad_fronteras_hostiles": 0.0516,
+    "energia_total": -9228.550000000056,
+    "energia_por_celda": -3.691420000000022
+  },
+  {
+    "intentos": 395000,
+    "barridos": 158.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0168,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      7.88,
+      12.44,
+      17.84,
+      52.28,
+      9.56
+    ],
+    "entropia": 1.3305064798688668,
+    "entropia_normalizada": 0.8266901566004619,
+    "densidad_fronteras": 0.0912,
+    "fragmentacion": 0.2572,
+    "indice_dominio": 0.4035000000000001,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      130,
+      193,
+      256,
+      1128,
+      150
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 52.28,
+    "densidad_fronteras_hostiles": 0.052,
+    "energia_total": -9222.800000000056,
+    "energia_por_celda": -3.689120000000022
+  },
+  {
+    "intentos": 397500,
+    "barridos": 159.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0116,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      7.88,
+      12.280000000000001,
+      18.0,
+      52.28,
+      9.56
+    ],
+    "entropia": 1.3299121508830494,
+    "entropia_normalizada": 0.8263208792389521,
+    "densidad_fronteras": 0.0904,
+    "fragmentacion": 0.25520000000000004,
+    "indice_dominio": 0.4035000000000001,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      130,
+      192,
+      260,
+      1130,
+      150
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 52.28,
+    "densidad_fronteras_hostiles": 0.0514,
+    "energia_total": -9231.200000000055,
+    "energia_por_celda": -3.692480000000022
+  },
+  {
+    "intentos": 400000,
+    "barridos": 160.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0132,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      7.76,
+      12.120000000000001,
+      18.2,
+      52.559999999999995,
+      9.36
+    ],
+    "entropia": 1.3239987368208699,
+    "entropia_normalizada": 0.8226466684996039,
+    "densidad_fronteras": 0.09,
+    "fragmentacion": 0.25399999999999995,
+    "indice_dominio": 0.4069999999999999,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      127,
+      190,
+      265,
+      1135,
+      148
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 52.559999999999995,
+    "densidad_fronteras_hostiles": 0.0506,
+    "energia_total": -9240.900000000054,
+    "energia_por_celda": -3.6963600000000216
+  },
+  {
+    "intentos": 402500,
+    "barridos": 161.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0112,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      7.76,
+      11.92,
+      18.44,
+      52.52,
+      9.36
+    ],
+    "entropia": 1.3235773206116423,
+    "entropia_normalizada": 0.8223848278868212,
+    "densidad_fronteras": 0.0898,
+    "fragmentacion": 0.2536,
+    "indice_dominio": 0.4065,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      128,
+      185,
+      271,
+      1133,
+      149
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 52.52,
+    "densidad_fronteras_hostiles": 0.0502,
+    "energia_total": -9245.750000000055,
+    "energia_por_celda": -3.698300000000022
+  },
+  {
+    "intentos": 405000,
+    "barridos": 162.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.012,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      7.64,
+      12.0,
+      18.32,
+      52.68000000000001,
+      9.36
+    ],
+    "entropia": 1.3211946885892256,
+    "entropia_normalizada": 0.8209044153750933,
+    "densidad_fronteras": 0.0898,
+    "fragmentacion": 0.254,
+    "indice_dominio": 0.4085000000000001,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      126,
+      187,
+      268,
+      1135,
+      149
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 52.68000000000001,
+    "densidad_fronteras_hostiles": 0.0506,
+    "energia_total": -9241.350000000055,
+    "energia_por_celda": -3.696540000000022
+  },
+  {
+    "intentos": 407500,
+    "barridos": 163.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0152,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      7.28,
+      11.88,
+      18.360000000000003,
+      53.239999999999995,
+      9.24
+    ],
+    "entropia": 1.3106876012144535,
+    "entropia_normalizada": 0.8143759949286771,
+    "densidad_fronteras": 0.0906,
+    "fragmentacion": 0.252,
+    "indice_dominio": 0.4155,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      119,
+      187,
+      269,
+      1148,
+      147
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 53.239999999999995,
+    "densidad_fronteras_hostiles": 0.0508,
+    "energia_total": -9237.350000000055,
+    "energia_por_celda": -3.694940000000022
+  },
+  {
+    "intentos": 410000,
+    "barridos": 164.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0164,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      7.16,
+      11.64,
+      18.360000000000003,
+      53.52,
+      9.32
+    ],
+    "entropia": 1.3060559564035823,
+    "entropia_normalizada": 0.8114981922032111,
+    "densidad_fronteras": 0.0902,
+    "fragmentacion": 0.25,
+    "indice_dominio": 0.41900000000000004,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      116,
+      185,
+      269,
+      1155,
+      150
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 53.52,
+    "densidad_fronteras_hostiles": 0.0498,
+    "energia_total": -9249.250000000053,
+    "energia_por_celda": -3.6997000000000213
+  },
+  {
+    "intentos": 412500,
+    "barridos": 165.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.012,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      7.16,
+      11.52,
+      18.4,
+      53.400000000000006,
+      9.520000000000001
+    ],
+    "entropia": 1.3081196688224679,
+    "entropia_normalizada": 0.8127804488239492,
+    "densidad_fronteras": 0.0906,
+    "fragmentacion": 0.24759999999999993,
+    "indice_dominio": 0.4175,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      117,
+      185,
+      270,
+      1154,
+      155
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 53.400000000000006,
+    "densidad_fronteras_hostiles": 0.0506,
+    "energia_total": -9239.550000000054,
+    "energia_por_celda": -3.6958200000000216
+  },
+  {
+    "intentos": 415000,
+    "barridos": 166.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0192,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      6.92,
+      11.48,
+      18.48,
+      53.559999999999995,
+      9.56
+    ],
+    "entropia": 1.3041796447590914,
+    "entropia_normalizada": 0.8103323742303679,
+    "densidad_fronteras": 0.0896,
+    "fragmentacion": 0.24440000000000003,
+    "indice_dominio": 0.4195,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      115,
+      186,
+      272,
+      1157,
+      159
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 53.559999999999995,
+    "densidad_fronteras_hostiles": 0.0502,
+    "energia_total": -9246.200000000053,
+    "energia_por_celda": -3.6984800000000213
+  },
+  {
+    "intentos": 417500,
+    "barridos": 167.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0148,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      6.959999999999999,
+      11.48,
+      18.48,
+      53.52,
+      9.56
+    ],
+    "entropia": 1.304996896208888,
+    "entropia_normalizada": 0.810840161106446,
+    "densidad_fronteras": 0.0892,
+    "fragmentacion": 0.2428,
+    "indice_dominio": 0.41900000000000004,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      115,
+      187,
+      272,
+      1156,
+      163
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 53.52,
+    "densidad_fronteras_hostiles": 0.0498,
+    "energia_total": -9251.500000000053,
+    "energia_por_celda": -3.700600000000021
+  },
+  {
+    "intentos": 420000,
+    "barridos": 168.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.016,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      6.84,
+      11.48,
+      18.56,
+      53.6,
+      9.520000000000001
+    ],
+    "entropia": 1.3026971815770911,
+    "entropia_normalizada": 0.8094112680661927,
+    "densidad_fronteras": 0.089,
+    "fragmentacion": 0.24280000000000004,
+    "indice_dominio": 0.42000000000000004,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      112,
+      188,
+      274,
+      1157,
+      162
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 53.6,
+    "densidad_fronteras_hostiles": 0.0496,
+    "energia_total": -9254.15000000005,
+    "energia_por_celda": -3.7016600000000204
+  },
+  {
+    "intentos": 422500,
+    "barridos": 169.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.016,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      6.88,
+      11.360000000000001,
+      18.6,
+      54.0,
+      9.16
+    ],
+    "entropia": 1.2957826938580603,
+    "entropia_normalizada": 0.8051150552917755,
+    "densidad_fronteras": 0.089,
+    "fragmentacion": 0.24160000000000004,
+    "indice_dominio": 0.42500000000000004,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      115,
+      188,
+      275,
+      1162,
+      156
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 54.0,
+    "densidad_fronteras_hostiles": 0.0492,
+    "energia_total": -9258.550000000054,
+    "energia_por_celda": -3.7034200000000217
+  },
+  {
+    "intentos": 425000,
+    "barridos": 170.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0148,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      6.72,
+      11.28,
+      18.68,
+      54.16,
+      9.16
+    ],
+    "entropia": 1.292065998579901,
+    "entropia_normalizada": 0.8028057426743423,
+    "densidad_fronteras": 0.0892,
+    "fragmentacion": 0.24199999999999997,
+    "indice_dominio": 0.42699999999999994,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      112,
+      187,
+      277,
+      1164,
+      155
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 54.16,
+    "densidad_fronteras_hostiles": 0.0492,
+    "energia_total": -9258.100000000053,
+    "energia_por_celda": -3.7032400000000214
+  },
+  {
+    "intentos": 427500,
+    "barridos": 171.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0184,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      6.76,
+      11.24,
+      18.6,
+      54.16,
+      9.24
+    ],
+    "entropia": 1.2928361646023627,
+    "entropia_normalizada": 0.8032842737295086,
+    "densidad_fronteras": 0.0888,
+    "fragmentacion": 0.24519999999999997,
+    "indice_dominio": 0.42699999999999994,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      110,
+      186,
+      275,
+      1161,
+      155
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 54.16,
+    "densidad_fronteras_hostiles": 0.0492,
+    "energia_total": -9259.000000000053,
+    "energia_por_celda": -3.703600000000021
+  },
+  {
+    "intentos": 430000,
+    "barridos": 172.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0136,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      6.68,
+      11.12,
+      18.64,
+      54.24,
+      9.32
+    ],
+    "entropia": 1.2911110505565253,
+    "entropia_normalizada": 0.8022124001067303,
+    "densidad_fronteras": 0.0884,
+    "fragmentacion": 0.2436,
+    "indice_dominio": 0.42799999999999994,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      109,
+      184,
+      276,
+      1164,
+      158
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 54.24,
+    "densidad_fronteras_hostiles": 0.0488,
+    "energia_total": -9264.300000000052,
+    "energia_por_celda": -3.7057200000000208
+  },
+  {
+    "intentos": 432500,
+    "barridos": 173.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.012,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      6.5600000000000005,
+      11.08,
+      18.72,
+      54.44,
+      9.2
+    ],
+    "entropia": 1.286680280645292,
+    "entropia_normalizada": 0.7994594079738855,
+    "densidad_fronteras": 0.0886,
+    "fragmentacion": 0.2444,
+    "indice_dominio": 0.4305,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      104,
+      184,
+      278,
+      1167,
+      156
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 54.44,
+    "densidad_fronteras_hostiles": 0.0484,
+    "energia_total": -9268.250000000053,
+    "energia_por_celda": -3.707300000000021
+  },
+  {
+    "intentos": 435000,
+    "barridos": 174.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0124,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      6.6000000000000005,
+      10.92,
+      18.759999999999998,
+      54.67999999999999,
+      9.04
+    ],
+    "entropia": 1.2825294323292638,
+    "entropia_normalizada": 0.7968803409070793,
+    "densidad_fronteras": 0.0886,
+    "fragmentacion": 0.2432,
+    "indice_dominio": 0.4335,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      105,
+      180,
+      279,
+      1172,
+      156
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 54.67999999999999,
+    "densidad_fronteras_hostiles": 0.0476,
+    "energia_total": -9277.05000000005,
+    "energia_por_celda": -3.71082000000002
+  },
+  {
+    "intentos": 437500,
+    "barridos": 175.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0164,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      6.32,
+      10.84,
+      18.88,
+      54.800000000000004,
+      9.16
+    ],
+    "entropia": 1.2786875782669576,
+    "entropia_normalizada": 0.7944932627646887,
+    "densidad_fronteras": 0.0894,
+    "fragmentacion": 0.24120000000000008,
+    "indice_dominio": 0.43500000000000005,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      101,
+      181,
+      282,
+      1173,
+      160
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 54.800000000000004,
+    "densidad_fronteras_hostiles": 0.0482,
+    "energia_total": -9268.65000000005,
+    "energia_por_celda": -3.70746000000002
+  },
+  {
+    "intentos": 440000,
+    "barridos": 176.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0132,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      6.32,
+      10.76,
+      18.88,
+      55.00000000000001,
+      9.04
+    ],
+    "entropia": 1.275230108355693,
+    "entropia_normalizada": 0.7923450159236312,
+    "densidad_fronteras": 0.0888,
+    "fragmentacion": 0.2396,
+    "indice_dominio": 0.4375,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      100,
+      179,
+      282,
+      1179,
+      161
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 55.00000000000001,
+    "densidad_fronteras_hostiles": 0.0474,
+    "energia_total": -9278.800000000048,
+    "energia_por_celda": -3.7115200000000192
+  },
+  {
+    "intentos": 442500,
+    "barridos": 177.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0116,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      6.4,
+      10.68,
+      19.0,
+      54.800000000000004,
+      9.120000000000001
+    ],
+    "entropia": 1.2783644175224043,
+    "entropia_normalizada": 0.7942924717046194,
+    "densidad_fronteras": 0.0888,
+    "fragmentacion": 0.2364,
+    "indice_dominio": 0.43500000000000005,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      102,
+      181,
+      285,
+      1177,
+      164
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 54.800000000000004,
+    "densidad_fronteras_hostiles": 0.0472,
+    "energia_total": -9281.000000000047,
+    "energia_por_celda": -3.712400000000019
+  },
+  {
+    "intentos": 445000,
+    "barridos": 178.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0144,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      6.52,
+      10.56,
+      19.0,
+      54.800000000000004,
+      9.120000000000001
+    ],
+    "entropia": 1.2789609600296639,
+    "entropia_normalizada": 0.7946631244043295,
+    "densidad_fronteras": 0.0886,
+    "fragmentacion": 0.2376,
+    "indice_dominio": 0.43500000000000005,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      102,
+      181,
+      285,
+      1175,
+      163
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 54.800000000000004,
+    "densidad_fronteras_hostiles": 0.0472,
+    "energia_total": -9281.450000000048,
+    "energia_por_celda": -3.712580000000019
+  },
+  {
+    "intentos": 447500,
+    "barridos": 179.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0132,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      6.4799999999999995,
+      10.36,
+      19.08,
+      54.92,
+      9.16
+    ],
+    "entropia": 1.276356728706328,
+    "entropia_normalizada": 0.7930450245054665,
+    "densidad_fronteras": 0.0892,
+    "fragmentacion": 0.23519999999999996,
+    "indice_dominio": 0.4365,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      101,
+      181,
+      287,
+      1177,
+      166
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 54.92,
+    "densidad_fronteras_hostiles": 0.0472,
+    "energia_total": -9280.100000000048,
+    "energia_por_celda": -3.712040000000019
+  },
+  {
+    "intentos": 450000,
+    "barridos": 180.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.014,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      6.32,
+      10.280000000000001,
+      19.24,
+      55.16,
+      9.0
+    ],
+    "entropia": 1.2703798692842276,
+    "entropia_normalizada": 0.7893313929475638,
+    "densidad_fronteras": 0.089,
+    "fragmentacion": 0.232,
+    "indice_dominio": 0.4395,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      101,
+      182,
+      291,
+      1182,
+      164
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 55.16,
+    "densidad_fronteras_hostiles": 0.0472,
+    "energia_total": -9280.550000000048,
+    "energia_por_celda": -3.7122200000000194
+  },
+  {
+    "intentos": 452500,
+    "barridos": 181.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0148,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      6.04,
+      10.24,
+      19.32,
+      55.16,
+      9.24
+    ],
+    "entropia": 1.2687383094692875,
+    "entropia_normalizada": 0.7883114344873723,
+    "densidad_fronteras": 0.0886,
+    "fragmentacion": 0.2312,
+    "indice_dominio": 0.4395,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      93,
+      184,
+      293,
+      1180,
+      172
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 55.16,
+    "densidad_fronteras_hostiles": 0.047,
+    "energia_total": -9283.650000000047,
+    "energia_por_celda": -3.7134600000000186
+  },
+  {
+    "intentos": 455000,
+    "barridos": 182.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.014,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      6.08,
+      10.36,
+      19.32,
+      55.120000000000005,
+      9.120000000000001
+    ],
+    "entropia": 1.269483434643074,
+    "entropia_normalizada": 0.7887744067884656,
+    "densidad_fronteras": 0.0888,
+    "fragmentacion": 0.23319999999999996,
+    "indice_dominio": 0.43900000000000006,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      93,
+      185,
+      293,
+      1177,
+      169
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 55.120000000000005,
+    "densidad_fronteras_hostiles": 0.0476,
+    "energia_total": -9276.60000000005,
+    "energia_por_celda": -3.7106400000000197
+  },
+  {
+    "intentos": 457500,
+    "barridos": 183.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.012,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      5.680000000000001,
+      10.16,
+      19.56,
+      55.48,
+      9.120000000000001
+    ],
+    "entropia": 1.2596578045628586,
+    "entropia_normalizada": 0.782669399565568,
+    "densidad_fronteras": 0.089,
+    "fragmentacion": 0.23040000000000005,
+    "indice_dominio": 0.4435,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      89,
+      181,
+      299,
+      1186,
+      169
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 55.48,
+    "densidad_fronteras_hostiles": 0.0472,
+    "energia_total": -9280.550000000048,
+    "energia_por_celda": -3.7122200000000194
+  },
+  {
+    "intentos": 460000,
+    "barridos": 184.0,
+    "temperatura": 1.0,
+    "tasa_aceptacion": 0.0164,
+    "transferencias_barrido": 0,
+    "transferencias_acumuladas": 0,
+    "detalles_transferencia": [],
+    "porcentajes": [
+      5.56,
+      10.32,
+      19.48,
+      55.559999999999995,
+      9.08
+    ],
+    "entropia": 1.2580543794122017,
+    "entropia_normalizada": 0.7816731355045134,
+    "densidad_fronteras": 0.089,
+    "fragmentacion": 0.23160000000000003,
+    "indice_dominio": 0.4445,
+    "componentes": [
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "mayores_componentes": [
+      84,
+      183,
+      297,
+      1187,
+      170
+    ],
+    "actor_dominante": 3,
+    "porcentaje_dominante": 55.559999999999995,
+    "densidad_fronteras_hostiles": 0.0472,
+    "energia_total": -9280.550000000048,
+    "energia_por_celda": -3.7122200000000194
+  }
+]

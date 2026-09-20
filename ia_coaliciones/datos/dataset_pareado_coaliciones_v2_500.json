@@ -1,0 +1,45 @@
+{
+  "version_dataset": "2.0",
+  "tipo": "contrafactual_pareado",
+  "pares": 500,
+  "simulaciones_totales": 1000,
+  "semilla_maestra": 20260714,
+  "actores": [
+    "Rojo",
+    "Verde",
+    "Azul"
+  ],
+  "coalicion": [
+    "Rojo",
+    "Azul"
+  ],
+  "tamano_red": 25,
+  "barridos_totales": 50,
+  "archivo_csv": "dataset_pareado_coaliciones_v2_500.csv",
+  "objetivos_regresion": [
+    "coalicion_final_azul",
+    "coalicion_final_total",
+    "coalicion_desigualdad",
+    "delta_azul",
+    "delta_coalicion",
+    "delta_desigualdad"
+  ],
+  "objetivos_clasificacion": [
+    "coalicion_supervive_azul",
+    "clase_efecto"
+  ],
+  "resumen": {
+    "media_delta_azul": 11.8992,
+    "media_delta_coalicion": 2.15488,
+    "supervivencia_azul_control": 0.078,
+    "supervivencia_azul_coalicion": 0.714,
+    "distribucion_clases": {
+      "no_salva_azul": 143,
+      "rescata_azul_sin_coste_relevante": 242,
+      "rescata_azul_con_coste": 76,
+      "protege_azul_sin_coste_relevante": 29,
+      "efecto_moderado": 6,
+      "protege_azul_con_coste": 4
+    }
+  }
+}
