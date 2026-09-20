@@ -39,8 +39,8 @@ from simulacion.simulador import (
 
 from casos_practicos import (
     crear_simulador_baja_temperatura,
-    crear_simulador_frontera_ucrania,
-    crear_simulador_region_critica_oriente_medio,
+    crear_simulador_frontera_competitiva,
+    crear_simulador_multipolar,
 )
 
 
@@ -485,10 +485,10 @@ def cargar_caso_practico(
 
         elif (
             nombre_caso
-            == "Frontera entre dominios — Ucrania"
+            == "Frontera competitiva"
         ):
             simulador = (
-                crear_simulador_frontera_ucrania(
+                crear_simulador_frontera_competitiva(
                     tamano=30,
                     temperatura=1.25,
                     semilla=2026,
@@ -496,8 +496,7 @@ def cargar_caso_practico(
             )
 
             mensaje = (
-                "🌍 **Caso: frontera entre dominios "
-                "— Ucrania.**\n\n"
+                "🌍 **Caso: frontera competitiva.**\n\n"
                 "`Verde  Verde  Rojo`  \n"
                 "`Verde  Azul   Rojo`  \n"
                 "`Rojo   Rojo   Rojo`\n\n"
@@ -534,10 +533,10 @@ def cargar_caso_practico(
 
         elif (
             nombre_caso
-            == "Región crítica multipolar — Oriente Medio"
+            == "Escenario multipolar"
         ):
             simulador = (
-                crear_simulador_region_critica_oriente_medio(
+                crear_simulador_multipolar(
                     tamano=30,
                     temperatura=1.75,
                     semilla=2026,
@@ -545,17 +544,12 @@ def cargar_caso_practico(
             )
 
             mensaje = (
-                "🧩 **Caso: región crítica multipolar "
-                "— Oriente Medio.**\n\n"
+                "🧩 **Caso: escenario multipolar.**\n\n"
                 "`Rojo   Verde   Naranja`  \n"
                 "`Negro  Azul    Blanco`  \n"
                 "`Azul   Rojo    Verde`\n\n"
-                "**Rojo:** Rusia / Irán.  \n"
-                "**Verde:** EE. UU. / OTAN / Israel.  \n"
-                "**Naranja:** Arabia Saudí / Turquía.  \n"
-                "**Negro:** grupos no estatales.  \n"
-                "**Blanco:** ONU y mediadores.  \n"
-                "**Azul:** Estados fronterizos.\n\n"
+                "Los seis colores son estados abstractos del modelo; "
+                "no representan países ni organizaciones reales.\n\n"
                 "No hay una mayoría absoluta alrededor "
                 "del centro y la temperatura elevada "
                 "favorece las fluctuaciones."
@@ -893,8 +887,8 @@ geometría, parámetros e interpretación física.
         selector_caso = gr.Dropdown(
             choices=[
                 "Baja temperatura — dominio estable",
-                "Frontera entre dominios — Ucrania",
-                "Región crítica multipolar — Oriente Medio",
+                "Frontera competitiva",
+                "Escenario multipolar",
             ],
             value=(
                 "Baja temperatura — dominio estable"

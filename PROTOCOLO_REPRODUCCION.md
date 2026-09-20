@@ -38,9 +38,21 @@ ia_coaliciones/contrafactual_original/experimentos.py
 
 El script escribe por defecto en `datos/simulaciones/`. Para no mezclar una nueva ejecución con los artefactos archivados, se recomienda indicar una salida distinta:
 
+Desde la raíz del repositorio, ejecutar como módulo para que Python resuelva correctamente los imports del proyecto:
+
 ```bash
-python ia_coaliciones/contrafactual_original/experimentos.py   --pares 200 --barridos 50 --tamano 25   --rojo 50 --verde 40 --azul 10   --coalicion "{Rojo, Azul}"   --temperatura 1.0 --cohesion 1.0   --cooperacion 0.55 --hostilidad -0.65   --peso-presion 1.0 --umbral 20 --tasa 0.20   --semilla-maestra 2026 --bootstrap 5000   --salida reproduccion_200_nueva
+python -m ia_coaliciones.contrafactual_original.experimentos \
+  --pares 200 --barridos 50 --tamano 25 \
+  --rojo 50 --verde 40 --azul 10 \
+  --coalicion "{Rojo, Azul}" \
+  --temperatura 1.0 --cohesion 1.0 \
+  --cooperacion 0.55 --hostilidad -0.65 \
+  --peso-presion 1.0 --umbral 20 --tasa 0.20 \
+  --semilla-maestra 2026 --bootstrap 5000 \
+  --salida reproduccion_200_nueva
 ```
+
+La invocación directa `python ia_coaliciones/contrafactual_original/experimentos.py ...` no es la recomendada desde la raíz porque puede dejar fuera del `sys.path` los módulos del proyecto.
 
 **Importante:** las migraciones 007 y 008 conservadas en `archive/reconstructions_not_used_in_table3/` son reconstrucciones posteriores y **no sustentan la Tabla 3**.
 

@@ -1,13 +1,14 @@
 # Potts-inspired geopolitical dynamics and machine learning
 
-Reproducibility repository for the article **“Simulación de dinámicas geopolíticas con un modelo inspirado en Potts y aprendizaje automático”**, by **Carmelo González García** (Universidad Europea Miguel de Cervantes, GIE SIMIA).
+Reproducibility repository for the manuscript **“Simulación de dinámicas geopolíticas con un modelo inspirado en Potts y aprendizaje automático”**, by **Carmelo González García** (Universidad Europea Miguel de Cervantes, GIE SIMIA).
 
 **ORCID:** https://orcid.org/0009-0006-0996-1715  
-**Personal research site:** https://alejandria.ddns.net/
+**Personal research site:** https://alejandria.ddns.net/  
+**Repository:** https://github.com/cgonzalezhi/potts-geopolitics-ai
 
 ## Scope
 
-This repository contains the source code, data, trained model and verification manifests used by the manuscript. The model is an **abstract computational laboratory inspired by Potts dynamics**. It is not calibrated to real conflicts and its machine-learning component is a surrogate of the simulator, not a predictor of real geopolitical events.
+This repository contains the source code, data, trained model and verification manifests used by the manuscript. The model is an **abstract computational laboratory inspired by Potts dynamics**. It is not calibrated to real conflicts and its machine-learning component is a surrogate of the simulator, not a predictor of real geopolitical events. Illustrative scenarios use only abstract color-state configurations; no country, organization or historical conflict is assigned to a model state in this publication package.
 
 The manuscript distinguishes two controlled analyses:
 
@@ -20,6 +21,8 @@ The manuscript distinguishes two controlled analyses:
 config.py
 core/                                  Potts-inspired state, interactions, metrics and territory
 simulacion/                            simulation engine
+casos_practicos.py                     abstract illustrative scenarios from Section 5
+app.py                                 optional Gradio interface using only abstract scenarios
 ia_coaliciones/contrafactual_original/ authoritative 200-pair experiment artifacts
 migraciones/005_*.py                   generation of the 500-pair publication dataset
 migraciones/006_*.py                   training and repeated cross-validation
@@ -31,7 +34,7 @@ archive/                               reconstructions explicitly NOT used to su
 docs/                                  article-to-file map and reproducibility audit
 ```
 
-## Verified article results
+## Verified manuscript results
 
 ### 200-pair redistribution experiment
 
@@ -70,7 +73,7 @@ The model is trained by:
 python migraciones/006_entrenar_ia_publicable_v2.py
 ```
 
-The recorded Random Forest configuration is 500 trees, `max_features="sqrt"`, `min_samples_leaf=2`, base seed 2026, with 5-fold cross-validation repeated 10 times. Published internal-validation values are stored in `ia_coaliciones/resultados/metricas_rf_coaliciones_publicable_v2_500.json`.
+The recorded Random Forest configuration is 500 trees, `max_features="sqrt"`, `min_samples_leaf=2`, base seed 2026, with 5-fold cross-validation repeated 10 times. Manuscript internal-validation values are stored in `ia_coaliciones/resultados/metricas_rf_coaliciones_publicable_v2_500.json`.
 
 ## Environment
 
@@ -84,7 +87,7 @@ Historical training environment recorded by the manuscript:
 
 For convenience, `requirements.txt` is a portable minimal specification. The complete historical environment capture remains unchanged in `ia_coaliciones/resultados/requirements_ia_publicable_v2_500.txt`; some entries contain Conda build paths because it is an archival freeze rather than a portable requirements file.
 
-## Verify the published artifacts
+## Verify the manuscript artifacts
 
 Without rerunning the stochastic simulations or retraining the model:
 
@@ -102,12 +105,12 @@ See `PROTOCOLO_REPRODUCCION.md` for the reproduction levels and commands.
 
 ## Integrity
 
-`SHA256SUMS.txt` contains SHA-256 digests for this curated public package. The original experiment-specific manifests are also preserved next to the 200-pair and 500-pair artifacts.
+`SHA256SUMS.txt` contains SHA-256 digests for this curated publication package. The original experiment-specific manifests are also preserved next to the 200-pair and 500-pair artifacts.
 
 ## Citation and release
 
-`CITATION.cff` is included. Before the public release, add the final GitHub repository URL to it and create an immutable GitHub release (recommended tag: `v1.0.0`). Optionally archive that release in Zenodo to obtain a DOI.
+`CITATION.cff` includes the final GitHub repository URL. The publication package is versioned as `v1.0.0`; while editorial review is pending, the GitHub release remains a draft. Once publication is authorized, publishing the immutable release will make tag `v1.0.0` the archived reference version. Optionally, that release can also be archived in Zenodo to obtain a DOI.
 
 ## License
 
-No software/data reuse license has been selected in this package yet. Choose the desired license before public release.
+Source code is released under the **MIT License** (`LICENSE`). Datasets, documentation, figures and non-code research artifacts are released under **CC BY 4.0** unless otherwise noted (`LICENSE-DATA-DOCS.md`).

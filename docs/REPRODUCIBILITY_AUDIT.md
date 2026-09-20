@@ -6,7 +6,7 @@ Manuscrito contrastado: copia final de 18 páginas facilitada por el autor.
 
 ## Resultado
 
-La selección pública conserva los artefactos que el anexo identifica como fuentes de los experimentos de 200 y 500 pares, junto con el núcleo del simulador, el modelo entrenado, métricas de validación y resultados ilustrativos.
+La selección de publicación conserva los artefactos que el anexo identifica como fuentes de los experimentos de 200 y 500 pares, junto con el núcleo del simulador, el modelo entrenado, métricas de validación y resultados ilustrativos.
 
 ### 200 pares
 
@@ -54,20 +54,30 @@ Las métricas almacenadas coinciden con las cifras redondeadas del manuscrito:
 - Δ desigualdad: MAE 7.5148; R² 0.77734
 - supervivencia: balanced accuracy 0.94803; F1 0.97334; ROC AUC 0.98763
 
+### Escenarios ilustrativos de la sección 5
+
+Tras eliminar las correspondencias de prueba con países u organizaciones reales, se conservaron únicamente las configuraciones abstractas por colores empleadas por el manuscrito. Se verificó:
+
+- baja temperatura: reparto inicial exacto Rojo 84 %, Verde 0 %, Azul 16 %; Azul desaparece en el barrido 239 con la configuración conservada;
+- frontera competitiva: reparto inicial 55,56 % / 33,33 % / 11,11 % para Rojo / Verde / Azul; Rojo alcanza 100 % en el barrido 194, por tanto antes del barrido 219 consignado como horizonte registrado en el manuscrito;
+- escenario multipolar: en el barrido 326 quedan Rojo 14,78 %, Verde 23,89 % y Azul 61,33 %; Naranja, Negro y Blanco han desaparecido.
+
+La trayectoria de referencia y su continuación Amarillo–Azul permanecen documentadas en `VALIDACION_ESCENARIO_PRINCIPAL.md` y `resultados/escenario_principal/`.
+
 ### Limpieza para publicación
 
 Se excluyeron del paquete público:
 
 - `__pycache__` y `.pyc`
 - copias `.bak*`
-- versiones geográficas que no corresponden al modelo abstracto del artículo
+- correspondencias de prueba con países, organizaciones o conflictos reales; los escenarios conservados son abstractos
 - modelos/datasets piloto no usados en los resultados finales
 - directorios de backups candidatos
-- exportaciones locales de entorno con rutas personales, salvo el `requirements_ia_publicable_v2_500.txt` histórico citado por el manuscrito
-- logs y experimentos auxiliares no necesarios para sustentar las tablas publicadas
+- backups y exportaciones auxiliares no necesarias para sustentar las tablas del manuscrito
+- logs y experimentos auxiliares no necesarios, salvo registros/manifiestos históricos conservados por trazabilidad. Algunos de esos registros contienen rutas absolutas del entorno original; no son instrucciones portables y no afectan a la reproducción descrita en `PROTOCOLO_REPRODUCCION.md`.
 
 Las migraciones 007 y 008 se conservan únicamente en `archive/reconstructions_not_used_in_table3/` para mantener la transparencia indicada por el manuscrito.
 
-## Observación antes de publicar
+## Estado antes de publicar
 
-Falta únicamente decidir una licencia de software/datos y añadir la URL definitiva del repositorio a `CITATION.cff`, al README y al anexo del manuscrito.
+El paquete ya incorpora licencia, URL de repositorio y metadatos de citación. El repositorio se mantiene privado durante la revisión editorial y la release `v1.0.0` permanece en borrador. Antes de hacerla pública solo queda sincronizar este paquete corregido con `main`, sustituir el asset del borrador por el ZIP definitivo y, cuando exista autorización editorial, actualizar el anexo del manuscrito para citar la URL/release pública.

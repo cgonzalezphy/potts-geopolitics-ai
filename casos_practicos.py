@@ -19,7 +19,7 @@ def crear_lattice_baja_temperatura(
     tamano: int = 50,
     lado_central: int = 20,
     grosor_marco: int = 6,
-    incluir_perturbacion: bool = True,
+    incluir_perturbacion: bool = False,
 ) -> np.ndarray:
     """
     Crea un dominio central azul rodeado por un marco rojo.
@@ -103,7 +103,7 @@ def crear_simulador_baja_temperatura(
     tamano: int = 50,
     temperatura: float = 0.10,
     semilla: int = 2026,
-    incluir_perturbacion: bool = True,
+    incluir_perturbacion: bool = False,
 ) -> SimuladorPotts:
     lattice = crear_lattice_baja_temperatura(
         tamano=tamano,
@@ -247,32 +247,29 @@ if __name__ == "__main__":
 
 
 # ============================================================
-# CASO PRÁCTICO: FRONTERA ENTRE DOMINIOS — UCRANIA
+# ESCENARIO ILUSTRATIVO: FRONTERA COMPETITIVA
 # ============================================================
 
-ACTORES_FRONTERA_UCRANIA = [
+ACTORES_FRONTERA_COMPETITIVA = [
     "Rojo",
     "Verde",
     "Azul",
 ]
 
 
-def crear_lattice_frontera_ucrania(
+def crear_lattice_frontera_competitiva(
     tamano: int = 30,
 ) -> np.ndarray:
     """
-    Caso docente de Ucrania situado entre dos dominios.
+    Construye una frontera competitiva abstracta entre tres estados.
 
-    Cada bloque visual representa una celda conceptual:
+    Cada macrobloque representa una celda conceptual:
 
         Verde   Verde   Rojo
         Verde   Azul    Rojo
         Rojo    Rojo    Rojo
 
-    Estados:
-        0 = Rojo: Rusia y su esfera de influencia.
-        1 = Verde: Unión Europea / OTAN.
-        2 = Azul: Ucrania como actor fronterizo.
+    Los colores son identificadores abstractos y no representan países reales.
     """
     if tamano < 3:
         raise ValueError(
@@ -314,7 +311,7 @@ def crear_lattice_frontera_ucrania(
     )
 
 
-def crear_simulador_frontera_ucrania(
+def crear_simulador_frontera_competitiva(
     tamano: int = 30,
     temperatura: float = 1.25,
     semilla: int = 2026,
@@ -326,14 +323,14 @@ def crear_simulador_frontera_ucrania(
     - cinco bloques rojos;
     - un bloque azul central.
     """
-    lattice = crear_lattice_frontera_ucrania(
+    lattice = crear_lattice_frontera_competitiva(
         tamano=tamano,
     )
 
     conteos = np.bincount(
         lattice.ravel(),
         minlength=len(
-            ACTORES_FRONTERA_UCRANIA
+            ACTORES_FRONTERA_COMPETITIVA
         ),
     )
 
@@ -345,7 +342,7 @@ def crear_simulador_frontera_ucrania(
 
     configuracion = ConfiguracionSimulacion(
         actores=(
-            ACTORES_FRONTERA_UCRANIA.copy()
+            ACTORES_FRONTERA_COMPETITIVA.copy()
         ),
         proporciones=proporciones,
         coaliciones=[],
@@ -389,10 +386,10 @@ def crear_simulador_frontera_ucrania(
 
 
 # ============================================================
-# CASO PRÁCTICO: REGIÓN CRÍTICA — ORIENTE MEDIO
+# ESCENARIO ILUSTRATIVO: MULTIPOLAR
 # ============================================================
 
-ACTORES_ORIENTE_MEDIO = [
+ACTORES_MULTIPOLAR = [
     "Rojo",
     "Verde",
     "Naranja",
@@ -402,11 +399,11 @@ ACTORES_ORIENTE_MEDIO = [
 ]
 
 
-def crear_lattice_region_critica_oriente_medio(
+def crear_lattice_multipolar(
     tamano: int = 30,
 ) -> np.ndarray:
     """
-    Región multipolar formada por seis estados.
+    Construye un escenario multipolar abstracto con seis estados.
 
     Cada macrobloque representa una celda conceptual:
 
@@ -414,26 +411,8 @@ def crear_lattice_region_critica_oriente_medio(
         Negro   Azul     Blanco
         Azul    Rojo     Verde
 
-    Correspondencia conceptual:
-
-        Rojo:
-            Rusia / Irán.
-
-        Verde:
-            EE. UU. / OTAN / Israel.
-
-        Naranja:
-            Arabia Saudí / Turquía.
-
-        Negro:
-            Grupos no estatales.
-
-        Blanco:
-            ONU y mediadores neutrales.
-
-        Azul:
-            Estados fronterizos como Siria,
-            Líbano o Irak.
+    Los colores son identificadores abstractos y no representan países,
+    organizaciones ni conflictos históricos concretos.
     """
     if tamano < 3:
         raise ValueError(
@@ -481,17 +460,16 @@ def crear_lattice_region_critica_oriente_medio(
     )
 
 
-def crear_simulador_region_critica_oriente_medio(
+def crear_simulador_multipolar(
     tamano: int = 30,
     temperatura: float = 1.75,
     semilla: int = 2026,
 ) -> SimuladorPotts:
     """
-    Crea el escenario docente de una región crítica
-    con varios bloques de influencia en competencia.
+    Crea el escenario multipolar abstracto con varios estados en competencia.
     """
     lattice = (
-        crear_lattice_region_critica_oriente_medio(
+        crear_lattice_multipolar(
             tamano=tamano,
         )
     )
@@ -499,7 +477,7 @@ def crear_simulador_region_critica_oriente_medio(
     conteos = np.bincount(
         lattice.ravel(),
         minlength=len(
-            ACTORES_ORIENTE_MEDIO
+            ACTORES_MULTIPOLAR
         ),
     )
 
@@ -510,7 +488,7 @@ def crear_simulador_region_critica_oriente_medio(
     ).tolist()
 
     configuracion = ConfiguracionSimulacion(
-        actores=ACTORES_ORIENTE_MEDIO.copy(),
+        actores=ACTORES_MULTIPOLAR.copy(),
         proporciones=proporciones,
         coaliciones=[],
         tamano=tamano,

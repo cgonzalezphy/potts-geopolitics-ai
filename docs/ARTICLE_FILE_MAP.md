@@ -11,6 +11,8 @@
 
 ## Sección 5: escenarios ilustrativos
 
+- `casos_practicos.py` (escenarios abstractos de baja temperatura, frontera competitiva y multipolar)
+- `app.py` (interfaz Gradio; sin correspondencias con países u organizaciones reales)
 - `reproducir_escenario_principal.py`
 - `resultados/escenario_principal/`
 - `resultados/escenario_principal_sin_redistribucion/`
