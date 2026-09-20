@@ -78,6 +78,27 @@ Se excluyeron del paquete público:
 
 Las migraciones 007 y 008 se conservan únicamente en `archive/reconstructions_not_used_in_table3/` para mantener la transparencia indicada por el manuscrito.
 
-## Estado antes de publicar
+## Revisión documental del 20 de septiembre de 2026
 
-El paquete ya incorpora licencia, URL de repositorio y metadatos de citación. El repositorio se mantiene privado durante la revisión editorial y la release `v1.0.0` permanece en borrador. Antes de hacerla pública solo queda sincronizar este paquete corregido con `main`, sustituir el asset del borrador por el ZIP definitivo y, cuando exista autorización editorial, actualizar el anexo del manuscrito para citar la URL/release pública.
+El paquete recibido para esta comprobación fue `potts-geopolitics-ai_v1.0.0_publication-package_final.1.zip`, con SHA-256 `1aaed06d9e90a89904eb72276a76abcc1fffab66ca9ff40a325156568abfb55a`, idéntica a la huella mostrada en el borrador de release facilitado por el autor. Sus 95 huellas de `SHA256SUMS.txt` coinciden y cubren los 96 archivos salvo el propio manifiesto. El README coincide con el texto de GitHub aportado, una vez retirada la decoración de la página.
+
+La revisión actual corrige las referencias al nombre anterior `cgonzalezhi` por `cgonzalezphy`, completa las instrucciones para repetir la generación y el entrenamiento sin sobrescribir los artefactos archivados, y distingue las comprobaciones locales del estado remoto. El código, los CSV, el modelo, las figuras y los manifiestos históricos permanecen sin cambios. Se regenera únicamente el manifiesto global para los archivos documentales revisados.
+
+### Registros históricos conservados
+
+- La «Tabla 5» citada por el manifiesto original de 200 pares y por `verificacion_tabla5.txt` corresponde a una numeración anterior; sus resultados pertenecen a la tabla 3 del manuscrito final. El 42 % de mejora del bloque en esos registros es la frecuencia histórica en coma flotante; la publicación utiliza 38,5 % con recuentos enteros, como se explica arriba.
+- El rótulo «PILOTO V1» que subsiste en el log del entrenamiento es texto histórico. Las rutas con sufijo `publicable_v2_500`, el conjunto de 500 pares, el script y sus huellas identifican la ejecución utilizada.
+- `entorno/versiones_clave.txt` y el freeze de IA son capturas de entorno distintas: Matplotlib 3.10.9 frente a 3.11.0. No se modifica ninguno para forzar una igualdad retrospectiva.
+- Los comentarios históricos del núcleo sobre continuidad geográfica y tasa máxima se interpretan con la especificación del manuscrito: la selección fronteriza no garantiza conectividad y el redondeo hacia arriba permite dos celdas sobre N=625 para la tasa nominal de 0,20 %.
+
+### Comprobaciones de ejecución en esta revisión
+
+Se repitieron los 200 pares completos (400 simulaciones), comparando 12.200 campos deterministas con tolerancia absoluta de 1e−10. No se encontraron discrepancias; el residuo máximo fue 1,42e−14. Se recalcularon todos los intervalos bootstrap del experimento y las medias y desviaciones de las 50 particiones de validación guardadas. También se regeneraron las configuraciones de las 500 filas, se repitieron los pares 1 y 500 y la demostración de la tabla 6, y se comprobaron los escenarios de la tabla 1. Las retículas inicial, 32 y 184 coinciden exactamente con los archivos archivados.
+
+El modelo entrenado archivado contiene 500 árboles en cada forest y 16 entradas. En la demostración predice +25,46842413, +5,46968051 y −45,46716775 puntos porcentuales, con probabilidad de supervivencia 0,99695942: son las cifras de la tabla 6 a la precisión publicada. La carga y predicción se efectuaron con NumPy 2.3.5, pandas 2.2.3, scikit-learn 1.8.0 y joblib 1.5.3; se registraron advertencias por la diferencia con scikit-learn 1.9.0 del modelo. Esta comprobación acredita esa predicción concreta, sin atribuir compatibilidad general entre versiones.
+
+En esta revisión no se repitieron las 1.000 simulaciones del conjunto de 500 pares ni todo el entrenamiento con validación cruzada, ni se reconstruyó el entorno histórico. El PASS de `verify_article_artifacts.py` tiene un alcance menor: identidades principales, recálculos del experimento de 200 pares y contraste de métricas almacenadas. No debe confundirse con la repetición íntegra de los experimentos ni con validación empírica.
+
+## Estado antes de compartir el repositorio
+
+La página y la release facilitadas muestran un repositorio privado y una release Draft. No se ha comprobado el árbol remoto completo, la etiqueta, su commit objetivo ni la configuración de inmutabilidad mediante una sesión autenticada. El enlace `untagged-*` es provisional. Consultar `RELEASE_CHECKLIST.md` para sincronizar el contenido revisado y comprobar el acceso que recibirá la revista. El correo editorial aportado no impone autorización previa para publicar el código; esa condición no debe atribuirse a la revista.

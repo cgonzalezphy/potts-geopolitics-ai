@@ -4,7 +4,7 @@ Reproducibility repository for the manuscript **“Simulación de dinámicas geo
 
 **ORCID:** https://orcid.org/0009-0006-0996-1715  
 **Personal research site:** https://alejandria.ddns.net/  
-**Repository:** https://github.com/cgonzalezhi/potts-geopolitics-ai
+**Repository:** https://github.com/cgonzalezphy/potts-geopolitics-ai
 
 ## Scope
 
@@ -85,7 +85,7 @@ Historical training environment recorded by the manuscript:
 - scikit-learn **1.9.0**
 - joblib **1.5.3** (recorded in the model manifest)
 
-For convenience, `requirements.txt` is a portable minimal specification. The complete historical environment capture remains unchanged in `ia_coaliciones/resultados/requirements_ia_publicable_v2_500.txt`; some entries contain Conda build paths because it is an archival freeze rather than a portable requirements file.
+For convenience, `requirements.txt` is a portable minimal specification. The complete historical environment capture remains unchanged in `ia_coaliciones/resultados/requirements_ia_publicable_v2_500.txt`; some entries contain Conda build paths because it is an archival freeze rather than a portable requirements file. `entorno/versiones_clave.txt` is a separate historical capture (Matplotlib 3.10.9); the machine-learning freeze and portable requirements record Matplotlib 3.11.0. These records are preserved as distinct environment captures.
 
 ## Verify the manuscript artifacts
 
@@ -99,7 +99,7 @@ This checks the key SHA-256 identities and recalculates the principal manuscript
 
 ## Full regeneration
 
-Regeneration should be performed in a **working copy** because the original scripts intentionally avoid overwriting existing publication artifacts. Preserve the archived files before generating new ones. A newly trained model under a different software environment is a new fit and should not be treated as byte-identical to the archived model.
+Regeneration should be performed in a **working copy**. The 500-pair generation and training scripts stop if their output files already exist: copying the repository alone is insufficient. In that working copy, move the three dataset outputs and/or the eight training outputs listed in `PROTOCOLO_REPRODUCCION.md` into a separate backup folder before running the corresponding command. Preserve the untouched archived package. The 200-pair and illustrative-scenario programs do not provide the same overwrite protection; use a distinct output directory. A newly trained model under a different software environment is a new fit and should not be treated as byte-identical to the archived model.
 
 See `PROTOCOLO_REPRODUCCION.md` for the reproduction levels and commands.
 
@@ -109,7 +109,9 @@ See `PROTOCOLO_REPRODUCCION.md` for the reproduction levels and commands.
 
 ## Citation and release
 
-`CITATION.cff` includes the final GitHub repository URL. The publication package is versioned as `v1.0.0`; while editorial review is pending, the GitHub release remains a draft. Once publication is authorized, publishing the immutable release will make tag `v1.0.0` the archived reference version. Optionally, that release can also be archived in Zenodo to obtain a DOI.
+`CITATION.cff` uses the canonical repository URL, https://github.com/cgonzalezphy/potts-geopolitics-ai. The package is intended for release `v1.0.0`. In the repository snapshot supplied for the 20 September 2026 audit, the repository was private and the release was a draft; the live permissions, tag target and release settings were not independently verified. A release title does not establish that the matching Git tag has been published.
+
+Before citing a public release, synchronize the reviewed package with the repository, associate tag `v1.0.0` with that exact commit, attach the matching ZIP, and verify access using the final release URL. A draft asset URL containing `untagged-` is provisional. Release immutability must be checked in GitHub settings; it is not implied by the version name. Public access and release publication are decisions for the author; the editorial email supplied for this audit does not require prior permission to publish the code. If restricted access is retained, provide the supplementary package directly or arrange appropriate repository access. A published release can optionally be archived in Zenodo to obtain a DOI.
 
 ## License
 

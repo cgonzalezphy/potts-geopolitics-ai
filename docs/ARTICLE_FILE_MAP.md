@@ -60,3 +60,5 @@ Demostración individual / interfaz:
 - `verify_article_artifacts.py`
 - `SHA256SUMS.txt`
 - manifiestos SHA-256 específicos junto a cada experimento
+
+El anexo actualizado identifica el repositorio `https://github.com/cgonzalezphy/potts-geopolitics-ai` y la versión de reproducción `v1.0.0`. La referencia al repositorio no acredita por sí misma acceso público; el estado y la publicación de la release se comprueban aparte.

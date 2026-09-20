@@ -64,13 +64,32 @@ Generación publicada:
 python migraciones/005_generar_dataset_publicable_v2.py   --pares 500 --semilla-maestra 20260714
 ```
 
-El script evita sobrescribir el CSV publicado. Para repetir la generación, trabajar en otra copia del repositorio o apartar previamente los tres artefactos `dataset_pareado_coaliciones_v2_500.*`.
+El script evita sobrescribir el CSV publicado. Antes de repetir la generación, crear una copia de trabajo del repositorio **y, dentro de esa copia**, mover los tres archivos siguientes a una carpeta de respaldo separada, conservando sus nombres. Una copia idéntica que todavía contenga estos archivos también abortará. Mantener intacto el paquete archivado original.
 
-Entrenamiento y validación interna:
+- `ia_coaliciones/datos/dataset_pareado_coaliciones_v2_500.csv`
+- `ia_coaliciones/datos/dataset_pareado_coaliciones_v2_500.json`
+- `ia_coaliciones/datos/dataset_pareado_coaliciones_v2_500.sha256`
+
+Ejecutar después el comando de generación desde la raíz de la copia de trabajo. Si solo se quiere repetir el entrenamiento con los datos publicados, conservar estos tres archivos y pasar a la preparación del entrenamiento.
+
+Antes de repetir el entrenamiento y la validación interna, mover también estas ocho salidas a la carpeta de respaldo **de la copia de trabajo**. El entrenador aborta si encuentra cualquiera de ellas. No basta con ejecutar el comando sobre una copia sin preparar.
+
+- `ia_coaliciones/modelos/modelo_rf_coaliciones_publicable_v2_500.joblib`
+- `ia_coaliciones/resultados/metricas_rf_coaliciones_publicable_v2_500.json`
+- `ia_coaliciones/resultados/cv_regresion_rf_coaliciones_publicable_v2_500.csv`
+- `ia_coaliciones/resultados/cv_supervivencia_rf_coaliciones_publicable_v2_500.csv`
+- `ia_coaliciones/resultados/importancias_rf_coaliciones_publicable_v2_500.csv`
+- `ia_coaliciones/resultados/manifiesto_rf_coaliciones_publicable_v2_500.json`
+- `ia_coaliciones/resultados/REPRODUCIR_IA_PUBLICABLE_V2_500.txt`
+- `ia_coaliciones/resultados/SHA256_IA_PUBLICABLE_V2_500.txt`
+
+Conservar el CSV de entrada en su ubicación; podrá ser el archivado o el recién generado, según el objetivo. Ejecutar entonces:
 
 ```bash
 python migraciones/006_entrenar_ia_publicable_v2.py
 ```
+
+Las huellas del paquete archivado identifican las salidas originales. Un nuevo entrenamiento puede producir un artefacto distinto y debe conservar sus propias métricas, entorno y manifiestos; no debe sustituir silenciosamente el modelo histórico.
 
 Configuración registrada:
 
@@ -87,7 +106,7 @@ Configuración registrada:
 
 El artículo registra Python 3.12.12, NumPy 2.5.1, pandas 2.3.3 y scikit-learn 1.9.0. El manifiesto del modelo añade joblib 1.5.3.
 
-`requirements.txt` es la especificación portable mínima del repositorio. El fichero histórico completo `ia_coaliciones/resultados/requirements_ia_publicable_v2_500.txt` se conserva sin modificar para trazabilidad.
+`requirements.txt` es la especificación portable mínima del repositorio. El fichero histórico completo `ia_coaliciones/resultados/requirements_ia_publicable_v2_500.txt` se conserva sin modificar para trazabilidad. No es un fichero portable de instalación: incluye rutas de compilación Conda. La captura `entorno/versiones_clave.txt` es distinta del freeze del entrenamiento: registra Matplotlib 3.10.9 frente a 3.11.0 en este último y en `requirements.txt`. Se preservan ambas sin convertirlas en un supuesto entorno único.
 
 ## 5. Alcance
 

@@ -1,14 +1,19 @@
-# Checklist de publicación en GitHub
+# Comprobaciones antes de compartir la versión de reproducción
 
-- [x] Confirmar el nombre de usuario GitHub definitivo: `cgonzalezhi`.
-- [x] Crear el repositorio `potts-geopolitics-ai` y mantenerlo **privado durante la revisión editorial**.
-- [x] Elegir licencia: MIT para código; CC BY 4.0 para datos/documentación.
-- [x] Añadir la URL final del repositorio a `README.md` y `CITATION.cff`.
-- [x] Ejecutar `python verify_article_artifacts.py` y comprobar `PASS`.
-- [x] Preparar la release `v1.0.0` como **Draft** con inmutabilidad de releases activada.
-- [ ] Sincronizar en `main` este paquete corregido definitivo.
-- [ ] Sustituir el asset del borrador de release por el ZIP corregido definitivo.
-- [ ] Dar acceso editorial solo a las personas autorizadas, si lo solicita la revista.
-- [ ] Publicar la release `v1.0.0` únicamente cuando exista autorización editorial para hacer público el repositorio.
-- [ ] Sustituir en el anexo del manuscrito la referencia al ZIP histórico por la URL del repositorio/release cuando corresponda.
-- [ ] Opcional: enlazar la release con Zenodo y añadir el DOI al artículo y `CITATION.cff`.
+Comprobación documental del paquete del 20 de septiembre de 2026. Los estados remotos no están certificados por este archivo.
+
+- [x] URL canónica en README y CITATION: `https://github.com/cgonzalezphy/potts-geopolitics-ai`.
+- [x] Licencias identificadas: MIT para código; CC BY 4.0 para datos/documentación y demás artefactos indicados.
+- [x] Datos, código histórico y modelo conservados sin modificación en esta revisión documental.
+- [x] Instrucciones de regeneración completadas para las tres salidas del dataset y las ocho del entrenamiento.
+- [ ] Sincronizar los archivos revisados con `main` y registrar el commit resultante.
+- [ ] Comprobar que la etiqueta real `v1.0.0` apunta a ese commit; el título de la release por sí solo no lo acredita.
+- [ ] Sustituir el asset del borrador por el ZIP revisado y cotejar su SHA-256 con el archivo local.
+- [ ] Comprobar `SHA256SUMS.txt` y ejecutar `python verify_article_artifacts.py` en la copia que se vaya a publicar.
+- [ ] Elegir acceso público o acceso editorial restringido. Un repositorio privado y una release Draft no son una descarga pública.
+- [ ] Si se decide publicar, comprobar primero la configuración de inmutabilidad y después publicar la release. No citar el enlace provisional `untagged-*`.
+- [ ] Probar el enlace final sin la sesión del propietario, o con la cuenta receptora si se mantiene acceso restringido.
+- [ ] Remitir a la revista el Word con el anexo actualizado y un medio de acceso efectivo al material.
+- [ ] Opcional: archivar la release publicada en Zenodo y añadir su DOI a la citación.
+
+El correo editorial facilitado no exige una autorización previa para publicar el código. Mantener el repositorio privado durante la revisión es una decisión del autor, no una condición deducible de ese correo.
