@@ -1,104 +1,105 @@
-# Auditoría de reproducibilidad previa a publicación
+# Reproducción completa de los resultados del artículo
 
-Fecha de auditoría: 2026-09-20  
-Paquete de origen: `reproduccion_v14_ia(1).zip`  
-Manuscrito contrastado: copia final de 18 páginas facilitada por el autor.
+Fecha: 20 de septiembre de 2026.
 
-## Resultado
+Se ejecutaron de nuevo los **700 pares completos (1.400 simulaciones)**, los escenarios ilustrativos, la demostración individual y el entrenamiento con validación cruzada. Los resultados coinciden con los del manuscrito. El CSV de 500 pares y el modelo reentrenado son idénticos byte a byte a los archivados.
 
-La selección de publicación conserva los artefactos que el anexo identifica como fuentes de los experimentos de 200 y 500 pares, junto con el núcleo del simulador, el modelo entrenado, métricas de validación y resultados ilustrativos.
+## Material contrastado
 
-### 200 pares
+- ZIP recibido: `potts-geopolitics-ai_v1.0.0_publication-package_reviewed (1)(1).zip`.
+- SHA-256 del ZIP recibido: `da52d0f4bf9083c34c75126e9e1a6b28ad77835b9b703e424abb42af381affa6`.
+- Word recibido: `Articulo_Potts_Geopolitica_Carmelo_Con_Repositorio(1).docx`.
+- SHA-256 del Word recibido: `02de719e9b96872255389ec528aa5a3e40bf8a35cb3978c726278376a89f1f42`.
 
-Se verificaron las identidades SHA-256 de los tres artefactos originales:
+Las fuentes científicas, los datos, el modelo archivado y los manifiestos históricos se conservaron sin modificaciones. Las ejecuciones se realizaron en copias de trabajo, sin sustituir los resultados originales.
 
-- CSV: `782627c08ab2680149b31f39059056e770af537ced1303267c280f225f7e0dcb`
-- JSON: `c03687eb71d81609bb727afb1b71bb276d5b8dc0b79224298c5ed808afba89e3`
-- código: `584387727b7bfb5bc749cf47d815e13c9186da2faf32ca3fcb38dbe51aa3f190`
+## Simulaciones de los 200 y 500 pares
 
-El recálculo desde las 200 filas confirma:
+Las semillas se regeneraron desde `default_rng(2026)` y `default_rng(20260714)`. En los 500 pares, los parámetros se volvieron a muestrear sin redondear mediante `generar_parametros()`; el CSV histórico se utilizó para comparar, no para proporcionar los parámetros de la simulación. Cada par se ejecutó con `ejecutar_par_contrafactual()` del programa original de 200 pares o `ejecutar_par()` de la migración 005, respectivamente. Se usaron dos procesos.
 
-- Δ Rojo medio = −18.2328 pp
-- Δ Verde medio = +1.9184 pp
-- Δ Azul medio = +16.3144 pp
-- Δ coalición medio = −1.9184 pp
-- cambios de ganador = 15/200 = 7.5%
-- mínimo final de Azul = 30 celdas con redistribución y 12 sin redistribución
-- extinciones exactas de Azul = 0 / 0
+| Experimento | Ejecuciones | Comparación | Resultado |
+| --- | ---: | --- | --- |
+| 200 pares | 400 simulaciones | 12.200 campos deterministas | Todos sus valores textuales CSV idénticos; solo cambia el tiempo de ejecución |
+| 500 pares | 1.000 simulaciones | 18.500 campos | CSV completo idéntico byte a byte |
 
-#### Corrección de signos de la coalición
+El CSV regenerado de 500 pares tiene SHA-256 `3321296b4c644644af64118a8b85a5e2db17a88febcdd653d7f7c59647c9e291`, igual al original. La comparación numérica inicial mediante pandas presentaba residuos máximos de 1,42 × 10⁻¹⁴ debidos a la lectura decimal; la comparación textual confirmó la identidad de las salidas deterministas.
 
-El JSON histórico conserva una clasificación basada en diferencias de coma flotante: 42% positivas, 49% negativas y 9% nulas. El manuscrito final no usa esas frecuencias históricas. Reconstruyendo los recuentos enteros sobre N=625 celdas se obtienen:
+Entorno de simulación: Python 3.12.14, NumPy 2.3.5, pandas 2.2.3. Tiempos observados: 64,4 s para los 200 pares y 162,7 s para los 500 pares. Son tiempos de esta ejecución, no una garantía de rendimiento en otros equipos.
 
-- 77 mejoras = 38.5%
-- 96 pérdidas = 48.0%
-- 27 empates = 13.5%
+### Tabla 3
 
-Esto reclasifica nueve residuos numéricos como empates sin alterar las medias ni los intervalos publicados.
+El bootstrap se recalculó sobre las nuevas salidas con 5.000 remuestreos y semilla 1.002.029, respetando el orden de columnas y los lotes originales.
 
-### 500 pares
+| Magnitud | Resultado reproducido |
+| --- | ---: |
+| Efecto medio sobre Azul | +16,3144 pp |
+| IC bootstrap 95 % de la media de Azul | [+15,624; +16,98004] pp |
+| Efecto medio sobre Rojo | −18,2328 pp |
+| Efecto medio sobre Verde | +1,9184 pp |
+| Efecto medio sobre Rojo + Azul | −1,9184 pp |
+| IC bootstrap 95 % de la media del bloque | [−3,61844; −0,11356] pp |
+| Mejoras de Azul | 196/200 = 98 % |
+| Tamaño de efecto pareado de Azul | 3,28240577 |
+| Mejoras / pérdidas / empates del bloque | 77 / 96 / 27 |
+| Cambios de ganador | 15/200 = 7,5 % |
+| Extinciones exactas de Azul, con / sin redistribución | 0 / 0 |
+| Mínimo de celdas finales de Azul, con / sin redistribución | 30 / 12 |
 
-Se verificó:
+El JSON histórico conserva un 42 % de mejoras del bloque por clasificación de residuos de coma flotante. La tabla 3 utiliza 38,5 %, calculado con celdas enteras; se reproducen ambas cifras y se mantiene explícita la corrección. Las medias e intervalos coinciden con el Word a su precisión publicada.
 
-- dataset: 500 filas / 37 columnas
-- SHA-256 del CSV: `3321296b4c644644af64118a8b85a5e2db17a88febcdd653d7f7c59647c9e291`
-- redistribución activa en 380/500 pares
-- Azul ausente ya en la activación: 107 pares
-- Azul presente en activación: 393; sobrevive en 357 y desaparece en 36
-- SHA-256 del modelo: `f9cf37638b086491319f3b4b41364b05e07d55f66acf30510c0b67109fcbefc7`
+### Conjunto de 500 pares
 
-Las métricas almacenadas coinciden con las cifras redondeadas del manuscrito:
+Se recuperan las 500 filas y 37 columnas, la redistribución habilitada en 380 pares y los recuentos de supervivencia: 107 ausencias previas a la activación, 393 casos presentes en ese momento, con 357 supervivencias y 36 extinciones posteriores. La semilla de la demostración, 31415926, está ausente del conjunto.
 
-- Δ Azul: MAE 3.4442; R² 0.8398
-- Δ Rojo+Azul: MAE 4.3507; R² 0.24185
-- Δ desigualdad: MAE 7.5148; R² 0.77734
-- supervivencia: balanced accuracy 0.94803; F1 0.97334; ROC AUC 0.98763
+## Entrenamiento y validación de la IA
 
-### Escenarios ilustrativos de la sección 5
+Se ejecutó íntegramente `migraciones/006_entrenar_ia_publicable_v2.py`, sin modificarlo: 50 particiones de regresión, 50 de clasificación y los dos ajustes finales sobre 500 observaciones. Cada bosque contiene 500 árboles.
 
-Tras eliminar las correspondencias de prueba con países u organizaciones reales, se conservaron únicamente las configuraciones abstractas por colores empleadas por el manuscrito. Se verificó:
+La reproducción coincidente utiliza NumPy 2.5.1, pandas 2.3.3, scikit-learn 1.9.0, SciPy 1.18.0 y joblib 1.5.3. Python fue 3.12.14, frente a 3.12.12 en el registro histórico, y se utilizaron distribuciones binarias de PyPI en vez de Conda. No se afirma identidad completa de entornos. Pese a esas diferencias, se obtuvo **el mismo archivo de modelo**, con SHA-256 `f9cf37638b086491319f3b4b41364b05e07d55f66acf30510c0b67109fcbefc7`.
 
-- baja temperatura: reparto inicial exacto Rojo 84 %, Verde 0 %, Azul 16 %; Azul desaparece en el barrido 239 con la configuración conservada;
-- frontera competitiva: reparto inicial 55,56 % / 33,33 % / 11,11 % para Rojo / Verde / Azul; Rojo alcanza 100 % en el barrido 194, por tanto antes del barrido 219 consignado como horizonte registrado en el manuscrito;
-- escenario multipolar: en el barrido 326 quedan Rojo 14,78 %, Verde 23,89 % y Azul 61,33 %; Naranja, Negro y Blanco han desaparecido.
+Los 50 resultados de clasificación coinciden numéricamente de forma exacta; la mayor diferencia de las métricas de regresión es 5,33 × 10⁻¹⁵. La ejecución completa del entrenamiento duró 69,3 s.
 
-La trayectoria de referencia y su continuación Amarillo–Azul permanecen documentadas en `VALIDACION_ESCENARIO_PRINCIPAL.md` y `resultados/escenario_principal/`.
+### Tabla 5
 
-### Limpieza para publicación
+| Salida | Métrica | Media (DE), reproducida y coincidente con el Word |
+| --- | --- | --- |
+| Δ Azul | MAE; R² | 3,44 (0,35) pp; 0,840 (0,025) |
+| Δ Rojo + Azul | MAE; R² | 4,35 (0,76) pp; 0,242 (0,128) |
+| Δ desigualdad | MAE; R² | 7,51 (0,89) pp; 0,777 (0,047) |
+| Supervivencia de Azul | Exactitud equilibrada | 0,948 (0,028) |
+| Supervivencia de Azul | F1; ROC AUC | 0,973 (0,012); 0,988 (0,013) |
 
-Se excluyeron del paquete público:
+También se ensayó el entrenamiento con las versiones inicialmente disponibles (NumPy 2.3.5, pandas 2.2.3 y scikit-learn 1.8.0). Ese ajuste produjo pequeñas variaciones: el MAE de Azul se redondea a 3,45, el de desigualdad a 7,52 y la DE de F1 a 0,013. No se incorpora ese ajuste al paquete. Esta comprobación muestra por qué la reproducción debe respetar las versiones documentadas.
 
-- `__pycache__` y `.pyc`
-- copias `.bak*`
-- correspondencias de prueba con países, organizaciones o conflictos reales; los escenarios conservados son abstractos
-- modelos/datasets piloto no usados en los resultados finales
-- directorios de backups candidatos
-- backups y exportaciones auxiliares no necesarias para sustentar las tablas del manuscrito
-- logs y experimentos auxiliares no necesarios, salvo registros/manifiestos históricos conservados por trazabilidad. Algunos de esos registros contienen rutas absolutas del entorno original; no son instrucciones portables y no afectan a la reproducción descrita en `PROTOCOLO_REPRODUCCION.md`.
+### Tabla 6
 
-Las migraciones 007 y 008 se conservan únicamente en `archive/reconstructions_not_used_in_table3/` para mantener la transparencia indicada por el manuscrito.
+Se ejecutaron las funciones originales de `app_ia_comparacion.py`, incluida la simulación, con semilla 31415926. El modelo archivado y el nuevo ajuste coincidente producen:
 
-## Revisión documental del 20 de septiembre de 2026
+| Salida | Simulación | Predicción | Error predicción − simulación |
+| --- | ---: | ---: | ---: |
+| Δ Azul | +26,40 pp | +25,47 pp | −0,93 pp |
+| Δ Rojo + Azul | −1,76 pp | +5,47 pp | +7,23 pp |
+| Δ desigualdad | −54,56 pp | −45,47 pp | +9,09 pp |
+| Supervivencia de Azul | Sí | Sí; 99,70 % | Acierto binario |
 
-El paquete recibido para esta comprobación fue `potts-geopolitics-ai_v1.0.0_publication-package_final.1.zip`, con SHA-256 `1aaed06d9e90a89904eb72276a76abcc1fffab66ca9ff40a325156568abfb55a`, idéntica a la huella mostrada en el borrador de release facilitado por el autor. Sus 95 huellas de `SHA256SUMS.txt` coinciden y cubren los 96 archivos salvo el propio manifiesto. El README coincide con el texto de GitHub aportado, una vez retirada la decoración de la página.
+Se mantiene el error de signo del bloque que el artículo explica. La reproducción de la cifra de supervivencia no acredita su calibración probabilística.
 
-La revisión actual corrige las referencias al nombre anterior `cgonzalezhi` por `cgonzalezphy`, completa las instrucciones para repetir la generación y el entrenamiento sin sobrescribir los artefactos archivados, y distingue las comprobaciones locales del estado remoto. El código, los CSV, el modelo, las figuras y los manifiestos históricos permanecen sin cambios. Se regenera únicamente el manifiesto global para los archivos documentales revisados.
+## Escenarios y figuras
 
-### Registros históricos conservados
+Las retículas inicial, del barrido 32 y del 184 son idénticas a las archivadas. En el barrido 32, Amarillo tiene 31,68 % y Azul 13,96 %; en el 184, 46,12 % y 26,12 %, respectivamente, con 111 transferencias acumuladas. La trayectoria de baja temperatura pierde Azul en el barrido 239; en la frontera competitiva Rojo alcanza el 100 % en el 194, antes del horizonte 219. En el multipolar, en el barrido 326 quedan Rojo 14,7778 %, Verde 23,8889 % y Azul 61,3333 %. Estos resultados concuerdan con la tabla 1.
 
-- La «Tabla 5» citada por el manifiesto original de 200 pares y por `verificacion_tabla5.txt` corresponde a una numeración anterior; sus resultados pertenecen a la tabla 3 del manuscrito final. El 42 % de mejora del bloque en esos registros es la frecuencia histórica en coma flotante; la publicación utiliza 38,5 % con recuentos enteros, como se explica arriba.
-- El rótulo «PILOTO V1» que subsiste en el log del entrenamiento es texto histórico. Las rutas con sufijo `publicable_v2_500`, el conjunto de 500 pares, el script y sus huellas identifican la ejecución utilizada.
-- `entorno/versiones_clave.txt` y el freeze de IA son capturas de entorno distintas: Matplotlib 3.10.9 frente a 3.11.0. No se modifica ninguno para forzar una igualdad retrospectiva.
-- Los comentarios históricos del núcleo sobre continuidad geográfica y tasa máxima se interpretan con la especificación del manuscrito: la selección fronteriza no garantiza conectividad y el redondeo hacia arriba permite dos celdas sobre N=625 para la tasa nominal de 0,20 %.
+Se inspeccionaron el texto del código y los paneles gráficos. Los territorios son retículas abstractas; no se encontraron asignaciones a países, organizaciones o conflictos reales en el ZIP recibido.
 
-### Comprobaciones de ejecución en esta revisión
+## Depuración del paquete y ajuste del anexo
 
-Se repitieron los 200 pares completos (400 simulaciones), comparando 12.200 campos deterministas con tolerancia absoluta de 1e−10. No se encontraron discrepancias; el residuo máximo fue 1,42e−14. Se recalcularon todos los intervalos bootstrap del experimento y las medias y desviaciones de las 50 particiones de validación guardadas. También se regeneraron las configuraciones de las 500 filas, se repitieron los pares 1 y 500 y la demostración de la tabla 6, y se comprobaron los escenarios de la tabla 1. Las retículas inicial, 32 y 184 coinciden exactamente con los archivos archivados.
+Se retiraron **41 archivos** del ZIP recibido: la variante ilustrativa sin redistribución que no aparece en el artículo, las reconstrucciones 007/008, una gráfica antigua, subgráficas y JSON duplicados, una captura de entorno secundaria, un fichero vacío y documentación administrativa redundante. El registro completo de lo retirado figura en `verification_20260920.json`.
 
-El modelo entrenado archivado contiene 500 árboles en cada forest y 16 entradas. En la demostración predice +25,46842413, +5,46968051 y −45,46716775 puntos porcentuales, con probabilidad de supervivencia 0,99695942: son las cifras de la tabla 6 a la precisión publicada. La carga y predicción se efectuaron con NumPy 2.3.5, pandas 2.2.3, scikit-learn 1.8.0 y joblib 1.5.3; se registraron advertencias por la diferencia con scikit-learn 1.9.0 del modelo. Esta comprobación acredita esa predicción concreta, sin atribuir compatibilidad general entre versiones.
+La gráfica antigua `figura12_contrafactual_redistribucion_v1_200.png` mostraba Azul +17,162 pp, Rojo −18,808 pp y bloque −1,646 pp: cifras de otra reconstrucción, ajenas a la figura 3 del Word. Se sustituyó por `resultados/figura3_redistribucion.png`, calculada con el CSV original y reproducible mediante `reproducir_figura3.py`.
 
-En esta revisión no se repitieron las 1.000 simulaciones del conjunto de 500 pares ni todo el entrenamiento con validación cruzada, ni se reconstruyó el entorno histórico. El PASS de `verify_article_artifacts.py` tiene un alcance menor: identidades principales, recálculos del experimento de 200 pares y contraste de métricas almacenadas. No debe confundirse con la repetición íntegra de los experimentos ni con validación empírica.
+Se conservan las fuentes necesarias para el simulador, las interfaces descritas en el artículo, los escenarios abstractos publicados, los dos conjuntos de datos, el modelo y todos los archivos cubiertos por los manifiestos históricos específicos. Algunas denominaciones históricas como «Tabla 5», «PILOTO V1» y la nota sobre reconstrucciones permanecen en esos registros para preservar su identidad; se explican en el README.
 
-## Estado antes de compartir el repositorio
+El Word acompañante modifica solamente los párrafos primero y cuarto del anexo: elimina la afirmación de que las reconstrucciones se incluyen y documenta la reproducción completa realizada. El cuerpo científico, las tablas, las figuras, las nueve ecuaciones nativas y las notas se conservan. El manifiesto global del ZIP se regenera para la selección depurada.
 
-La página y la release facilitadas muestran un repositorio privado y una release Draft. No se ha comprobado el árbol remoto completo, la etiqueta, su commit objetivo ni la configuración de inmutabilidad mediante una sesión autenticada. El enlace `untagged-*` es provisional. Consultar `RELEASE_CHECKLIST.md` para sincronizar el contenido revisado y comprobar el acceso que recibirá la revista. El correo editorial aportado no impone autorización previa para publicar el código; esa condición no debe atribuirse a la revista.
+## Alcance de la conclusión
+
+Esta comprobación acredita la reproducción computacional de los resultados contrastados y su correspondencia con las cifras del Word. No añade un conjunto predictivo independiente ni validación empírica de fenómenos geopolíticos. Se revisaron los archivos proporcionados; no se modificó ni verificó mediante acceso autenticado el estado remoto de GitHub.

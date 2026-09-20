@@ -15,8 +15,6 @@
 - `app.py` (interfaz Gradio; sin correspondencias con países u organizaciones reales)
 - `reproducir_escenario_principal.py`
 - `resultados/escenario_principal/`
-- `resultados/escenario_principal_sin_redistribucion/`
-- `VALIDACION_ESCENARIO_PRINCIPAL.md`
 
 Los resultados archivados contienen las capturas y métricas de la trayectoria de referencia y su continuación con coalición Amarillo–Azul.
 
@@ -30,7 +28,7 @@ Artefactos **autoritativos**:
 - `ia_coaliciones/contrafactual_original/MANIFIESTO_CONTRAFACTUAL_ORIGINAL.json`
 - `ia_coaliciones/contrafactual_original/SHA256_CONTRAFACTUAL_ORIGINAL.txt`
 
-Las migraciones 007 y 008 están separadas en `archive/reconstructions_not_used_in_table3/` porque el manuscrito declara explícitamente que no sustentan los resultados publicados.
+La figura 3 se regenera con `reproducir_figura3.py` desde el CSV original; su salida es `resultados/figura3_redistribucion.png`. Las reconstrucciones 007 y 008 se excluyen del paquete porque no sustentan la tabla 3.
 
 ## Sección 7 / Tablas 4–6: 500 pares + Random Forest
 
@@ -59,6 +57,7 @@ Demostración individual / interfaz:
 - `PROTOCOLO_REPRODUCCION.md`
 - `verify_article_artifacts.py`
 - `SHA256SUMS.txt`
+- `docs/REPRODUCIBILITY_AUDIT.md` y `docs/verification_20260920.json`
 - manifiestos SHA-256 específicos junto a cada experimento
 
 El anexo actualizado identifica el repositorio `https://github.com/cgonzalezphy/potts-geopolitics-ai` y la versión de reproducción `v1.0.0`. La referencia al repositorio no acredita por sí misma acceso público; el estado y la publicación de la release se comprueban aparte.

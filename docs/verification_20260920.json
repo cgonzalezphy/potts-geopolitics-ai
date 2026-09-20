@@ -1,0 +1,706 @@
+{
+  "date": "2026-09-20",
+  "source_package_sha256": "da52d0f4bf9083c34c75126e9e1a6b28ad77835b9b703e424abb42af381affa6",
+  "source_manuscript_sha256": "02de719e9b96872255389ec528aa5a3e40bf8a35cb3978c726278376a89f1f42",
+  "method": "Fresh seeds and unrounded sampled parameters, original simulator functions, original training migration006; two workers for paired simulations.",
+  "paired_simulations": {
+    "environment": {
+      "python": "3.12.14",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "platform": "Linux-6.18.44-x86_64-with-glibc2.39",
+      "workers": 2
+    },
+    "parameter_regeneration": {
+      "rows": 500,
+      "values": 6500,
+      "max_absolute_numeric_difference": 7.105427357601002e-15,
+      "matches": true
+    },
+    "200": {
+      "pairs": 200,
+      "simulations": 400,
+      "seconds": 64.36690062799971,
+      "comparison": {
+        "compared_fields": 12200,
+        "exactly_equal_fields": 10340,
+        "max_absolute_numeric_difference": 1.4210854715202004e-14,
+        "tolerance_absolute": 1e-10,
+        "tolerance_relative": 0,
+        "mismatch_count": 0,
+        "mismatches": [],
+        "max_difference_by_column": {
+          "numero_par": 0.0,
+          "semilla": 0.0,
+          "tamano_red": 0.0,
+          "numero_barridos": 0.0,
+          "temperatura": 0.0,
+          "cohesion_interna": 0.0,
+          "cooperacion_aliados": 0.0,
+          "hostilidad": 0.0,
+          "peso_presion_coalicion": 0.0,
+          "umbral_diferencia": 0.0,
+          "tasa_transferencia": 0.0,
+          "transferencias_acumuladas": 0.0,
+          "cambio_ganador": 0.0,
+          "coalicion_final_con": 1.4210854715202004e-14,
+          "coalicion_final_sin": 1.4210854715202004e-14,
+          "delta_coalicion": 7.105427357601002e-15,
+          "porcentaje_inicial_rojo": 7.105427357601002e-15,
+          "porcentaje_con_rojo": 7.105427357601002e-15,
+          "porcentaje_sin_rojo": 7.105427357601002e-15,
+          "delta_rojo": 7.105427357601002e-15,
+          "extinto_con_rojo": 0.0,
+          "extinto_sin_rojo": 0.0,
+          "porcentaje_inicial_verde": 7.105427357601002e-15,
+          "porcentaje_con_verde": 7.105427357601002e-15,
+          "porcentaje_sin_verde": 7.105427357601002e-15,
+          "delta_verde": 3.552713678800501e-15,
+          "extinto_con_verde": 0.0,
+          "extinto_sin_verde": 0.0,
+          "porcentaje_inicial_azul": 1.7763568394002505e-15,
+          "porcentaje_con_azul": 7.105427357601002e-15,
+          "porcentaje_sin_azul": 1.7763568394002505e-15,
+          "delta_azul": 3.552713678800501e-15,
+          "extinto_con_azul": 0.0,
+          "extinto_sin_azul": 0.0,
+          "delta_actor_fuerte": 7.105427357601002e-15,
+          "delta_actor_debil": 3.552713678800501e-15,
+          "actor_debil_mejora": 0.0,
+          "actor_debil_empeora": 0.0,
+          "entropia_normalizada_con": 1.1102230246251565e-16,
+          "entropia_normalizada_sin": 5.551115123125783e-17,
+          "delta_entropia_normalizada": 9.93129189996722e-17,
+          "densidad_fronteras_con": 0.0,
+          "densidad_fronteras_sin": 0.0,
+          "delta_densidad_fronteras": 9.8879238130678e-17,
+          "densidad_fronteras_hostiles_con": 0.0,
+          "densidad_fronteras_hostiles_sin": 0.0,
+          "delta_densidad_fronteras_hostiles": 9.8879238130678e-17,
+          "fragmentacion_con": 9.8879238130678e-17,
+          "fragmentacion_sin": 9.71445146547012e-17,
+          "delta_fragmentacion": 9.8879238130678e-17,
+          "indice_dominio_con": 8.326672684688674e-17,
+          "indice_dominio_sin": 8.326672684688674e-17,
+          "delta_indice_dominio": 9.540979117872439e-17,
+          "energia_por_celda_con": 8.881784197001252e-16,
+          "energia_por_celda_sin": 8.881784197001252e-16,
+          "delta_energia_por_celda": 9.8879238130678e-17
+        },
+        "excluded_nondeterministic_columns": [
+          "duracion_segundos"
+        ]
+      },
+      "statistics": {
+        "means": {
+          "delta_rojo": -18.2328,
+          "delta_verde": 1.9184000000000003,
+          "delta_azul": 16.3144,
+          "delta_coalicion": -1.9183999999999994
+        },
+        "bootstrap_intervals": {
+          "delta_coalicion": [
+            -3.61844,
+            -0.11355999999999995
+          ],
+          "delta_rojo": [
+            -19.7144,
+            -16.76632
+          ],
+          "delta_verde": [
+            0.15274000000000007,
+            3.673399999999991
+          ],
+          "delta_azul": [
+            15.624,
+            16.98004
+          ],
+          "delta_actor_fuerte": [
+            -19.699199999999998,
+            -16.818360000000002
+          ],
+          "delta_actor_debil": [
+            15.622400000000003,
+            16.98324
+          ],
+          "delta_entropia_normalizada": [
+            0.17080596522158017,
+            0.2177304002666786
+          ],
+          "delta_densidad_fronteras": [
+            -0.026552,
+            -0.0201399
+          ],
+          "delta_densidad_fronteras_hostiles": [
+            -0.0009039999999999999,
+            0.0049441999999999976
+          ],
+          "delta_fragmentacion": [
+            0.015167800000000004,
+            0.029944199999999997
+          ],
+          "delta_indice_dominio": [
+            -0.2880249000000001,
+            -0.24650280000000002
+          ],
+          "delta_energia_por_celda": [
+            -0.026208740000001514,
+            0.0010406299999999404
+          ]
+        },
+        "bootstrap_seed": 1002029,
+        "bootstrap_resamples": 5000,
+        "coalition_counts": {
+          "improve": 77,
+          "worsen": 96,
+          "tie": 27
+        },
+        "blue_improvements": 196,
+        "blue_effect_size": 3.282405767588332,
+        "coalition_sd": 12.801909304835988,
+        "winner_changes": 15,
+        "blue_extinctions_with": 0,
+        "blue_extinctions_without": 0,
+        "min_blue_cells_with": 30,
+        "min_blue_cells_without": 12
+      },
+      "bootstrap_vs_archived_summary": {
+        "delta_coalicion": {
+          "matches": true,
+          "max_difference": 0.0
+        },
+        "delta_rojo": {
+          "matches": true,
+          "max_difference": 0.0
+        },
+        "delta_verde": {
+          "matches": true,
+          "max_difference": 2.220446049250313e-16
+        },
+        "delta_azul": {
+          "matches": true,
+          "max_difference": 0.0
+        },
+        "delta_actor_fuerte": {
+          "matches": true,
+          "max_difference": 0.0
+        },
+        "delta_actor_debil": {
+          "matches": true,
+          "max_difference": 0.0
+        },
+        "delta_entropia_normalizada": {
+          "matches": true,
+          "max_difference": 0.0
+        },
+        "delta_densidad_fronteras": {
+          "matches": true,
+          "max_difference": 0.0
+        },
+        "delta_densidad_fronteras_hostiles": {
+          "matches": true,
+          "max_difference": 0.0
+        },
+        "delta_fragmentacion": {
+          "matches": true,
+          "max_difference": 1.734723475976807e-18
+        },
+        "delta_indice_dominio": {
+          "matches": true,
+          "max_difference": 5.551115123125783e-17
+        },
+        "delta_energia_por_celda": {
+          "matches": true,
+          "max_difference": 0.0
+        }
+      },
+      "exact_csv_comparison": {
+        "archive_sha256": "782627c08ab2680149b31f39059056e770af537ced1303267c280f225f7e0dcb",
+        "regenerated_sha256": "2b0ee833d1692fdb634c187c2bb2921392923fa61a67a485cde907f8f07d720e",
+        "byte_identical": false,
+        "deterministic_token_differences": 0,
+        "examples": []
+      }
+    },
+    "500": {
+      "pairs": 500,
+      "simulations": 1000,
+      "seconds": 162.73638837,
+      "comparison": {
+        "compared_fields": 18500,
+        "exactly_equal_fields": 16168,
+        "max_absolute_numeric_difference": 1.4210854715202004e-14,
+        "tolerance_absolute": 1e-10,
+        "tolerance_relative": 0,
+        "mismatch_count": 0,
+        "mismatches": [],
+        "max_difference_by_column": {
+          "par": 0.0,
+          "semilla_simulacion": 0.0,
+          "tamano_red": 0.0,
+          "barridos_totales": 0.0,
+          "barrido_activacion": 0.0,
+          "inicial_rojo": 7.105427357601002e-15,
+          "inicial_verde": 7.105427357601002e-15,
+          "inicial_azul": 3.552713678800501e-15,
+          "temperatura": 4.440892098500626e-16,
+          "cohesion_interna": 2.220446049250313e-16,
+          "cooperacion_aliados": 8.326672684688674e-17,
+          "hostilidad": 1.1102230246251565e-16,
+          "peso_presion_coalicion": 2.220446049250313e-16,
+          "redistribucion_activa": 0.0,
+          "umbral_redistribucion": 9.71445146547012e-17,
+          "tasa_transferencia": 9.90960785651751e-17,
+          "activacion_rojo": 1.4210854715202004e-14,
+          "activacion_verde": 1.4210854715202004e-14,
+          "activacion_azul": 3.552713678800501e-15,
+          "azul_vivo_activacion": 0.0,
+          "control_final_rojo": 1.4210854715202004e-14,
+          "control_final_verde": 1.4210854715202004e-14,
+          "control_final_azul": 8.881784197001252e-16,
+          "control_final_coalicion": 1.4210854715202004e-14,
+          "control_desigualdad": 1.4210854715202004e-14,
+          "control_supervive_azul": 0.0,
+          "coalicion_final_rojo": 1.4210854715202004e-14,
+          "coalicion_final_verde": 1.4210854715202004e-14,
+          "coalicion_final_azul": 7.105427357601002e-15,
+          "coalicion_final_total": 1.4210854715202004e-14,
+          "coalicion_desigualdad": 1.4210854715202004e-14,
+          "coalicion_supervive_azul": 0.0,
+          "transferencias_acumuladas": 0.0,
+          "delta_azul": 7.105427357601002e-15,
+          "delta_coalicion": 7.105427357601002e-15,
+          "delta_desigualdad": 7.105427357601002e-15
+        },
+        "excluded_nondeterministic_columns": []
+      },
+      "counts": {
+        "redistribution_enabled": 380,
+        "absent_at_activation": 107,
+        "present_at_activation": 393,
+        "survivors_among_present": 357,
+        "demonstration_seed_absent": true
+      },
+      "exact_csv_comparison": {
+        "archive_sha256": "3321296b4c644644af64118a8b85a5e2db17a88febcdd653d7f7c59647c9e291",
+        "regenerated_sha256": "3321296b4c644644af64118a8b85a5e2db17a88febcdd653d7f7c59647c9e291",
+        "byte_identical": true,
+        "deterministic_token_differences": 0,
+        "examples": []
+      }
+    },
+    "seconds_total": 227.5366380510004,
+    "finished_utc": "2026-09-20T14:34:01.309416+00:00"
+  },
+  "regenerated_500_csv_sha256": "3321296b4c644644af64118a8b85a5e2db17a88febcdd653d7f7c59647c9e291",
+  "regenerated_500_csv_byte_identical": true,
+  "machine_learning": {
+    "runtime": {
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "numpy": "2.5.1",
+      "pandas": "2.3.3",
+      "sklearn": "1.9.0",
+      "joblib": "1.5.3"
+    },
+    "training_timing": {
+      "started_at_utc": "2026-09-20T14:32:23.623521+00:00",
+      "ended_at_utc": "2026-09-20T14:33:32.920247+00:00",
+      "elapsed_seconds": 69.2967300415039
+    },
+    "historical_environment": {
+      "python": "3.12.12 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 20:16:04) [GCC 11.2.0]",
+      "plataforma": "Linux-4.18.0-553.123.2.el8_10.x86_64-x86_64-with-glibc2.28",
+      "versiones": {
+        "numpy": "2.5.1",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.9.0",
+        "joblib": "1.5.3"
+      }
+    },
+    "metrics_historical": {
+      "version": "2.0-candidato-publicacion",
+      "dataset": "dataset_pareado_coaliciones_v2_500.csv",
+      "muestras": 500,
+      "semilla_ia": 2026,
+      "validacion": {
+        "regresion": "RepeatedKFold",
+        "clasificacion": "RepeatedStratifiedKFold",
+        "particiones": 5,
+        "repeticiones": 10,
+        "folds_totales": 50
+      },
+      "regresion": {
+        "delta_azul": {
+          "mae_media": 3.444166930553713,
+          "mae_desviacion": 0.3495617889940794,
+          "rmse_media": 4.721354892133339,
+          "rmse_desviacion": 0.43036360973060045,
+          "r2_media": 0.8398094390312116,
+          "r2_desviacion": 0.024754749760536716
+        },
+        "delta_coalicion": {
+          "mae_media": 4.350682984460517,
+          "mae_desviacion": 0.7571302372773544,
+          "rmse_media": 8.468088027886104,
+          "rmse_desviacion": 1.518343808190331,
+          "r2_media": 0.2418489961419489,
+          "r2_desviacion": 0.1283172258747892
+        },
+        "delta_desigualdad": {
+          "mae_media": 7.514794550926407,
+          "mae_desviacion": 0.8908113869283827,
+          "rmse_media": 10.729048236925719,
+          "rmse_desviacion": 1.1445134834800041,
+          "r2_media": 0.7773354144548879,
+          "r2_desviacion": 0.046978106241735
+        }
+      },
+      "supervivencia_azul": {
+        "accuracy_media": 0.9615999999999998,
+        "accuracy_desviacion": 0.018223107107545114,
+        "balanced_accuracy_media": 0.9480349819221844,
+        "balanced_accuracy_desviacion": 0.02781171025513151,
+        "f1_media": 0.9733422013075977,
+        "f1_desviacion": 0.012499102638582085,
+        "roc_auc_media": 0.9876285972540224,
+        "roc_auc_desviacion": 0.013239633092536939
+      },
+      "distribucion_supervivencia": {
+        "0": 143,
+        "1": 357
+      }
+    },
+    "metrics_regenerated": {
+      "version": "2.0-candidato-publicacion",
+      "dataset": "dataset_pareado_coaliciones_v2_500.csv",
+      "muestras": 500,
+      "semilla_ia": 2026,
+      "validacion": {
+        "regresion": "RepeatedKFold",
+        "clasificacion": "RepeatedStratifiedKFold",
+        "particiones": 5,
+        "repeticiones": 10,
+        "folds_totales": 50
+      },
+      "regresion": {
+        "delta_azul": {
+          "mae_media": 3.444166930553713,
+          "mae_desviacion": 0.34956178899407947,
+          "rmse_media": 4.721354892133339,
+          "rmse_desviacion": 0.43036360973060045,
+          "r2_media": 0.8398094390312116,
+          "r2_desviacion": 0.024754749760536706
+        },
+        "delta_coalicion": {
+          "mae_media": 4.350682984460517,
+          "mae_desviacion": 0.7571302372773544,
+          "rmse_media": 8.468088027886104,
+          "rmse_desviacion": 1.518343808190331,
+          "r2_media": 0.2418489961419489,
+          "r2_desviacion": 0.12831722587478916
+        },
+        "delta_desigualdad": {
+          "mae_media": 7.514794550926407,
+          "mae_desviacion": 0.8908113869283828,
+          "rmse_media": 10.729048236925719,
+          "rmse_desviacion": 1.1445134834800044,
+          "r2_media": 0.7773354144548879,
+          "r2_desviacion": 0.04697810624173499
+        }
+      },
+      "supervivencia_azul": {
+        "accuracy_media": 0.9615999999999998,
+        "accuracy_desviacion": 0.018223107107545114,
+        "balanced_accuracy_media": 0.9480349819221844,
+        "balanced_accuracy_desviacion": 0.02781171025513151,
+        "f1_media": 0.9733422013075977,
+        "f1_desviacion": 0.012499102638582085,
+        "roc_auc_media": 0.9876285972540224,
+        "roc_auc_desviacion": 0.013239633092536939
+      },
+      "distribucion_supervivencia": {
+        "0": 143,
+        "1": 357
+      }
+    },
+    "cv_comparisons": {
+      "cv_regresion_rf_coaliciones_publicable_v2_500.csv": {
+        "rows": 150,
+        "folds": 50,
+        "max_abs_differences": {
+          "fold": 0.0,
+          "n_entrenamiento": 0.0,
+          "n_prueba": 0.0,
+          "mae": 3.552713678800501e-15,
+          "rmse": 5.329070518200751e-15,
+          "r2": 3.0531133177191805e-16
+        },
+        "numeric_values_match_atol_1e_12": true
+      },
+      "cv_supervivencia_rf_coaliciones_publicable_v2_500.csv": {
+        "rows": 50,
+        "folds": 50,
+        "max_abs_differences": {
+          "fold": 0.0,
+          "n_entrenamiento": 0.0,
+          "n_prueba": 0.0,
+          "accuracy": 0.0,
+          "balanced_accuracy": 0.0,
+          "f1": 0.0,
+          "roc_auc": 0.0
+        },
+        "numeric_values_match_atol_1e_12": true
+      }
+    },
+    "models": {
+      "historical": {
+        "sha256": "f9cf37638b086491319f3b4b41364b05e07d55f66acf30510c0b67109fcbefc7",
+        "warnings": [
+          "Setting the shape on a NumPy array has been deprecated in NumPy 2.5.\nAs an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+        ],
+        "properties": {
+          "modelo_regresion": {
+            "class": "RandomForestRegressor",
+            "n_estimators": 500,
+            "actual_estimators": 500,
+            "n_features_in": 16,
+            "max_features": "sqrt",
+            "min_samples_leaf": 2,
+            "random_state": 2026,
+            "class_weight": null
+          },
+          "modelo_supervivencia": {
+            "class": "RandomForestClassifier",
+            "n_estimators": 500,
+            "actual_estimators": 500,
+            "n_features_in": 16,
+            "max_features": "sqrt",
+            "min_samples_leaf": 2,
+            "random_state": 2026,
+            "class_weight": "balanced_subsample"
+          }
+        },
+        "demo": {
+          "table": [
+            {
+              "Variable": "Efecto sobre Azul",
+              "Potts observado": 26.400000000000002,
+              "IA predicho": 25.468424126984107,
+              "Error IA - Potts": -0.9315758730158947,
+              "Error absoluto": 0.9315758730158947
+            },
+            {
+              "Variable": "Efecto sobre Rojo + Azul",
+              "Potts observado": -1.7600000000000051,
+              "IA predicho": 5.469680507936503,
+              "Error IA - Potts": 7.229680507936508,
+              "Error absoluto": 7.229680507936508
+            },
+            {
+              "Variable": "Cambio de desigualdad",
+              "Potts observado": -54.56000000000002,
+              "IA predicho": -45.46716774603173,
+              "Error IA - Potts": 9.09283225396829,
+              "Error absoluto": 9.09283225396829
+            }
+          ],
+          "survival_probability": 0.9969594178403756,
+          "rounded_percent": 99.7,
+          "rounds_to_manuscript": true,
+          "simulation_rounds_to_manuscript": true
+        }
+      },
+      "new_fit": {
+        "sha256": "f9cf37638b086491319f3b4b41364b05e07d55f66acf30510c0b67109fcbefc7",
+        "warnings": [
+          "Setting the shape on a NumPy array has been deprecated in NumPy 2.5.\nAs an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+        ],
+        "properties": {
+          "modelo_regresion": {
+            "class": "RandomForestRegressor",
+            "n_estimators": 500,
+            "actual_estimators": 500,
+            "n_features_in": 16,
+            "max_features": "sqrt",
+            "min_samples_leaf": 2,
+            "random_state": 2026,
+            "class_weight": null
+          },
+          "modelo_supervivencia": {
+            "class": "RandomForestClassifier",
+            "n_estimators": 500,
+            "actual_estimators": 500,
+            "n_features_in": 16,
+            "max_features": "sqrt",
+            "min_samples_leaf": 2,
+            "random_state": 2026,
+            "class_weight": "balanced_subsample"
+          }
+        },
+        "demo": {
+          "table": [
+            {
+              "Variable": "Efecto sobre Azul",
+              "Potts observado": 26.400000000000002,
+              "IA predicho": 25.468424126984107,
+              "Error IA - Potts": -0.9315758730158947,
+              "Error absoluto": 0.9315758730158947
+            },
+            {
+              "Variable": "Efecto sobre Rojo + Azul",
+              "Potts observado": -1.7600000000000051,
+              "IA predicho": 5.469680507936503,
+              "Error IA - Potts": 7.229680507936508,
+              "Error absoluto": 7.229680507936508
+            },
+            {
+              "Variable": "Cambio de desigualdad",
+              "Potts observado": -54.56000000000002,
+              "IA predicho": -45.46716774603173,
+              "Error IA - Potts": 9.09283225396829,
+              "Error absoluto": 9.09283225396829
+            }
+          ],
+          "survival_probability": 0.9969594178403756,
+          "rounded_percent": 99.7,
+          "rounds_to_manuscript": true,
+          "simulation_rounds_to_manuscript": true
+        }
+      }
+    }
+  },
+  "regenerated_model_byte_identical": true,
+  "scenarios": {
+    "runtime_numpy": "2.3.5",
+    "main_initial_equal": true,
+    "main_32": {
+      "percentages": [
+        18.44,
+        17.68,
+        13.96,
+        31.680000000000003,
+        18.240000000000002
+      ],
+      "lattice_equal": true,
+      "transfers": 0
+    },
+    "main_184": {
+      "percentages": [
+        6.64,
+        9.48,
+        26.119999999999997,
+        46.12,
+        11.64
+      ],
+      "lattice_equal": true,
+      "transfers": 111
+    },
+    "low_temperature": {
+      "initial": [
+        84.0,
+        0.0,
+        16.0
+      ],
+      "end": 300,
+      "final": [
+        100.0,
+        0.0,
+        0.0
+      ],
+      "first_absorbing": 239,
+      "first_blue_zero": 239
+    },
+    "frontier": {
+      "initial": [
+        55.55555555555556,
+        33.33333333333333,
+        11.11111111111111
+      ],
+      "end": 219,
+      "final": [
+        100.0,
+        0.0,
+        0.0
+      ],
+      "first_absorbing": 194,
+      "first_blue_zero": 144
+    },
+    "multipolar": {
+      "initial": [
+        22.22222222222222,
+        22.22222222222222,
+        11.11111111111111,
+        11.11111111111111,
+        11.11111111111111,
+        22.22222222222222
+      ],
+      "end": 326,
+      "final": [
+        14.777777777777779,
+        23.88888888888889,
+        0.0,
+        0.0,
+        0.0,
+        61.33333333333333
+      ],
+      "first_absorbing": null,
+      "first_blue_zero": null
+    },
+    "duration_seconds": 18.518959283828735
+  },
+  "figure3": {
+    "rojo": -18.2328,
+    "verde": 1.9184,
+    "azul": 16.3144,
+    "coalicion": -1.9183999999999997
+  },
+  "cleanup": {
+    "original_files": 96,
+    "removed_original_files": 41,
+    "removed_files": {
+      "RELEASE_CHECKLIST.md": "Lista administrativa para publicar en GitHub",
+      "VALIDACION_ESCENARIO_PRINCIPAL.md": "Resumen duplicado, integrado en el informe de reproducción",
+      "archive/reconstructions_not_used_in_table3/007_verificar_contrafactual_200_v1.py": "Reconstrucciones 007 y 008 ajenas a la tabla 3",
+      "archive/reconstructions_not_used_in_table3/008_verificar_contrafactual_200_v2.py": "Reconstrucciones 007 y 008 ajenas a la tabla 3",
+      "archive/reconstructions_not_used_in_table3/README.md": "Reconstrucciones 007 y 008 ajenas a la tabla 3",
+      "entorno/python_version.txt": "Captura de entorno duplicada; se conserva el registro completo del entrenamiento",
+      "entorno/versiones_clave.txt": "Captura de entorno duplicada; se conserva el registro completo del entrenamiento",
+      "ia_coaliciones/resultados/figura12_contrafactual_redistribucion_v1_200.png": "Gráfica de una reconstrucción con cifras diferentes de la figura 3",
+      "resultados/escenario_principal/barrido_032_energia.png": "Exportación duplicada; se conservan paneles completos, datos CSV y retículas NPY",
+      "resultados/escenario_principal/barrido_032_mapa.png": "Exportación duplicada; se conservan paneles completos, datos CSV y retículas NPY",
+      "resultados/escenario_principal/barrido_032_metricas.png": "Exportación duplicada; se conservan paneles completos, datos CSV y retículas NPY",
+      "resultados/escenario_principal/barrido_032_porcentajes.png": "Exportación duplicada; se conservan paneles completos, datos CSV y retículas NPY",
+      "resultados/escenario_principal/barrido_032_resumen.json": "Exportación duplicada; se conservan paneles completos, datos CSV y retículas NPY",
+      "resultados/escenario_principal/barrido_184_energia.png": "Exportación duplicada; se conservan paneles completos, datos CSV y retículas NPY",
+      "resultados/escenario_principal/barrido_184_mapa.png": "Exportación duplicada; se conservan paneles completos, datos CSV y retículas NPY",
+      "resultados/escenario_principal/barrido_184_metricas.png": "Exportación duplicada; se conservan paneles completos, datos CSV y retículas NPY",
+      "resultados/escenario_principal/barrido_184_porcentajes.png": "Exportación duplicada; se conservan paneles completos, datos CSV y retículas NPY",
+      "resultados/escenario_principal/barrido_184_resumen.json": "Exportación duplicada; se conservan paneles completos, datos CSV y retículas NPY",
+      "resultados/escenario_principal/historial_completo.json": "Exportación duplicada; se conservan paneles completos, datos CSV y retículas NPY",
+      "resultados/escenario_principal_sin_redistribucion/barrido_032_energia.png": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/barrido_032_lattice.npy": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/barrido_032_mapa.png": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/barrido_032_metricas.json": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/barrido_032_metricas.png": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/barrido_032_panel_completo.png": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/barrido_032_porcentajes.png": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/barrido_032_resumen.json": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/barrido_184_energia.png": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/barrido_184_lattice.npy": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/barrido_184_mapa.png": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/barrido_184_metricas.json": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/barrido_184_metricas.png": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/barrido_184_panel_completo.png": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/barrido_184_porcentajes.png": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/barrido_184_resumen.json": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/historial_completo.csv": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/historial_completo.json": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/lattice_inicial.npy": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/parametros.json": "Variante ilustrativa no utilizada por el manuscrito",
+      "resultados/escenario_principal_sin_redistribucion/resumen_final.json": "Variante ilustrativa no utilizada por el manuscrito",
+      "simulacion/experimentos.py": "Archivo vacío"
+    },
+    "scientific_source_data_model_unchanged": true
+  },
+  "scope": "Computational reproduction of manuscript results. This is not independent predictive validation or empirical geopolitical validation."
+}
