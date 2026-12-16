@@ -2,6 +2,9 @@
 
 Reproducibility package for **“Simulación de dinámicas geopolíticas con un modelo inspirado en Potts y aprendizaje automático”**, by Carmelo González García, Universidad Europea Miguel de Cervantes, GIE SIMIA.
 
+Published in *Geoconflicts & Intelligence*, vol. IV, no. 4 (December 2026), pp. 260–282.  
+[Read the article in Spanish (PDF, page 262)](https://geoconflictsandintelligence.com/wp-content/uploads/2026/11/Revista-GI-Vol-IV-Num-4.pdf#page=262)
+
 Repository: https://github.com/cgonzalezphy/potts-geopolitics-ai  
 Package version: **v1.0.0**  
 ORCID: https://orcid.org/0009-0006-0996-1715
